@@ -1,4 +1,5 @@
 AES rows=2
 KVUE rows=2
 PSKY rows=2
+TECH rows=2
 WBD rows=2
