@@ -42,7 +42,7 @@ ACAA,2026-12-07,10.19,0.017982,0.015952,0.01393,0.019,,389207,0.0,Finance,Blank 
 ACAD,2026-12-07,17.91,-0.008306,0.013582,-0.156382,-0.174654,-0.347303,44714523,3086725440.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,ACADIA Pharmaceuticals Inc. Common Stock
 ACB,2026-12-07,4.15,-0.018913,-0.002404,-0.208015,0.217009,-0.097826,4276056,274172967.0,Health Care, Medicinal Chemicals and Botanical Products ,NASDAQ,Aurora Cannabis Inc. Common Shares
 ACCL,2026-12-07,2.35,0.003844,-0.032922,-0.06,0.516129,-0.405063,12056,32084770.0,Consumer Discretionary,Professional Services,NASDAQ,Acco Group Holdings Limited Class A Ordinary Shares
-ACCO,2026-12-07,5.51,0.003643,0.014733,0.104043,0.46203,0.656826,6754464,497720755.0,Consumer Discretionary,Publishing,NYSE,Acco Brands Corporation Common Stock
+ACCO,2026-12-07,5.51,0.003643,0.014733,0.104043,0.46203,0.656825,6754464,497720755.0,Consumer Discretionary,Publishing,NYSE,Acco Brands Corporation Common Stock
 ACCS,2026-12-07,3.79,-0.018135,0.049862,0.111437,-0.354344,-0.564868,87754,15530253.0,Consumer Discretionary,Professional Services,AMEX,ACCESS Newswire Inc. Common Stock
 ACCV,2026-12-07,10.14,-0.121317,-0.057621,-0.083183,,,12903353,2540250000.0,Energy,Industrial Machinery/Components,NASDAQ,Accelevation Holdings Corp. Class A Ordinary Shares
 ACDC,2026-12-07,3.38,0.03681,0.242647,0.124792,-0.533149,-0.20283,6381929,666569309.0,Energy,Oilfield Services/Equipment,NASDAQ,ProFrac Holding Corp. Class A Common Stock
@@ -106,14 +106,14 @@ ADXN,2026-12-07,3.42,-0.088,-0.022857,0.17931,-0.416382,-0.559846,6162684,599119
 AEAQ,2026-12-07,10.17,0.000984,0.002959,0.005935,0.017,,87159,0.0,,,NASDAQ,Activate Energy Acquisition Corp. Class A Ordinary Share
 AEBI,2026-12-07,9.12,-0.065574,-0.05296,-0.181614,-0.232847,-0.271498,4011493,732307009.0,Industrials,Auto Manufacturing,NASDAQ,Aebi Schmidt Holding AG Common Stock 
 AEC,2026-12-07,2.14,-0.126531,-0.061403,-0.284281,-0.468983,-0.669243,102904,45685445.0,Basic Materials,Metal Mining,NASDAQ,Anfield Energy Inc. Common Shares
-AEE,2026-12-07,113.31,-0.005965,0.004432,0.004076,0.072499,0.166952,221913524,31482253977.0,Utilities,Power Generation,NYSE,Ameren Corporation Common Stock
+AEE,2026-12-07,113.31,-0.005965,0.004432,0.004076,0.072499,0.166953,221913524,31482253977.0,Utilities,Power Generation,NYSE,Ameren Corporation Common Stock
 AEF,2026-12-07,7.57,-0.046599,0.018843,-0.003947,-0.121169,0.220905,990256,833669813.0,Finance,Finance/Investors Services,AMEX,abrdn Emerging Markets ex-China Fund Inc. Common Stock
 AEG,2026-12-07,8.56,-0.002331,0.038835,0.031325,0.101223,0.156073,31959121,15360257739.0,Finance,Life Insurance,NYSE,Aegon Ltd. New York Registry Shares
 AEHL,2026-12-07,9.6,-0.261538,0.418021,-0.232,-0.454545,-0.969136,10202693,190909154.0,Consumer Discretionary,Telecommunications Equipment,NASDAQ,Antelope Enterprise Holdings Limited Class A Ordinary Shares
 AEHR,2026-12-07,45.89,-0.009924,-0.054009,-0.143364,-0.519879,0.854891,120363969,1687619945.0,Industrials,Electrical Products,NASDAQ,Aehr Test Systems Common Stock
 AEI,2026-12-07,2.73,-0.23743,0.358209,0.114286,-0.595556,-0.816162,356551,24892553.0,Finance,Real Estate,NASDAQ,Alset Inc. Common Stock (TX)
 AEIS,2026-12-07,211.2,-0.033896,-0.013407,0.072591,-0.309447,-0.035855,127193504,8963117627.0,Technology,Industrial Machinery/Components,NASDAQ,Advanced Energy Industries Inc. Common Stock
-AEM,2026-12-07,179.67,0.06,0.128034,-0.059628,0.113731,0.073956,415719594,92338064755.0,Basic Materials,Precious Metals,NYSE,Agnico Eagle Mines Limited Common Stock
+AEM,2026-12-07,179.67,0.06,0.128034,-0.059628,0.113732,0.073956,415719594,92338064755.0,Basic Materials,Precious Metals,NYSE,Agnico Eagle Mines Limited Common Stock
 AEMD,2026-12-07,5.22,-0.095321,-0.064516,-0.045704,-0.485714,-0.717838,163429,8591377.0,Health Care,Medical/Dental Instruments,NASDAQ,Aethlon Medical Inc. Common Stock
 AENT,2026-12-07,4.53,-0.029979,-0.047319,0.034247,-0.176364,-0.327893,212271,224310372.0,Consumer Discretionary,Durable Goods,NASDAQ,Alliance Entertainment Holding Corporation Class A Common Stock
 AEO,2026-12-07,20.07,-0.085649,-0.095131,0.00753,0.177744,-0.108091,120336204,3511910294.0,Consumer Discretionary,Clothing/Shoe/Accessory Stores,NYSE,American Eagle Outfitters Inc. Common Stock
@@ -204,7 +204,7 @@ AKA,2026-12-07,9.3,0.207792,0.23506,-0.069069,0.031728,-0.123716,75537,99048112.
 AKAM,2026-12-07,107.22,0.139426,0.201748,0.290408,-0.244238,0.284226,663147055,15687807365.0,Consumer Discretionary,Business Services,NASDAQ,Akamai Technologies Inc. Common Stock
 AKAN,2026-12-07,2.12,-0.541126,-0.178295,1.523809,-0.85529,-0.89965,80731018,5206302.0,Health Care, Medicinal Chemicals and Botanical Products ,NASDAQ,Akanda Corp. Common Shares
 AKBA,2026-12-07,0.341,-0.132316,-0.168293,-0.149626,-0.635684,-0.778571,3154255,103207662.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Akebia Therapeutics Inc. Common Stock
-AKO/A,2026-12-07,23.0,-0.034425,-0.03483,-0.09055,0.16004,0.055248,24062,0.0,,,NYSE,Embotelladora Andina S.A.
+AKO/A,2026-12-07,23.0,-0.034425,-0.03483,-0.09055,0.160039,0.055247,24062,0.0,,,NYSE,Embotelladora Andina S.A.
 AKO/B,2026-12-07,28.85,0.049091,0.012281,-0.008932,0.107937,0.11227,144936,0.0,,,NYSE,Embotelladora Andina S.A.
 AKR,2026-12-07,20.35,-0.00925,0.004938,0.027778,-0.06454,0.076406,30089873,2829142671.0,Real Estate,Real Estate Investment Trusts,NYSE,Acadia Realty Trust Common Stock
 AKTS,2026-12-07,17.22,-0.032041,0.045537,0.088496,-0.092251,,5642798,1009383016.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Aktis Oncology Inc. Common stock
@@ -247,7 +247,7 @@ ALP,2026-12-07,2.68,0.030769,0.150215,-0.106667,-0.816438,-0.967515,52202,450230
 ALPS,2026-12-07,0.605,0.025424,-0.418269,-0.633333,-0.831476,-0.9,60110,15836863.0,Health Care,Medical/Nursing Services,NASDAQ,ALPS Group Inc Ordinary Share
 ALPX,2026-12-07,10.04,0.004,0.004,0.002997,,,88026,0.0,Finance,Blank Checks,NASDAQ,Alpex Acquisition Corporation Class A Ordinary Shares
 ALRM,2026-12-07,66.97,0.012549,0.001945,0.029832,0.491869,0.285413,29179286,3353979646.0,Technology,Computer Software: Prepackaged Software,NASDAQ,Alarm.com Holdings Inc. Common Stock
-ALRS,2026-12-07,30.36,-0.065846,-0.070423,-0.102041,0.058074,0.411894,3285759,770579603.0,Finance,Major Banks,NASDAQ,Alerus Financial Corporation Common Stock
+ALRS,2026-12-07,30.36,-0.065846,-0.070423,-0.102041,0.058073,0.411894,3285759,770579603.0,Finance,Major Banks,NASDAQ,Alerus Financial Corporation Common Stock
 ALSN,2026-12-07,127.16,0.020955,0.0411,0.090674,0.106382,0.387517,82222428,10851536153.0,Consumer Discretionary,Auto Parts:O.E.M.,NYSE,Allison Transmission Holdings Inc. Common Stock
 ALT,2026-12-07,1.555,-0.009554,0.143382,-0.252404,-0.430403,-0.703244,7740279,331775014.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Altimmune Inc. Common Stock
 ALTG,2026-12-07,6.81,0.03653,0.477223,0.148398,0.059098,0.386965,3246250,242309282.0,Industrials,Industrial Machinery/Components,NYSE,Alta Equipment Group Inc. Class A Common Stock
@@ -294,13 +294,13 @@ AMRC,2026-12-07,21.53,-0.020919,-0.022696,-0.003702,-0.224424,-0.352481,11953935
 AMRN,2026-12-07,11.32,0.023508,0.047178,-0.024978,-0.202817,-0.315599,828684,235022057.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Amarin Corporation plc
 AMRO,2026-12-07,6.75,0.256983,0.14601,0.238532,,,567288,179998272.0,Industrials,Industrial Specialties,NASDAQ,Amaero Inc. Common Stock
 AMRX,2026-12-07,22.85,0.051058,0.043379,0.134558,0.666667,0.876026,45661212,8008266507.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Amneal Pharmaceuticals Inc. Class A Common Stock
-AMRZ,2026-12-07,42.91,-0.023663,0.057157,0.027478,-0.151098,-0.204374,159999345,23358672500.0,Industrials,Building Materials,NYSE,Amrize Ltd Ordinary Shares
+AMRZ,2026-12-07,42.91,-0.023663,0.057157,0.027478,-0.151097,-0.204374,159999345,23358672500.0,Industrials,Building Materials,NYSE,Amrize Ltd Ordinary Shares
 AMS,2026-12-07,0.9,-0.0625,-0.108911,-0.224138,-0.307692,-0.565217,18399,6607583.0,Health Care,Medical Specialities,AMEX,American Shared Hospital Services Common Stock
 AMSC,2026-12-07,23.6,-0.014202,0.108502,0.008978,-0.455468,-0.273175,20417987,1224943841.0,Consumer Discretionary,Metal Fabrications,NASDAQ,American Superconductor Corporation Common Stock
 AMSF,2026-12-07,17.54,-0.019674,-0.044717,-0.083728,-0.412777,-0.49583,8070468,328497762.0,Finance,Property-Casualty Insurers,NASDAQ,AMERISAFE Inc. Common Stock
 AMSS,2026-12-07,0.18,0.0,-0.1,-0.217391,-0.949153,,123743,2260300.0,Consumer Staples,Beverages (Production/Distribution),NASDAQ,AMASS Brands Inc. Common Stock
 AMST,2026-12-07,0.52,0.009709,0.069959,0.009709,-0.584,-0.779661,534112,3402648.0,Technology,Computer Software: Prepackaged Software,NASDAQ,Amesite Inc. Common Stock
-AMT,2026-12-07,188.84,0.023135,0.053148,0.000265,0.019058,0.098753,434008696,87085520358.0,Real Estate,Real Estate Investment Trusts,NYSE,American Tower Corporation (REIT) Common Stock
+AMT,2026-12-07,188.84,0.023135,0.053148,0.000265,0.019058,0.098754,434008696,87085520358.0,Real Estate,Real Estate Investment Trusts,NYSE,American Tower Corporation (REIT) Common Stock
 AMTB,2026-12-07,26.32,-0.06201,-0.065009,-0.108172,0.157837,0.384465,8597931,1042151522.0,Finance,Major Banks,NYSE,Amerant Bancorp Inc. Class A Common Stock
 AMTD,2026-12-07,10.74,-0.00093,-0.00831,-0.076526,-0.826214,9.633663,304152,17187127.0,Finance,Finance: Consumer Services,NYSE,AMTD IDEA Group American Depositary Shares each representing three hundred sixty (360) Class A Ordinary Shares
 AMTM,2026-12-07,25.33,0.058946,0.226634,0.192,0.120301,-0.122922,70643258,6294468696.0,Consumer Discretionary,Business Services,NYSE,Amentum Holdings Inc. Common Stock
@@ -329,7 +329,7 @@ ANT,2026-12-07,115.68,0.086707,0.319945,,,,28133577488,1665674926776.0,Technolog
 ANTA,2026-12-07,1.11,-0.112,-0.183824,-0.314815,-0.827907,-0.893167,31970,45120000.0,Finance,Investment Bankers/Brokers/Service,NASDAQ,Antalpha Platform Holding Company Class A Ordinary Shares
 ANTX,2026-12-07,6.12,0.224,0.190661,0.53,0.58961,4.563636,1958032,285782532.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,AN2 Therapeutics Inc. Common Stock
 ANVS,2026-12-07,1.85,0.927083,1.202381,1.202381,0.03352,-0.593407,3664570,100476482.0,Health Care,Biotechnology: Pharmaceutical Preparations,NYSE,Annovis Bio Inc. Common Stock
-AOD,2026-12-07,9.57,-0.028426,0.00843,-0.028035,0.004441,0.116618,4184369,0.0,Finance,Investment Managers,NYSE,abrdn Total Dynamic Dividend Fund Common Shares of Beneficial Interest
+AOD,2026-12-07,9.57,-0.028426,0.00843,-0.028035,0.00444,0.116618,4184369,0.0,Finance,Investment Managers,NYSE,abrdn Total Dynamic Dividend Fund Common Shares of Beneficial Interest
 AOMR,2026-12-07,4.99,-0.130662,-0.027291,-0.107347,-0.323482,-0.327838,954362,122360421.0,Finance,Real Estate,NYSE,Angel Oak Mortgage REIT Inc. Common Stock
 AON,2026-12-07,337.24,-0.014955,0.016212,0.007258,0.039965,-0.01574,339273198,70701378902.0,Finance,Specialty Insurers,NYSE,Aon plc Class A Ordinary Shares (Ireland)
 AORT,2026-12-07,19.65,0.013932,0.020779,-0.027709,-0.036292,-0.559318,12563081,972868054.0,Health Care,Medical/Dental Instruments,NYSE,Artivion Inc. Common Stock
@@ -352,7 +352,7 @@ APLM,2026-12-07,16.5,0.017263,-0.006623,-0.131579,0.178571,0.014136,143724,47205
 APMC,2026-12-07,10.02,-0.002985,0.0,0.005015,,,197869,0.0,Finance,Blank Checks,NASDAQ,AmperCap Acquisition Company Ordinary Shares
 APMD,2026-12-07,19.94,0.257251,0.189028,0.32053,,,5496625,854055431.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Apnimed Inc. Common Stock
 APO,2026-12-07,117.95,-0.045558,0.008637,0.015126,-0.067049,-0.131205,393846193,71158935024.0,Finance,Investment Managers,NYSE,Apollo Global Management Inc. (New) Common Stock
-APOG,2026-12-07,46.61,-0.009983,0.027331,0.018353,0.278165,0.273454,9817534,1002988752.0,Consumer Discretionary,Auto Parts:O.E.M.,NASDAQ,Apogee Enterprises Inc. Common Stock
+APOG,2026-12-07,46.61,-0.009983,0.027331,0.018353,0.278165,0.273453,9817534,1002988752.0,Consumer Discretionary,Auto Parts:O.E.M.,NASDAQ,Apogee Enterprises Inc. Common Stock
 APP,2026-12-07,389.04,-0.048569,0.040436,-0.005572,-0.309833,-0.437755,1815380410,128383988129.0,Technology,Computer Software: Programming Data Processing,NASDAQ,Applovin Corporation Class A Common Stock
 APPF,2026-12-07,216.59,0.036613,0.052021,-0.061324,0.313463,-0.079946,51623454,7762333040.0,Technology,Computer Software: Prepackaged Software,NASDAQ,AppFolio Inc. Class A Common Stock
 APPN,2026-12-07,53.88,-0.019115,-0.014811,0.044186,1.205485,0.31543,49082225,3998897732.0,Technology,Computer Software: Prepackaged Software,NASDAQ,Appian Corporation Class A Common Stock
@@ -386,7 +386,7 @@ ARCT,2026-12-07,9.1,0.023622,0.09375,-0.120773,0.27809,0.276297,5038769,29317707
 ARDC,2026-12-07,10.97,-0.041084,-0.017025,-0.036399,-0.069756,-0.089344,1329317,253210076.0,Finance,Investment Managers,NYSE,Ares Dynamic Credit Allocation Fund Inc. Common Shares
 ARDT,2026-12-07,16.75,0.026348,0.074407,-0.031792,0.896942,0.905575,20869223,2338134760.0,Health Care,Hospital/Nursing Management,NYSE,Ardent Health Inc. Common Stock
 ARDX,2026-12-07,3.2,-0.003115,0.035599,0.111111,-0.422383,-0.464883,16274693,864721582.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Ardelyx Inc. Common Stock
-ARE,2026-12-07,38.27,-0.111653,-0.080711,-0.145759,-0.216936,-0.107979,94853652,6903727968.0,Real Estate,Real Estate Investment Trusts,NYSE,Alexandria Real Estate Equities Inc. Common Stock
+ARE,2026-12-07,38.27,-0.111653,-0.080711,-0.145759,-0.216936,-0.10798,94853652,6903727968.0,Real Estate,Real Estate Investment Trusts,NYSE,Alexandria Real Estate Equities Inc. Common Stock
 AREC,2026-12-07,1.43,0.254386,0.375,0.311927,-0.326152,-0.515952,3258512,182435738.0,Energy,Coal Mining,NASDAQ,American Resources Corporation Class A Common Stock
 ARES,2026-12-07,131.99,-0.042718,0.016168,-0.014853,0.061941,-0.169289,249569103,45498129831.0,Finance,Investment Managers,NYSE,Ares Management Corporation Class A Common Stock
 ARGX,2026-12-07,1194.96,0.197535,0.266491,0.288769,0.3542,0.32601,408829350,73659338623.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),NASDAQ,argenx SE American Depositary Shares
@@ -568,7 +568,7 @@ BAK,2026-12-07,0.704,0.010043,-0.241379,-0.354128,-0.800567,-0.758904,1118463,28
 BALL,2026-12-07,66.59,0.010624,0.034735,0.01323,0.273374,0.375727,115262618,17425217279.0,Industrials,Containers/Packaging,NYSE,Ball Corporation Common Stock
 BALY,2026-12-07,8.92,-0.02193,-0.085128,-0.279483,-0.359655,-0.481094,767050,491223438.0,Consumer Discretionary,Hotels/Resorts,NYSE,Bally's Corporation Common Stock
 BAM,2026-12-07,52.65,-0.030387,0.06275,0.003742,0.167392,0.028629,163829696,86525104313.0,Real Estate,Building operators,NYSE,Brookfield Asset Management Inc Class A Limited Voting Shares
-BANC,2026-12-07,15.35,-0.064595,-0.079736,-0.146274,-0.192156,-0.176219,33963991,2481749798.0,Finance,Major Banks,NYSE,Banc of California Inc. Common Stock
+BANC,2026-12-07,15.35,-0.064595,-0.079736,-0.146274,-0.192156,-0.17622,33963991,2481749798.0,Finance,Major Banks,NYSE,Banc of California Inc. Common Stock
 BAND,2026-12-07,38.875,0.000386,-0.001156,-0.036316,-0.435285,1.616084,24835545,1234779461.0,Technology,Computer Software: Prepackaged Software,NASDAQ,Bandwidth Inc. Class A Common Stock
 BANF,2026-12-07,115.23,-0.043179,-0.047371,0.00026,0.050052,0.07331,25246220,3958975004.0,Finance,Major Banks,NASDAQ,BancFirst Corporation Common Stock
 BANL,2026-12-07,6.2,0.187739,0.69863,1.145329,0.238425,0.077374,54076,14593915.0,Energy,Oil Refining/Marketing,NASDAQ,CBL International Limited Class B Ordinary Shares
@@ -617,7 +617,7 @@ BCH,2026-12-07,36.79,-0.04367,-0.00217,-0.04837,0.012383,0.051999,11383452,18784
 BCHT,2026-12-07,0.81,-0.1,-0.068966,-0.295652,-0.595,-0.815909,127733,21250096.0,Industrials,Industrial Machinery/Components,AMEX,Birchtech Corp. Common Stock
 BCIC,2026-12-07,5.57,0.141393,0.107356,-0.081407,-0.181513,-0.507866,675237,69135095.0,Finance,Finance: Consumer Services,NASDAQ,BCP Investment Corporation Common Stock
 BCML,2026-12-07,28.9,-0.042729,-0.033445,-0.072529,-0.074013,0.020181,2833584,326620699.0,Finance,Major Banks,NASDAQ,BayCom Corp Common Stock
-BCO,2026-12-07,128.53,0.027911,0.084458,0.165805,0.274125,0.111476,50589769,5252689865.0,Industrials,Integrated Freight & Logistics,NYSE,Brinks Company (The) Common Stock
+BCO,2026-12-07,128.53,0.027911,0.084458,0.165805,0.274124,0.111476,50589769,5252689865.0,Industrials,Integrated Freight & Logistics,NYSE,Brinks Company (The) Common Stock
 BCPC,2026-12-07,159.87,-0.039589,-0.039647,-0.083472,0.007436,0.068794,33049662,5197816887.0,Industrials,Major Chemicals,NASDAQ,Balchem Corporation Common Stock
 BCRX,2026-12-07,7.43,-0.014589,0.0,-0.03381,-0.118624,-0.02108,25428290,1937463496.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),NASDAQ,BioCryst Pharmaceuticals Inc. Common Stock
 BCS,2026-12-07,21.47,0.000932,0.00374,-0.038513,-0.103956,-0.053769,107891393,72094559487.0,Finance,Commercial Banks,NYSE,Barclays PLC Common Stock
@@ -633,7 +633,7 @@ BDCI,2026-12-07,10.215,0.001471,0.002453,0.003438,0.016418,0.016418,375470,0.0,F
 BDJ,2026-12-07,8.56,0.014483,0.066423,0.038237,0.114491,0.169401,4962600,1517516721.0,Finance,Finance Companies,NYSE,Blackrock Enhanced Equity Dividend Trust
 BDL,2026-12-07,43.18,-0.026601,-0.1364,-0.262637,0.272385,0.441618,751210,85311897.0,Consumer Discretionary,Restaurants,AMEX,Flanigan's Enterprises Inc. Common Stock
 BDMD,2026-12-07,0.156,0.457944,0.879518,0.772727,-0.878125,-0.904294,2476443,5082492.0,Health Care,Medical/Dental Instruments,NASDAQ,Baird Medical Investment Holdings Ltd Ordinary Share
-BDN,2026-12-07,2.79,-0.037931,-0.034602,-0.138889,-0.079248,0.006798,6578024,484629914.0,Real Estate,Real Estate Investment Trusts,NYSE,Brandywine Realty Trust Common Stock
+BDN,2026-12-07,2.79,-0.037931,-0.034602,-0.138889,-0.079249,0.006798,6578024,484629914.0,Real Estate,Real Estate Investment Trusts,NYSE,Brandywine Realty Trust Common Stock
 BDRX,2026-12-07,2.7,0.232877,0.377551,0.08871,-0.896472,-0.986607,635233,1473114.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Biodexa Pharmaceuticals plc American Depositary Shs
 BDSX,2026-12-07,8.49,-0.009335,0.067925,-0.004689,-0.432107,0.106189,2319119,105229969.0,Health Care,Medical Specialities,NASDAQ,Biodesix Inc. Common Stock
 BDTX,2026-12-07,1.41,-0.084416,0.036765,-0.18732,-0.237838,-0.47191,1005800,86202383.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),NASDAQ,Black Diamond Therapeutics Inc. Common Stock
@@ -686,7 +686,7 @@ BH,2026-12-07,405.91,0.085843,0.115199,0.258909,0.354297,0.333782,22862816,99215
 BHAV,2026-12-07,10.14,0.002967,0.001976,0.001976,0.019096,,116128,0.0,Finance,Blank Checks,NASDAQ,BHAV Acquisition Corp Class A Ordinary Shares
 BHB,2026-12-07,37.05,-0.061788,-0.062974,-0.088863,0.052214,0.241345,2553444,635602093.0,Finance,Major Banks,AMEX,Bar Harbor Bankshares Inc. Common Stock
 BHC,2026-12-07,9.09,0.061916,0.091237,0.111247,0.778865,0.311688,29944349,3461967123.0,Health Care,Biotechnology: Pharmaceutical Preparations,NYSE,Bausch Health Companies Inc. Common Stock
-BHE,2026-12-07,57.86,-0.037111,-0.037111,-0.042053,-0.32565,0.245627,20161112,2141270966.0,Technology,Electrical Products,NYSE,Benchmark Electronics Inc. Common Stock
+BHE,2026-12-07,57.86,-0.037111,-0.037111,-0.042053,-0.32565,0.245628,20161112,2141270966.0,Technology,Electrical Products,NYSE,Benchmark Electronics Inc. Common Stock
 BHF,2026-12-07,35.76,-0.108896,-0.133301,-0.160563,-0.428206,-0.452793,49853298,2520186970.0,Finance,Life Insurance,NASDAQ,Brighthouse Financial Inc. Common Stock
 BHK,2026-12-07,8.1,-0.039146,-0.028777,-0.050696,-0.043651,-0.060833,2919927,0.0,Finance,Finance Companies,NYSE,Blackrock Core Bond Trust
 BHM,2026-12-07,7.75,0.054422,0.054422,0.068229,-0.19788,-0.13438,16732,32616837.0,Real Estate,Real Estate Investment Trusts,AMEX,Bluerock Homes Trust Inc. Class A Common Stock
@@ -721,10 +721,10 @@ BJRI,2026-12-07,65.17,0.00742,0.070115,0.170648,0.475436,0.751411,28981305,14589
 BKD,2026-12-07,9.01,-0.046561,-0.021716,0.0,-0.240944,-0.164193,70299598,2280681995.0,Health Care,Hospital/Nursing Management,NYSE,Brookdale Senior Living Inc. Common Stock
 BKE,2026-12-07,39.72,-0.084793,-0.124725,-0.053384,-0.094925,-0.225339,21992225,2104025367.0,Consumer Discretionary,Clothing/Shoe/Accessory Stores,NYSE,Buckle Inc. (The) Common Stock
 BKKT,2026-12-07,1.9,-0.11215,-0.233871,-0.55814,-0.765721,-0.864286,4313392,86643287.0,Finance,Finance: Consumer Services,NYSE,Bakkt Inc. Class A Common Stock
-BKNG,2026-12-07,148.69,-0.008072,0.025873,-0.074563,-0.081645,-0.279567,951738671,111934476191.0,Consumer Discretionary,Transportation Services,NASDAQ,Booking Holdings Inc. Common Stock
-BKR,2026-12-07,47.68,-0.004385,0.035621,0.000782,-0.258426,-0.015723,375797325,48551606545.0,Consumer Discretionary,Oil and Gas Field Machinery,NASDAQ,Baker Hughes Company Class A Common Stock
+BKNG,2026-12-07,148.69,-0.008072,0.025873,-0.074563,-0.081645,-0.279568,951738671,111934476191.0,Consumer Discretionary,Transportation Services,NASDAQ,Booking Holdings Inc. Common Stock
+BKR,2026-12-07,47.68,-0.004385,0.035621,0.000782,-0.258426,-0.015722,375797325,48551606545.0,Consumer Discretionary,Oil and Gas Field Machinery,NASDAQ,Baker Hughes Company Class A Common Stock
 BKSY,2026-12-07,15.03,-0.176438,-0.146023,-0.295359,-0.561552,-0.17824,21970059,665898218.0,Technology,Radio And Television Broadcasting And Communications Equipment,NYSE,BlackSky Technology Inc. Class A Common Stock
-BKT,2026-12-07,9.61,-0.02238,-0.013347,-0.035072,-0.029029,-0.034414,1414826,1440020719.0,Finance,Investment Bankers/Brokers/Service,NYSE,BlackRock Income Trust Inc. (The)
+BKT,2026-12-07,9.61,-0.02238,-0.013347,-0.035072,-0.029029,-0.034413,1414826,1440020719.0,Finance,Investment Bankers/Brokers/Service,NYSE,BlackRock Income Trust Inc. (The)
 BKTI,2026-12-07,58.12,0.005362,0.004667,-0.13176,-0.276755,-0.119661,3314713,223682921.0,Technology,Radio And Television Broadcasting And Communications Equipment,AMEX,BK Technologies Corporation Common Stock
 BKV,2026-12-07,11.44,-0.367606,-0.345163,-0.348148,-0.556933,-0.605517,29515051,1923332248.0,Energy,Oil & Gas Production,NYSE,BKV Corporation Common Stock
 BKYI,2026-12-07,2.11,0.065657,0.034314,-0.113445,-0.490338,-0.725974,358459,4294164.0,Technology,Computer Software: Prepackaged Software,NASDAQ,BIO-key International Inc. Common Stock
@@ -754,7 +754,7 @@ BLZE,2026-12-07,8.79,0.205761,0.144531,0.062878,0.156579,0.761523,14734289,60229
 BLZR,2026-12-07,10.33,0.002426,0.004864,0.007805,0.021256,0.026329,278533,0.0,Finance,Blank Checks,NASDAQ,Trailblazer Acquisition Corp. Class A Ordinary Shares
 BMA,2026-12-07,51.04,-0.073516,-0.012766,-0.116343,-0.388136,-0.384167,17639516,3235623368.0,Finance,Commercial Banks,NYSE,Banco Macro S.A.  ADR (representing Ten Class B Common Shares)
 BMBL,2026-12-07,6.0,0.0,0.003344,0.005025,1.105263,0.657459,14637744,929148090.0,Technology,Computer Software: Programming Data Processing,NASDAQ,Bumble Inc. Class A Common Stock
-BME,2026-12-07,46.63,0.019927,0.060887,0.020099,0.225989,0.260223,2091195,623785247.0,Finance,Trusts Except Educational Religious and Charitable,NYSE,Blackrock Health Sciences Trust
+BME,2026-12-07,46.63,0.019927,0.060887,0.020099,0.225989,0.260224,2091195,623785247.0,Finance,Trusts Except Educational Religious and Charitable,NYSE,Blackrock Health Sciences Trust
 BMEA,2026-12-07,0.528,-0.197568,-0.178849,-0.068783,-0.54087,-0.567213,568932,43141708.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Biomea Fusion Inc. Common Stock
 BMEZ,2026-12-07,17.44,0.019883,0.066015,0.009877,0.278515,0.225982,3264442,234419789.0,Finance,Trusts Except Educational Religious and Charitable,NYSE,BlackRock Health Sciences Term Trust Common Shares of Beneficial Interest
 BMGL,2026-12-07,0.45,0.212938,0.212938,-0.914934,-0.936975,-0.964286,3323015,5772397.0,Health Care,Medical/Nursing Services,NASDAQ,Basel Medical Group Ltd Ordinary Shares
@@ -788,7 +788,7 @@ BODI,2026-12-07,2.11,-0.109705,-0.200758,-0.503529,-0.786004,-0.810592,136844,15
 BOE,2026-12-07,10.56,-0.032967,-0.000946,-0.051001,-0.056421,-0.018851,1440318,0.0,Finance,Trusts Except Educational Religious and Charitable,NYSE,Blackrock Enhanced Global Dividend Trust Common Shares of Beneficial Interest
 BOF,2026-12-07,1.56,-0.087719,-0.098266,-0.071429,-0.570248,-0.534328,106454,32016558.0,Consumer Staples,Packaged Foods,NASDAQ,BranchOut Food Inc. Common Stock
 BOH,2026-12-07,62.6,-0.054809,-0.061343,-0.09167,-0.167959,-0.022766,26495985,2487210735.0,Finance,Major Banks,NYSE,Bank of Hawaii Corporation Common Stock
-BOKF,2026-12-07,115.34,-0.060214,-0.084167,-0.103781,-0.096101,0.014627,29682958,7127004073.0,Finance,Major Banks,NASDAQ,BOK Financial Corporation Common Stock
+BOKF,2026-12-07,115.34,-0.060214,-0.084167,-0.103781,-0.096101,0.014626,29682958,7127004073.0,Finance,Major Banks,NASDAQ,BOK Financial Corporation Common Stock
 BOLD,2026-12-07,2.74,0.096,0.113821,0.113821,0.916084,1.403509,388637,63396625.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Boundless Bio Inc. Common Stock
 BOLT,2026-12-07,5.04,-0.049057,0.005988,-0.229358,0.067797,-0.070111,316685,14080446.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Bolt Biotherapeutics Inc. Common Stock
 BON,2026-12-07,1.14,0.0,0.325581,0.027027,-0.136364,-0.363128,18608,9348132.0,Health Care, Medicinal Chemicals and Botanical Products ,NASDAQ,Bon Natural Life Limited Class A Ordinary Shares
@@ -802,7 +802,7 @@ BOX,2026-12-07,49.06,0.11096,0.077058,0.169487,0.847834,0.55155,129625070,692795
 BOXL,2026-12-07,0.215,-0.610507,-0.747059,-0.89196,-0.948736,-0.992618,1857643,232253.0,Real Estate,Other Consumer Services,NASDAQ,Boxlight Corporation Class A Common Stock
 BP,2026-12-07,44.46,0.020193,0.047843,0.009889,0.041241,0.301714,287447158,115764882332.0,Energy,Integrated oil Companies,NYSE,BP p.l.c. Common Stock
 BPAC,2026-12-07,10.33,0.000969,0.000969,0.009775,0.021761,,128440,0.0,,,NASDAQ,Blueport Acquisition Ltd Class A Ordinary Shares
-BPOP,2026-12-07,141.49,-0.044567,-0.02461,-0.090864,-0.068859,0.243656,76697300,8909363916.0,Finance,Major Banks,NASDAQ,Popular Inc. Common Stock
+BPOP,2026-12-07,141.49,-0.044567,-0.02461,-0.090864,-0.068859,0.243657,76697300,8909363916.0,Finance,Major Banks,NASDAQ,Popular Inc. Common Stock
 BPRE,2026-12-07,11.68,-0.020956,0.015652,-0.03328,-0.134996,,10316761,0.0,,,NYSE,Bluerock Private Real Estate Fund Common Shares of Beneficial Interest
 BPRN,2026-12-07,41.72,-0.043339,-0.039595,-0.05482,0.207339,0.298164,1865676,288984963.0,Finance,Major Banks,NASDAQ,Princeton Bancorp Inc. Common Stock (PA)
 BQ,2026-12-07,0.471,0.017279,-0.042683,0.118765,-0.404551,-0.802929,33132,3675840.0,Consumer Discretionary,Other Specialty Stores,AMEX,Boqii Holding Limited Class A Ordinary Shares
@@ -822,7 +822,7 @@ BRID,2026-12-07,4.9,-0.064885,-0.023904,-0.09427,-0.318498,-0.366106,23966,45202
 BRK/A,2026-12-07,865565.0,0.005536,0.007419,0.010452,0.191114,0.14523,160906515,1278064540545.0,,,NYSE,Berkshire Hathaway Inc.
 BRK/B,2026-12-07,576.28,0.003762,0.006849,0.009441,0.183327,0.142642,2768563345,1282892841339.0,,,NYSE,Berkshire Hathaway Inc.
 BRKH,2026-12-07,10.08,-0.011765,0.001988,0.003984,,,61337,0.0,Finance,Blank Checks,NASDAQ,Burtech Acquisition Corp II Class A Ordinary Shares
-BRKR,2026-12-07,59.95,-0.009418,-0.012193,-0.022182,0.06739,0.25347,119109398,9294684351.0,Industrials,Biotechnology: Laboratory Analytical Instruments,NASDAQ,Bruker Corporation Common Stock
+BRKR,2026-12-07,59.95,-0.009418,-0.012193,-0.022182,0.067389,0.25347,119109398,9294684351.0,Industrials,Biotechnology: Laboratory Analytical Instruments,NASDAQ,Bruker Corporation Common Stock
 BRLS,2026-12-07,0.8,-0.058824,0.066667,-0.116998,-0.470199,-0.57672,2865,20486726.0,Consumer Staples,Packaged Foods,NASDAQ,Borealis Foods Inc. Class A Common Shares
 BRLT,2026-12-07,1.09,-0.076271,-0.009091,-0.248276,-0.113821,-0.443878,76367,112344360.0,Consumer Discretionary,Consumer Specialties,NASDAQ,Brilliant Earth Group Inc. Class A Common Stock
 BRN,2026-12-07,0.77,-0.025317,-0.0375,-0.104651,-0.266667,-0.306306,24421,11261649.0,Energy,Oil & Gas Production,AMEX,Barnwell Industries Inc. Common Stock
@@ -830,7 +830,7 @@ BRNX,2026-12-07,0.821,-0.012034,-0.23271,-0.496936,-0.97466,-0.99915,915710,8859
 BRO,2026-12-07,75.65,-0.013818,0.040148,0.048946,0.310656,-0.024931,164288244,24959810132.0,Finance,Specialty Insurers,NYSE,Brown & Brown Inc. Common Stock
 BROS,2026-12-07,35.8,-0.030861,0.029623,0.060112,-0.363556,-0.387301,134664069,6171852885.0,Consumer Discretionary,Restaurants,NYSE,Dutch Bros Inc. Class A Common Stock
 BRRK,2026-12-07,9.85,0.002035,0.004077,,,,368399,0.0,,,NASDAQ,Bluerock Acquisition Corp. II Class A Ordinary Shares
-BRSL,2026-12-07,8.7,-0.012486,0.004619,-0.097872,-0.190026,-0.367922,19022429,1627290000.0,Consumer Discretionary,Services-Misc. Amusement & Recreation,NYSE,Brightstar Lottery PLC Trading under the Legal Name to begin at the market open on July 21 2025. Ordinary Shares
+BRSL,2026-12-07,8.7,-0.012486,0.004619,-0.097872,-0.190026,-0.367923,19022429,1627290000.0,Consumer Discretionary,Services-Misc. Amusement & Recreation,NYSE,Brightstar Lottery PLC Trading under the Legal Name to begin at the market open on July 21 2025. Ordinary Shares
 BRSP,2026-12-07,3.22,-0.02719,-0.006173,-0.035928,-0.372005,-0.362868,6876831,408316301.0,Real Estate,Real Estate Investment Trusts,NYSE,BrightSpire Capital Inc. Class A Common Stock
 BRT,2026-12-07,12.43,-0.066116,0.0,-0.01035,-0.12532,-0.0792,934390,235547021.0,Real Estate,Real Estate Investment Trusts,NYSE,BRT Apartments Corp. (MD) Common Stock
 BRTM,2026-12-07,9.8,0.0,0.001021,0.004098,,,653166,0.0,Finance,Blank Checks,NASDAQ,B&R Technology Merger Corp. Class A Ordinary Shares
@@ -843,7 +843,7 @@ BSAA,2026-12-07,10.57,-0.001889,0.0,-0.008257,-0.077661,0.0455,5894,0.0,Finance,
 BSAC,2026-12-07,30.85,-0.045778,0.0026,-0.045778,0.029019,0.089617,9810091,14665819818.0,Finance,Commercial Banks,NYSE,Banco Santander - Chile ADS
 BSBK,2026-12-07,9.145,0.002741,-0.002726,-0.025053,0.019509,0.103136,42850,116606319.0,Finance,Banks,NASDAQ,Bogota Financial Corp. Common Stock
 BSEM,2026-12-07,0.7,0.230228,-0.041096,-0.380531,-0.809783,-0.823009,297716,12849683.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),NASDAQ,BioStem Technologies Inc. Common Stock
-BSET,2026-12-07,19.41,0.019433,0.0,-0.099656,0.35942,0.331745,811846,168615026.0,Consumer Discretionary,Home Furnishings,NASDAQ,Bassett Furniture Industries Incorporated Common Stock
+BSET,2026-12-07,19.41,0.019433,0.0,-0.099656,0.359419,0.331745,811846,168615026.0,Consumer Discretionary,Home Furnishings,NASDAQ,Bassett Furniture Industries Incorporated Common Stock
 BSIN,2026-12-07,1.24,0.203884,0.362637,-0.067669,0.252525,0.169811,2845641,63432818.0,Energy,Oil & Gas Production,NASDAQ,Big Sky Industrial Inc. Common Stock
 BSL,2026-12-07,12.87,0.0,0.005469,0.004977,0.036668,0.019675,673199,0.0,Finance,Trusts Except Educational Religious and Charitable,NYSE,Blackstone Senior Floating Rate 2027 Term Fund Common Shares of Beneficial Interest
 BSP,2026-12-07,42.34,-0.017861,-0.104294,-0.001651,,,167786430,28841725329.0,Technology,Computer Software: Programming Data Processing,NASDAQ,Bending Spoons S.p.A. Ordinary Shares
@@ -852,7 +852,7 @@ BST,2026-12-07,42.56,0.002136,0.056484,0.036908,0.0537,0.255711,6168173,96674612
 BSTZ,2026-12-07,24.48,0.018233,0.056954,0.047651,-0.071962,0.278496,5870729,553502593.0,Finance,Trusts Except Educational Religious and Charitable,NYSE,BlackRock Science and Technology Term Trust Common Shares of Beneficial Interest
 BSVN,2026-12-07,53.85,-0.046058,-0.043857,-0.077753,0.211514,0.314419,1822719,586910405.0,Finance,Major Banks,NASDAQ,Bank7 Corp. Common stock
 BSX,2026-12-07,44.2,-0.013393,0.044177,0.033918,-0.092402,-0.54676,614146387,65219047624.0,Health Care,Medical/Dental Instruments,NYSE,Boston Scientific Corporation Common Stock
-BSY,2026-12-07,42.3,0.012204,0.011721,-0.050818,0.286311,-0.012902,92440877,12947380327.0,Technology,Computer Software: Prepackaged Software,NASDAQ,Bentley Systems Incorporated Class B Common Stock
+BSY,2026-12-07,42.3,0.012204,0.011721,-0.050818,0.286312,-0.012902,92440877,12947380327.0,Technology,Computer Software: Prepackaged Software,NASDAQ,Bentley Systems Incorporated Class B Common Stock
 BTBD,2026-12-07,1.47,0.0,0.006849,-0.057692,0.267241,-0.075472,12200,9586322.0,Consumer Discretionary,Restaurants,NASDAQ,BT Brands Inc. Common Stock
 BTBT,2026-12-07,0.532,-0.020258,-0.06338,-0.275204,-0.701124,-0.76036,16253693,202238584.0,Finance,Finance: Consumer Services,NASDAQ,Bit Digital Inc. Ordinary Shares
 BTCS,2026-12-07,0.56,-0.02439,-0.084967,-0.395901,-0.585185,-0.831832,333767,31935417.0,Finance,Finance: Consumer Services,NASDAQ,BTCS Inc. Common Stock
@@ -872,10 +872,10 @@ BTT,2026-12-07,22.01,-0.004523,0.001365,-0.027952,-0.016189,0.000691,3145994,0.0
 BTTC,2026-12-07,0.268,0.08502,0.207207,-0.042857,-0.708696,-0.915723,23677,3900710.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),NASDAQ,Black Titan Corporation Ordinary Shares
 BTU,2026-12-07,15.27,-0.143098,-0.043832,-0.043187,-0.45424,-0.466982,41666358,1940038500.0,Energy,Coal Mining,NYSE,Peabody Energy Corporation Common Stock 
 BTX,2026-12-07,7.39,-0.001351,0.029248,-0.015901,-0.122684,0.185165,5704975,1780261114.0,,,NYSE,BlackRock Technology and Private Equity Term Trust Common Shares of Beneficial Interest
-BTZ,2026-12-07,9.34,-0.03112,-0.004264,-0.019304,-0.025425,-0.044541,4304633,1011602925.0,Finance,Finance/Investors Services,NYSE,BlackRock Credit Allocation Income Trust
+BTZ,2026-12-07,9.34,-0.03112,-0.004264,-0.019304,-0.025426,-0.04454,4304633,1011602925.0,Finance,Finance/Investors Services,NYSE,BlackRock Credit Allocation Income Trust
 BUD,2026-12-07,79.53,0.026723,0.005818,-0.04751,0.016668,0.326985,165364476,154043312848.0,Consumer Staples,Beverages (Production/Distribution),NYSE,Anheuser-Busch Inbev SA Sponsored ADR (Belgium)
 BUDA,2026-12-07,6.26,0.07931,0.242064,-0.044275,-0.263529,,91558,78370272.0,Consumer Staples,Beverages (Production/Distribution),AMEX,Buda Juice Inc. Common Stock
-BUI,2026-12-07,24.38,0.023023,0.080664,0.029008,0.009156,0.129563,2563752,0.0,Finance,Trusts Except Educational Religious and Charitable,NYSE,BlackRock Utility Infrastructure & Power Opportunities Trust
+BUI,2026-12-07,24.38,0.023023,0.080664,0.029008,0.009156,0.129562,2563752,0.0,Finance,Trusts Except Educational Religious and Charitable,NYSE,BlackRock Utility Infrastructure & Power Opportunities Trust
 BULL,2026-12-07,3.81,-0.072993,-0.14382,-0.22561,-0.328042,-0.597677,53144359,2095102094.0,Finance,Investment Bankers/Brokers/Service,NASDAQ,Webull Corporation Class A Ordinary Shares
 BUR,2026-12-07,3.6,-0.045093,0.071429,0.002786,-0.187359,-0.607222,7009932,810307768.0,Finance,Finance: Consumer Services,NYSE,Burford Capital Limited Ordinary Shares
 BURL,2026-12-07,219.11,-0.088978,-0.068251,-0.112052,-0.302197,-0.193796,365510487,14161345520.0,Consumer Discretionary,Department/Specialty Retail Stores,NYSE,Burlington Stores Inc. Common Stock
@@ -931,7 +931,7 @@ CAE,2026-12-07,28.91,0.028826,0.053956,0.076723,0.151793,0.056652,20629987,92189
 CAES,2026-12-07,10.05,0.000996,0.000996,-0.000994,,,1147192,0.0,Finance,Blank Checks,NASDAQ,Cantor Equity Partners VII Inc. Class A Ordinary Shares
 CAF,2026-12-07,16.45,-0.050231,0.058559,0.004274,-0.140094,0.019394,650174,0.0,Finance,Investment Managers,NYSE,Morgan Stanley China A Share Fund Inc. Common Stock
 CAG,2026-12-07,14.51,-0.018932,-0.023553,-0.0479,0.128961,-0.089708,180706260,6927241112.0,Consumer Staples,Packaged Foods,NYSE,ConAgra Brands Inc. Common Stock
-CAH,2026-12-07,268.01,-0.045582,-0.01456,-0.013654,0.316597,0.360676,499464598,62434633249.0,Health Care,Other Pharmaceuticals,NYSE,Cardinal Health Inc. Common Stock
+CAH,2026-12-07,268.01,-0.045582,-0.01456,-0.013654,0.316597,0.360675,499464598,62434633249.0,Health Care,Other Pharmaceuticals,NYSE,Cardinal Health Inc. Common Stock
 CAI,2026-12-07,17.38,-0.044004,-0.085263,-0.311138,0.076828,-0.397782,77026242,5081821411.0,Health Care,Medical Specialities,NASDAQ,Caris Life Sciences Inc. Common Stock
 CAII,2026-12-07,10.08,0.000993,0.001988,0.005988,,,351142,0.0,Finance,Blank Checks,NASDAQ,Collective Acquisition Corp. II Class A Ordinary Shares
 CAKE,2026-12-07,104.51,-0.06353,-0.049218,-0.018421,0.563178,1.258392,145974142,5408315202.0,Consumer Discretionary,Restaurants,NASDAQ,Cheesecake Factory Incorporated (The) Common Stock
@@ -974,7 +974,7 @@ CBC,2026-12-07,34.87,-0.040451,-0.061625,-0.072802,0.244972,0.524771,33739217,87
 CBFV,2026-12-07,38.79,-0.01172,-0.056434,-0.040391,0.143583,0.162921,347901,199856217.0,Finance,Major Banks,NASDAQ,CB Financial Services Inc. Common Stock
 CBIO,2026-12-07,22.61,0.191882,0.683544,0.669867,0.308449,0.729916,13881820,928823155.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Crescent Biopharma Inc. Common Stock
 CBK,2026-12-07,31.31,-0.038981,-0.021257,-0.041335,0.042465,0.286634,959096,435572895.0,Finance,Major Banks,NASDAQ,Commercial Bancgroup Inc. Common Stock
-CBL,2026-12-07,50.6,-0.009397,0.009778,0.069315,0.079755,0.473948,10688922,1584787213.0,Real Estate,Real Estate Investment Trusts,NYSE,CBL & Associates Properties Inc. Common Stock
+CBL,2026-12-07,50.6,-0.009397,0.009778,0.069315,0.079754,0.473948,10688922,1584787213.0,Real Estate,Real Estate Investment Trusts,NYSE,CBL & Associates Properties Inc. Common Stock
 CBLL,2026-12-07,29.42,-0.009761,0.004438,0.106431,0.62183,0.491886,14364574,1146409495.0,Health Care,Biotechnology: Electromedical & Electrotherapeutic Apparatus,NASDAQ,CeriBell Inc. Common Stock
 CBNA,2026-12-07,52.02,0.00386,-0.002301,0.026846,0.423256,0.587428,1089096,339639648.0,Finance,Major Banks,NYSE,Chain Bridge Bancorp Inc. Class A Common Stock
 CBNK,2026-12-07,38.56,-0.053045,-0.054902,-0.087337,0.184615,0.373219,2828994,642281213.0,Finance,Major Banks,NASDAQ,Capital Bancorp Inc. Common Stock
@@ -1068,7 +1068,7 @@ CGEM,2026-12-07,10.54,-0.019535,0.134553,-0.068081,-0.206325,-0.004721,9786353,7
 CGEN,2026-12-07,2.29,0.090476,0.205263,0.168367,0.122549,0.516556,578824,227948973.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),NASDAQ,Compugen Ltd. Ordinary Shares
 CGNT,2026-12-07,7.8,-0.05569,0.003861,-0.035847,-0.139073,-0.098266,2315511,597854082.0,Technology,Computer Software: Prepackaged Software,NASDAQ,Cognyte Software Ltd. Ordinary Shares
 CGNX,2026-12-07,48.86,-0.019466,0.008046,0.02448,-0.214323,0.279464,99473005,8420586781.0,Industrials,Industrial Machinery/Components,NASDAQ,Cognex Corporation Common Stock
-CGO,2026-12-07,11.07,-0.029798,-0.018617,-0.05308,-0.144812,0.050111,181663,0.0,Finance,Investment Managers,NASDAQ,Calamos Global Total Return Fund Common Stock
+CGO,2026-12-07,11.07,-0.029798,-0.018617,-0.05308,-0.144812,0.05011,181663,0.0,Finance,Investment Managers,NASDAQ,Calamos Global Total Return Fund Common Stock
 CGON,2026-12-07,84.6,-0.060626,0.013052,0.113304,0.555147,0.953811,198363303,7570671320.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),NASDAQ,CG Oncology Inc. Common stock
 CGTL,2026-12-07,1.712,0.122623,-0.150372,-0.286667,-0.702002,-0.843653,11368,3060274.0,Technology,Retail: Computer Software & Peripheral Equipment,NASDAQ,Creative Global Technology Holdings Limited Class A Ordinary Shares
 CGTX,2026-12-07,0.8,-0.166667,0.431127,0.164483,-0.338843,-0.537572,631898,79409186.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),NASDAQ,Cognition Therapeutics Inc. Common Stock
@@ -1095,7 +1095,7 @@ CHOW,2026-12-07,3.52,0.11041,0.053892,0.057057,0.083077,-0.962869,227794,1239605
 CHPG,2026-12-07,10.54,-0.001894,0.000475,0.00095,0.018357,0.035363,334113,0.0,,,NASDAQ,ChampionsGate Acquisition Corporation Class A Ordinary Share
 CHPT,2026-12-07,7.46,-0.171111,-0.190011,-0.356342,0.034674,-0.284756,12543195,279815882.0,Miscellaneous,Industrial Machinery/Components,NYSE,ChargePoint Holdings Inc. Common Stock
 CHR,2026-12-07,1.19,0.008475,0.178218,-0.016529,-0.42233,-0.801667,19028,2896869.0,Technology,EDP Services,NASDAQ,Cheer Holding Inc. Class A Ordinary Share
-CHRD,2026-12-07,126.6,-0.070212,-0.039964,-0.063612,-0.067465,0.346038,120561532,6780325276.0,Energy,Oil & Gas Production,NASDAQ,Chord Energy Corporation Common Stock
+CHRD,2026-12-07,126.6,-0.070212,-0.039964,-0.063612,-0.067465,0.346039,120561532,6780325276.0,Energy,Oil & Gas Production,NASDAQ,Chord Energy Corporation Common Stock
 CHRN,2026-12-07,11.36,0.183333,0.263626,0.056744,-0.398624,1.648019,2626147,2032036470.0,Industrials,Industrial Machinery/Components,NASDAQ,ChronoScale Holdings Corporation Common Stock
 CHRS,2026-12-07,0.46,0.006565,0.303116,-0.402597,-0.676056,-0.616667,1759437,82631617.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),NASDAQ,Coherus Oncology Inc. Common Stock
 CHRW,2026-12-07,146.99,0.027488,0.076252,0.177926,-0.211937,-0.050484,250615419,17055593334.0,Industrials,Integrated Freight & Logistics,NASDAQ,C.H. Robinson Worldwide Inc. Common Stock
@@ -1170,7 +1170,7 @@ CMBT,2026-12-07,19.55,0.075949,0.161616,0.175586,0.356697,0.909758,15842247,5478
 CMC,2026-12-07,60.04,0.012991,0.0491,-0.035967,-0.178336,-0.091151,60686500,6793556879.0,Industrials,Steel/Iron Ore,NYSE,Commercial Metals Company Common Stock
 CMCL,2026-12-07,19.02,0.095622,0.107889,-0.099645,-0.02052,-0.197295,2944277,366786449.0,Basic Materials,Precious Metals,AMEX,Caledonia Mining Corporation Plc Common Shares
 CMCM,2026-12-07,1.85,0.114458,0.03352,-0.199134,-0.552058,-0.730713,39030,56428267.0,Technology,Computer Software: Prepackaged Software,NYSE,Cheetah Mobile Inc. American Depositary Shares each representing fifty (50) Class A Ordinary Shares
-CMCO,2026-12-07,19.73,-0.028079,0.057342,0.11975,0.595581,0.168373,8573596,603697474.0,Industrials,Construction/Ag Equipment/Trucks,NASDAQ,Columbus McKinnon Corporation Common Stock
+CMCO,2026-12-07,19.73,-0.028079,0.057342,0.11975,0.595581,0.168372,8573596,603697474.0,Industrials,Construction/Ag Equipment/Trucks,NASDAQ,Columbus McKinnon Corporation Common Stock
 CMCSA,2026-12-07,25.16,-0.017188,0.017799,0.03157,0.090035,0.035647,678500781,86843410929.0,Telecommunications,Cable & Other Pay Television Services,NASDAQ,Comcast Corporation Class A Common Stock
 CMCT,2026-12-07,4.69,-0.194158,-0.194158,0.271003,0.332386,-0.98785,301557,21431215.0,Real Estate,Real Estate Investment Trusts,NASDAQ,Creative Media & Community Trust Corporation Common stock
 CMDB,2026-12-07,17.93,0.015864,-0.033423,-0.029762,0.077524,0.069171,732943,442657522.0,Consumer Discretionary,Marine Transportation,NYSE,Costamare Bulkers Holdings Limited Common Stock
@@ -1254,7 +1254,7 @@ CORT,2026-12-07,71.62,0.066091,0.081057,-0.015803,-0.023319,-0.168273,72442047,8
 CORZ,2026-12-07,11.22,-0.088546,-0.092233,-0.045918,-0.58674,-0.344243,206730180,3773385902.0,Finance,Finance: Consumer Services,NASDAQ,Core Scientific Inc. Common Stock
 COSM,2026-12-07,3.06,0.077465,0.172414,9.032786,12.304347,5.623376,524120,16426915.0,Health Care,Other Pharmaceuticals,NASDAQ,Cosmos Health Inc. Common Stock
 COSO,2026-12-07,26.33,-0.056611,-0.052537,-0.062677,0.015883,0.163986,1497959,315300101.0,Finance,Major Banks,NYSE,CoastalSouth Bancshares Inc. Common Stock
-COST,2026-12-07,1096.73,0.015745,0.026987,0.070219,0.160299,0.267705,2758492830,489719968754.0,Consumer Discretionary,Department/Specialty Retail Stores,NASDAQ,Costco Wholesale Corporation Common Stock
+COST,2026-12-07,1096.73,0.015745,0.026987,0.070219,0.160299,0.267704,2758492830,489719968754.0,Consumer Discretionary,Department/Specialty Retail Stores,NASDAQ,Costco Wholesale Corporation Common Stock
 COTY,2026-12-07,4.46,0.013636,0.112219,0.101235,1.298969,0.292754,27061145,3935196892.0,Consumer Discretionary,Package Goods/Cosmetics,NYSE,Coty Inc. Class A Common Stock
 COUR,2026-12-07,3.82,0.026882,0.055249,0.02139,-0.277883,-0.547393,23303108,987870000.0,Technology,Computer Software: Prepackaged Software,NYSE,Coursera Inc. Common Stock
 COYA,2026-12-07,3.23,-0.165375,0.015723,0.080268,-0.29011,-0.463455,491343,81867893.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Coya Therapeutics Inc. Common Stock
@@ -1283,13 +1283,13 @@ CRAC,2026-12-07,10.36,0.00339,0.005337,0.006803,0.024728,,147405,0.0,,,NASDAQ,Cr
 CRAI,2026-12-07,233.37,0.009735,0.056546,0.184245,0.617914,0.249408,25130917,1477445264.0,Consumer Discretionary,Other Consumer Services,NASDAQ,CRA International Inc. Common Stock
 CRAN,2026-12-07,10.15,0.0,0.000986,0.002964,0.007944,,1654884,0.0,Finance,Blank Checks,NASDAQ,Crane Harbor Acquisition Corp. II Class A Ordinary Shares
 CRAQ,2026-12-07,10.5,0.000953,0.002387,0.005747,0.023392,0.041667,872259,0.0,Finance,Blank Checks,NASDAQ,Cal Redwood Acquisition Corp. Class A Ordinary Shares
-CRBG,2026-12-07,33.97,-0.050056,0.003249,-0.00352,0.271916,0.157032,129825815,15232653148.0,Finance,Life Insurance,NYSE,Corebridge Financial Inc. Common Stock
+CRBG,2026-12-07,33.97,-0.050056,0.003249,-0.00352,0.271916,0.157031,129825815,15232653148.0,Finance,Life Insurance,NYSE,Corebridge Financial Inc. Common Stock
 CRBP,2026-12-07,2.89,-0.030201,0.19917,-0.058632,-0.617725,-0.717773,2106740,61614212.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Corbus Pharmaceuticals Holdings Inc. Common Stock
 CRBU,2026-12-07,0.343,-0.033803,0.113636,-0.23608,-0.813587,-0.819474,747555,34852649.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),NASDAQ,Caribou Biosciences Inc. Common Stock
 CRC,2026-12-07,44.76,-0.000286,0.030022,-0.037754,-0.241129,-0.031537,34926545,3884575743.0,Energy,Oil & Gas Production,NYSE,California Resources Corporation Common Stock
 CRCL,2026-12-07,45.57,-0.057497,-0.112388,-0.328668,-0.447837,-0.467765,558736250,11462792687.0,Finance,Finance: Consumer Services,NYSE,Circle Internet Group Inc. Class A Common Stock
 CRCT,2026-12-07,9.88,0.110112,0.130435,0.125285,1.412578,1.075795,10831887,1941321171.0,Technology,Industrial Machinery/Components,NASDAQ,Cricut Inc. Class A Common Stock
-CRD/A,2026-12-07,11.66,-0.024268,-0.005968,0.018062,0.105754,0.088747,539943,0.0,,,NYSE,Crawford & Company
+CRD/A,2026-12-07,11.66,-0.024268,-0.005968,0.018062,0.105754,0.088748,539943,0.0,,,NYSE,Crawford & Company
 CRD/B,2026-12-07,10.74,-0.05872,-0.009225,-0.036722,0.098738,0.064359,67236,0.0,,,NYSE,Crawford & Company
 CRDF,2026-12-07,0.77,-0.214286,-0.060976,-0.0375,-0.486667,-0.635071,1579203,65558056.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),NASDAQ,Cardiff Oncology Inc. Common Stock
 CRDL,2026-12-07,0.868,-0.053435,-0.059588,-0.127638,-0.196296,-0.173333,342466,114357730.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),NASDAQ,Cardiol Therapeutics Inc. Class A Common Shares
@@ -1323,7 +1323,7 @@ CRVL,2026-12-07,91.33,-0.020064,0.059144,0.098244,0.525217,0.32037,17476728,4672
 CRVO,2026-12-07,2.04,0.02,0.102703,0.43662,-0.298969,-0.765247,1954232,32148148.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,CervoMed Inc. Common Stock
 CRVS,2026-12-07,11.4,-0.037162,0.170431,0.081594,0.022422,0.293984,10817770,1045978762.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Corvus Pharmaceuticals Inc. Common Stock
 CRWD,2026-12-07,245.47,0.043487,0.174666,0.13172,0.490429,0.917622,2966100533,275488756029.0,Technology,Computer Software: Prepackaged Software,NASDAQ,CrowdStrike Holdings Inc. Class A Common Stock
-CRWS,2026-12-07,2.28,-0.042017,-0.021459,-0.069388,-0.146739,-0.083552,152032,25548721.0,Consumer Discretionary,Textiles,NASDAQ,Crown Crafts Inc Common Stock
+CRWS,2026-12-07,2.28,-0.042017,-0.021459,-0.069388,-0.146739,-0.083553,152032,25548721.0,Consumer Discretionary,Textiles,NASDAQ,Crown Crafts Inc Common Stock
 CRWV,2026-12-07,45.23,-0.056922,-0.064142,-0.025216,-0.558171,-0.487769,3541155825,26638422180.0,Technology,Computer Software: Prepackaged Software,NASDAQ,CoreWeave Inc. Class A Common Stock
 CSAI,2026-12-07,0.379,-0.240481,-0.232793,-0.759212,-0.965763,-0.988619,1276056,501070.0,Technology,Computer Software: Programming Data Processing,NASDAQ,Cloudastructure Inc. Class A Common Stock
 CSBR,2026-12-07,4.67,0.008639,0.026374,-0.025052,-0.171986,-0.226821,26851,64164603.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),NASDAQ,Champions Oncology Inc. Common Stock
@@ -1331,8 +1331,8 @@ CSCO,2026-12-07,110.64,0.127484,0.142975,0.178903,-0.102018,0.445278,2310511279,
 CSGP,2026-12-07,33.24,-0.002999,0.100662,0.088052,-0.004492,-0.511248,151248599,13456171935.0,Finance,Real Estate,NASDAQ,CoStar Group Inc. Common Stock
 CSHR,2026-12-07,3.15,-0.192308,-0.166667,-0.166667,-0.251781,,2145449,407200846.0,Finance,Investment Bankers/Brokers/Service,NASDAQ,CoinShares PLC Ordinary Shares
 CSIQ,2026-12-07,3.51,-0.304951,-0.383128,-0.684353,-0.794014,-0.852768,27378531,266519725.0,Technology,Semiconductors,NASDAQ,Canadian Solar Inc. Common Shares (ON)
-CSL,2026-12-07,413.88,0.006248,0.058544,0.10508,0.232465,0.295111,136161926,16257523814.0,Industrials,Specialty Chemicals,NYSE,Carlisle Companies Incorporated Common Stock
-CSPI,2026-12-07,8.49,0.049444,0.112713,0.171034,0.026801,-0.331373,124504,86895160.0,Technology,EDP Services,NASDAQ,CSP Inc. Common Stock
+CSL,2026-12-07,413.88,0.006248,0.058544,0.10508,0.232465,0.295112,136161926,16257523814.0,Industrials,Specialty Chemicals,NYSE,Carlisle Companies Incorporated Common Stock
+CSPI,2026-12-07,8.49,0.049444,0.112713,0.171034,0.026801,-0.331374,124504,86895160.0,Technology,EDP Services,NASDAQ,CSP Inc. Common Stock
 CSQ,2026-12-07,18.26,-0.032326,-0.002731,-0.035803,-0.045226,0.019115,4486939,2945776512.0,Finance,Finance Companies,NASDAQ,Calamos Strategic Total Return Common Stock
 CSQR,2026-12-07,15.74,-0.01625,0.025407,0.097629,,,31945696,2791119232.0,Technology,Computer Software: Programming Data Processing,NYSE,Csquare Inc. Common Stock
 CSR,2026-12-07,56.85,0.011386,0.028959,-0.006466,0.016291,-0.059541,7996482,965189438.0,Real Estate,Real Estate Investment Trusts,NYSE,D/B/A Centerspace Common Stock
@@ -1361,14 +1361,14 @@ CTRI,2026-12-07,19.71,-0.09421,-0.108548,-0.032401,-0.343,-0.229476,62320836,220
 CTRM,2026-12-07,1.33,0.127119,0.254717,-0.022059,-0.384259,-0.395455,48199,13720543.0,Consumer Discretionary,Marine Transportation,NASDAQ,Castor Maritime Inc. Common Shares
 CTRN,2026-12-07,35.36,-0.170343,-0.146512,-0.214397,-0.188991,-0.227273,12074978,303138898.0,Consumer Discretionary,Clothing/Shoe/Accessory Stores,NASDAQ,Citi Trends Inc. Common Stock
 CTS,2026-12-07,58.1,-0.015755,-0.011569,0.003974,-0.1079,0.310712,9670434,1738354271.0,Technology,Electrical Products,NYSE,CTS Corporation Common Stock
-CTSH,2026-12-07,63.88,0.00773,0.090661,-0.007843,0.218889,-0.190098,304143049,29512948659.0,Technology,EDP Services,NASDAQ,Cognizant Technology Solutions Corporation Class A Common Stock
+CTSH,2026-12-07,63.88,0.00773,0.090661,-0.007843,0.218889,-0.190097,304143049,29512948659.0,Technology,EDP Services,NASDAQ,Cognizant Technology Solutions Corporation Class A Common Stock
 CTSO,2026-12-07,4.35,-0.128256,0.092965,-0.09375,-0.474638,-0.702055,93604,20604628.0,Health Care,Medical/Dental Instruments,NASDAQ,Cytosorbents Corporation Common Stock
 CTVA,2026-12-07,8.01,-0.007435,-0.004984,-0.32272,-0.290378,-0.180644,228284952,5455365525.0,Consumer Staples,Farming/Seeds/Milling,NYSE,Corteva Inc. Common Stock 
 CTW,2026-12-07,1.04,0.094737,-0.147541,-0.345912,-0.547826,-0.511737,11910,67531372.0,Technology,EDP Services,NASDAQ,CTW Class A Ordinary Shares
 CTXR,2026-12-07,0.569,-0.018965,0.090038,0.044037,-0.033956,-0.517797,117302,15922491.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Citius Pharmaceuticals Inc. Common Stock
 CTY,2026-12-07,29.91,0.190211,0.616757,0.638904,,,6315592,1612258180.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,City Therapeutics Inc. Common Stock
 CUB,2026-12-07,11.02,0.001818,0.001818,0.006393,0.012868,0.040113,213402,349454336.0,Industrials,Industrial Machinery/Components,NASDAQ,Lionheart Holdings Class A Ordinary Shares
-CUBE,2026-12-07,44.96,0.0029,0.007168,-0.001333,0.150588,0.299401,84819334,10055354942.0,Real Estate,Real Estate Investment Trusts,NYSE,CubeSmart Common Shares
+CUBE,2026-12-07,44.96,0.0029,0.007168,-0.001333,0.150587,0.299401,84819334,10055354942.0,Real Estate,Real Estate Investment Trusts,NYSE,CubeSmart Common Shares
 CUBI,2026-12-07,72.38,-0.11092,-0.104208,-0.145757,-0.024265,0.020155,27565776,2395705837.0,Finance,Major Banks,NYSE,Customers Bancorp Inc Common Stock
 CUE,2026-12-07,7.75,-0.050245,0.347826,-0.586225,-0.733494,-0.529447,10889999,68548089.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Cue Biopharma Inc. Common Stock
 CULP,2026-12-07,3.13,-0.033951,0.019544,-0.130556,0.012945,-0.187013,132143,41135097.0,Consumer Discretionary,Textiles,NASDAQ,Culp Inc. Common Stock
@@ -1494,7 +1494,7 @@ DGX,2026-12-07,270.64,0.029089,0.02858,0.058718,0.383046,0.507816,258680045,2973
 DGXX,2026-12-07,2.11,-0.023148,0.004762,0.01199,-0.668239,-0.415512,6026396,233719368.0,Finance,Finance: Consumer Services,NASDAQ,Digi Power X Inc. Subordinate Voting Shares
 DH,2026-12-07,1.345,-0.052817,0.06746,0.169565,0.587958,-0.457661,494335,208795842.0,Technology,Computer Software: Prepackaged Software,NASDAQ,Definitive Healthcare Corp. Class A Common Stock
 DHC,2026-12-07,7.77,0.067308,0.085196,0.106838,-0.061596,0.637975,9706366,1900215945.0,Real Estate,Real Estate Investment Trusts,NASDAQ,Diversified Healthcare Trust Common Shares of Beneficial Interest
-DHF,2026-12-07,2.2,-0.022222,0.009174,-0.017857,-0.050906,-0.051161,1084537,0.0,Finance,Finance Companies,NYSE,BNY Mellon High Yield Strategies Fund Common Stock
+DHF,2026-12-07,2.2,-0.022222,0.009174,-0.017857,-0.050906,-0.051162,1084537,0.0,Finance,Finance Companies,NYSE,BNY Mellon High Yield Strategies Fund Common Stock
 DHI,2026-12-07,149.0,-0.017928,0.013192,-0.018211,0.039315,-0.049079,362766159,40009128227.0,Consumer Discretionary,Homebuilding,NYSE,D.R. Horton Inc. Common Stock
 DHR,2026-12-07,233.3,0.018866,0.033856,0.013246,0.276076,0.038773,711411815,163616643990.0,Industrials,Industrial Machinery/Components,NYSE,Danaher Corporation Common Stock
 DHT,2026-12-07,22.91,0.031517,0.095648,0.187633,0.593528,1.181034,95155940,3542110806.0,Consumer Discretionary,Marine Transportation,NYSE,DHT Holdings Inc.
@@ -1516,7 +1516,7 @@ DLB,2026-12-07,54.71,-0.042862,-0.025075,-0.150343,0.025819,-0.163342,76196231,5
 DLHC,2026-12-07,2.43,-0.047059,-0.132143,-0.32687,-0.557377,-0.590219,51490,36812309.0,Consumer Discretionary,Professional Services,NASDAQ,DLH Holdings Corp.
 DLO,2026-12-07,12.19,-0.0484,-0.036364,-0.126165,0.060923,-0.067344,36936548,3607017822.0,Consumer Discretionary,Business Services,NASDAQ,DLocal Limited Class A Common Shares
 DLPN,2026-12-07,0.86,-0.033708,-0.054945,-0.075269,-0.232143,-0.481928,19196,10872822.0,Consumer Discretionary,Other Consumer Services,NASDAQ,Dolphin Entertainment Inc. Common Stock
-DLR,2026-12-07,166.4,0.014139,-0.006033,-0.044776,-0.074071,0.039068,447050887,64107309182.0,Real Estate,Real Estate Investment Trusts,NYSE,Digital Realty Trust Inc. Common Stock
+DLR,2026-12-07,166.4,0.014139,-0.006033,-0.044776,-0.07407,0.039068,447050887,64107309182.0,Real Estate,Real Estate Investment Trusts,NYSE,Digital Realty Trust Inc. Common Stock
 DLTH,2026-12-07,3.93,0.012887,0.04244,0.005115,-0.088167,0.31,214606,157720754.0,Consumer Discretionary,Clothing/Shoe/Accessory Stores,NASDAQ,Duluth Holdings Inc. Class B Common Stock
 DLTR,2026-12-07,150.17,0.019415,0.079583,0.145112,0.394466,0.226478,360740026,28417798021.0,Consumer Discretionary,Department/Specialty Retail Stores,NASDAQ,Dollar Tree Inc. Common Stock
 DLX,2026-12-07,21.31,-0.2122,-0.154365,-0.188701,-0.040555,0.069251,14260413,967633406.0,Consumer Discretionary,Publishing,NYSE,Deluxe Corporation Common Stock
@@ -1614,7 +1614,7 @@ DY,2026-12-07,177.5,-0.013066,-0.187159,-0.144661,-0.613172,-0.495452,139300088,
 DYAI,2026-12-07,0.24,-0.111111,-0.142857,-0.294118,-0.657143,-0.747368,43473,9966673.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),NASDAQ,Dyadic International Inc. Common Stock
 DYN,2026-12-07,18.43,0.004907,0.123096,0.019923,0.096371,-0.091223,40057762,3477902033.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Dyne Therapeutics Inc. Common Stock
 DYOR,2026-12-07,10.22,0.002944,0.001961,0.003929,0.016915,0.032323,44482,0.0,Finance,Blank Checks,NASDAQ,Insight Digital Partners II Class A Ordinary Shares
-E,2026-12-07,54.24,0.00968,0.052856,-0.009802,0.022681,0.527386,16640310,84939057340.0,Energy,Oil & Gas Production,NYSE,ENI S.p.A. Common Stock
+E,2026-12-07,54.24,0.00968,0.052856,-0.009802,0.022681,0.527387,16640310,84939057340.0,Energy,Oil & Gas Production,NYSE,ENI S.p.A. Common Stock
 EAD,2026-12-07,5.88,-0.024876,-0.008432,-0.022783,-0.037919,-0.05834,1721855,0.0,Finance,Finance/Investors Services,AMEX,Allspring Income Opportunities Fund Common Shares
 EAF,2026-12-07,7.71,-0.14238,-0.038653,-0.195198,-0.128814,-0.538876,3172203,205765668.0,Energy,Industrial Machinery/Components,NYSE,GrafTech International Ltd. Common Stock
 EARN,2026-12-07,2.4,-0.087452,-0.09101,-0.246203,-0.412825,-0.441051,1557995,92583416.0,Real Estate,Real Estate Investment Trusts,NYSE,Ellington Credit Company Common Shares of Beneficial Interest
@@ -1651,7 +1651,7 @@ EDU,2026-12-07,47.43,-0.08981,-0.056307,-0.121038,0.06863,-0.070873,34422758,733
 EDUC,2026-12-07,0.8,-0.036145,-0.036145,-0.101124,-0.411765,-0.384615,27023,7103853.0,Consumer Discretionary,Consumer Specialties,NASDAQ,Educational Development Corporation Common Stock
 EDVA,2026-12-07,0.151,-0.07362,-0.013072,-0.205263,-0.880538,-0.974833,93128,1515884.0,Consumer Staples,Beverages (Production/Distribution),AMEX,Endovia Health Sciences Inc. Common Stock
 EE,2026-12-07,37.97,0.037715,0.104743,0.033988,0.198282,0.336692,12505544,4333446698.0,Utilities,Oil/Gas Transmission,NYSE,Excelerate Energy Inc. Class A Common Stock
-EEA,2026-12-07,9.99,0.011134,0.013185,-0.025366,-0.056657,-0.009044,272809,0.0,Finance,Trusts Except Educational Religious and Charitable,NYSE,The European Equity Fund Inc. Common Stock
+EEA,2026-12-07,9.99,0.011134,0.013185,-0.025366,-0.056657,-0.009043,272809,0.0,Finance,Trusts Except Educational Religious and Charitable,NYSE,The European Equity Fund Inc. Common Stock
 EEFT,2026-12-07,69.93,0.007347,0.042021,-0.013264,0.058103,-0.064482,44391929,2577887707.0,Finance,Investment Bankers/Brokers/Service,NASDAQ,Euronet Worldwide Inc. Common Stock
 EEIQ,2026-12-07,2.9,-0.006849,0.0,-0.25641,-0.183099,-0.466912,28251,4709342.0,Real Estate,Other Consumer Services,NASDAQ,EpicQuest Education Group International Limited Common Stock
 EFC,2026-12-07,11.01,-0.018717,-0.00843,-0.011072,-0.124528,-0.093244,21911641,1451104075.0,Finance,Real Estate,NYSE,Ellington Financial Inc. Common Stock 
@@ -1746,7 +1746,7 @@ ENVX,2026-12-07,1.06,-0.116667,-0.061947,-0.615942,-0.855191,-0.881696,13439699,
 EOCN,2026-12-07,2.0,-0.020088,0.104972,-0.270073,-0.466951,-0.776786,28104,2249780.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Eocene Ltd. Ordinary Shares
 EOD,2026-12-07,5.88,-0.029703,-0.015075,-0.034483,-0.050882,0.082554,583147,0.0,Finance,Investment Managers,NYSE,Allspring Global Dividend Opportunity Fund Common Shares of Beneficial Interest
 EOG,2026-12-07,149.61,-0.012606,0.029379,0.016856,0.082657,0.376216,570243679,77733747283.0,Energy,Oil & Gas Production,NYSE,EOG Resources Inc. Common Stock
-EOI,2026-12-07,17.78,-0.03159,-0.002245,-0.043307,-0.043608,-0.019639,1651639,0.0,Finance,Finance/Investors Services,NYSE,Eaton Vance Enhance Equity Income Fund Eaton Vance Enhanced Equity Income Fund Shares of Beneficial Interest
+EOI,2026-12-07,17.78,-0.03159,-0.002245,-0.043307,-0.043609,-0.019639,1651639,0.0,Finance,Finance/Investors Services,NYSE,Eaton Vance Enhance Equity Income Fund Eaton Vance Enhanced Equity Income Fund Shares of Beneficial Interest
 EOLS,2026-12-07,6.81,-0.067123,0.025602,0.000735,0.019461,-0.005839,6240058,463980446.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Evolus Inc. Common Stock
 EONR,2026-12-07,0.301,0.368182,0.259414,0.106618,-0.472855,-0.356838,273869,15354336.0,Energy,Oil & Gas Production,AMEX,EON Resources Inc. Class A Common Stock
 EOS,2026-12-07,18.91,-0.033231,-0.009429,-0.034211,-0.108619,-0.108289,3148715,0.0,Finance,Trusts Except Educational Religious and Charitable,NYSE,Eaton Vance Enhance Equity Income Fund II Common Stock
@@ -1794,7 +1794,7 @@ ESLT,2026-12-07,720.23,0.02868,0.07481,0.055143,-0.129968,0.494071,51761442,3408
 ESNT,2026-12-07,65.4,0.02044,0.021708,0.037016,0.162993,0.081662,40428359,5752489015.0,Finance,Property-Casualty Insurers,NYSE,Essent Group Ltd. Common Shares
 ESOA,2026-12-07,8.24,-0.049596,-0.098468,-0.044084,-0.463605,-0.031653,1045733,155430978.0,Industrials,Water Sewer Pipeline Comm & Power Line Construction,NASDAQ,Energy Services of America Corporation Common Stock
 ESP,2026-12-07,40.69,0.026747,0.018523,-0.117545,-0.253734,-0.014272,1563021,125264883.0,Technology,Industrial Machinery/Components,AMEX,Espey Mfg. & Electronics Corp. Common Stock
-ESQ,2026-12-07,125.41,-0.065778,-0.016855,-0.027482,0.140659,0.216934,18883005,1591617180.0,Finance,Commercial Banks,NASDAQ,Esquire Financial Holdings Inc. Common Stock
+ESQ,2026-12-07,125.41,-0.065778,-0.016855,-0.027482,0.140659,0.216933,18883005,1591617180.0,Finance,Commercial Banks,NASDAQ,Esquire Financial Holdings Inc. Common Stock
 ESRT,2026-12-07,5.19,-0.011429,-0.031716,-0.022599,-0.015593,-0.210569,13695176,829784172.0,Real Estate,Real Estate Investment Trusts,NYSE,Empire State Realty Trust Inc. Class A Common Stock
 ESS,2026-12-07,274.35,-0.013378,0.007381,0.007973,-0.00917,0.116931,134842851,17779671994.0,Real Estate,Real Estate Investment Trusts,NYSE,Essex Property Trust Inc. Common Stock
 ESTA,2026-12-07,69.28,-0.034425,-0.017305,0.033721,-0.074292,-0.020501,23113805,2100168757.0,Health Care,Industrial Specialties,NASDAQ,Establishment Labs Holdings Inc. Common Shares
@@ -1842,7 +1842,7 @@ EVRL,2026-12-07,1.11,0.334135,-0.628763,-0.854139,-0.897507,-0.895283,14091815,2
 EVT,2026-12-07,26.64,-0.019507,0.023041,0.001291,0.033744,0.171382,3068119,0.0,Finance,Finance Companies,NYSE,Eaton Vance Tax Advantaged Dividend Income Fund Common Shares of Beneficial Interest
 EVTC,2026-12-07,31.25,-0.026176,0.006765,-0.067164,0.387085,0.063506,10748649,1846889266.0,Technology,EDP Services,NYSE,Evertec Inc. Common Stock
 EVTL,2026-12-07,0.284,-0.174419,-0.003509,-0.298765,-0.869124,-0.95805,715382,55689977.0,Industrials,Aerospace,NYSE,Vertical Aerospace Ltd. Ordinary Shares
-EVV,2026-12-07,8.28,-0.013111,-0.013111,-0.035133,-0.058893,-0.092546,8016865,0.0,Finance,Finance/Investors Services,AMEX,Eaton Vance Limited Duration Income Fund Common Shares of Beneficial Interest
+EVV,2026-12-07,8.28,-0.013111,-0.013111,-0.035133,-0.058893,-0.092545,8016865,0.0,Finance,Finance/Investors Services,AMEX,Eaton Vance Limited Duration Income Fund Common Shares of Beneficial Interest
 EW,2026-12-07,107.88,0.028016,0.026842,0.056197,0.25661,0.251653,426854279,61913125000.0,Health Care,Industrial Specialties,NYSE,Edwards Lifesciences Corporation Common Stock
 EWAV,2026-12-07,9.94,-0.001005,-0.001005,0.0,,,217787,0.0,Finance,Blank Checks,NASDAQ,East West Ave Acquisition Corp. Common Stock
 EWBC,2026-12-07,117.54,-0.055752,-0.051102,-0.087706,-0.05758,0.093033,90139050,16311552319.0,Finance,Major Banks,NASDAQ,East West Bancorp Inc. Common Stock
@@ -1856,11 +1856,11 @@ EXK,2026-12-07,7.22,0.061765,0.177814,-0.079082,-0.10199,-0.167243,61467940,2100
 EXLS,2026-12-07,45.47,0.018821,0.055478,0.053766,0.542925,0.11665,75639961,6931757964.0,Consumer Discretionary,Business Services,NASDAQ,ExlService Holdings Inc. Common Stock
 EXOD,2026-12-07,3.46,-0.008596,-0.03352,-0.149877,-0.456829,-0.763176,227289,99133866.0,Finance,Finance: Consumer Services,AMEX,Exodus Movement Inc. Class A Common Stock
 EXOZ,2026-12-07,2.66,-0.079585,-0.082759,-0.395455,-0.691415,-0.819355,51055,28886140.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),NASDAQ,eXoZymes Inc. Common Stock
-EXP,2026-12-07,184.18,-0.006205,0.037517,-0.009998,-0.107096,-0.166574,62533773,5705524120.0,Industrials,Building Materials,NYSE,Eagle Materials Inc Common Stock
+EXP,2026-12-07,184.18,-0.006205,0.037517,-0.009998,-0.107097,-0.166574,62533773,5705524120.0,Industrials,Building Materials,NYSE,Eagle Materials Inc Common Stock
 EXPD,2026-12-07,207.56,0.046486,0.06586,0.128908,0.275133,0.382991,281254233,26711706309.0,Industrials,Integrated Freight & Logistics,NYSE,Expeditors International of Washington Inc. Common Stock
 EXPE,2026-12-07,254.49,0.023281,0.062766,-0.016381,0.130416,-0.026465,395255587,30615885293.0,Consumer Discretionary,Transportation Services,NASDAQ,Expedia Group Inc. Common Stock
 EXPO,2026-12-07,92.8,0.02433,0.037224,0.108208,0.592194,0.289392,35551151,4470881631.0,Consumer Discretionary,Professional Services,NASDAQ,Exponent Inc. Common Stock
-EXR,2026-12-07,161.2,0.009077,0.025641,0.012626,0.137027,0.302977,189986615,33741647879.0,Real Estate,Real Estate Investment Trusts,NYSE,Extra Space Storage Inc Common Stock
+EXR,2026-12-07,161.2,0.009077,0.025641,0.012626,0.137026,0.302977,189986615,33741647879.0,Real Estate,Real Estate Investment Trusts,NYSE,Extra Space Storage Inc Common Stock
 EXTR,2026-12-07,27.95,0.057911,0.085859,0.163129,-0.054785,0.588971,38889744,3767802533.0,Telecommunications,Computer Communications Equipment,NASDAQ,Extreme Networks Inc. Common Stock
 EXYN,2026-12-07,1.0,-0.065421,-0.363057,-0.553571,-0.828473,,157747,7441722.0,Technology,Computer Software: Prepackaged Software,NASDAQ,Exyn Technologies Inc. Common Stock
 EYE,2026-12-07,18.52,0.136894,0.073623,0.034637,0.146749,-0.367486,37928647,1461416468.0,Health Care,Ophthalmic Goods,NASDAQ,National Vision Holdings Inc. Common Stock
@@ -2008,7 +2008,7 @@ FMNB,2026-12-07,13.88,-0.055782,-0.061528,-0.09987,-0.000353,0.052389,4350605,84
 FMS,2026-12-07,20.78,0.036409,-0.001921,-0.111966,-0.046352,-0.070202,41429694,11573731394.0,Health Care,Misc Health and Biotechnology Services,NYSE,Fresenius Medical Care AG American Depositary Shares (Each representing 1/2 of an Ordinary Share)
 FMST,2026-12-07,0.357,-0.169767,-0.259336,-0.559259,-0.769677,-0.878157,77614,6420293.0,Basic Materials,Other Metals and Minerals,NASDAQ,Foremost Clean Energy Ltd. Common Shares
 FMX,2026-12-07,129.31,0.008187,0.026514,-0.004159,0.086142,0.343168,88386262,43951316187.0,Consumer Staples,Beverages (Production/Distribution),NYSE,Fomento Economico Mexicano S.A.B. de C.V. Common Stock
-FMY,2026-12-07,10.98,-0.004984,0.013273,-0.022595,-0.014492,-0.022612,71728,0.0,Finance,Finance/Investors Services,NYSE,First Trust Mortgage Income Fund Common Shares of Beneficial Interest
+FMY,2026-12-07,10.98,-0.004984,0.013273,-0.022595,-0.014492,-0.022613,71728,0.0,Finance,Finance/Investors Services,NYSE,First Trust Mortgage Income Fund Common Shares of Beneficial Interest
 FN,2026-12-07,312.71,-0.040973,-0.050149,-0.04408,-0.498629,-0.34641,364637896,11546401397.0,Utilities,Telecommunications Equipment,NYSE,Fabrinet Ordinary Shares
 FNB,2026-12-07,15.87,-0.068662,-0.071366,-0.106644,-0.090574,-0.033588,75651855,5690641685.0,Finance,Major Banks,NYSE,F.N.B. Corporation Common Stock
 FND,2026-12-07,47.06,-0.090276,-0.038807,-0.081756,0.024603,-0.258664,127432593,4985522312.0,Consumer Discretionary,RETAIL: Building Materials,NYSE,Floor & Decor Holdings Inc. Common Stock
@@ -2062,7 +2062,7 @@ FRT,2026-12-07,112.15,-0.005057,0.014565,-0.00382,-0.062967,0.203222,91940977,97
 FRTT,2026-12-07,0.28,-0.377778,-0.404255,-0.391304,-0.917647,,15084061,4759701.0,Industrials,Agricultural Chemicals,NASDAQ,Fort Technology Inc. Common Shares
 FRVO,2026-12-07,11.83,0.163225,0.097403,0.310078,-0.651649,,99108743,3670059386.0,Utilities,Electric Utilities: Central,NASDAQ,Fervo Energy Company Class A common stock
 FSBC,2026-12-07,39.51,-0.053199,-0.052518,-0.104285,-0.079873,0.165824,5985783,991052661.0,Finance,Major Banks,NASDAQ,Five Star Bancorp Common Stock
-FSBW,2026-12-07,40.34,-0.020398,-0.008358,-0.073708,0.00573,0.022963,1515126,325346572.0,Finance,Banks,NASDAQ,FS Bancorp Inc. Common Stock
+FSBW,2026-12-07,40.34,-0.020398,-0.008358,-0.073708,0.00573,0.022962,1515126,325346572.0,Finance,Banks,NASDAQ,FS Bancorp Inc. Common Stock
 FSCO,2026-12-07,4.99,-0.054924,-0.005976,-0.019521,0.133299,-0.09174,5587178,1004672634.0,Finance,Trusts Except Educational Religious and Charitable,NYSE,FS Credit Opportunities Corp. Common Stock
 FSHP,2026-12-07,11.43,0.002632,0.002632,0.009717,0.037205,0.068224,3301,0.0,,,NASDAQ,Flag Ship Acquisition Corp. Ordinary Shares
 FSI,2026-12-07,5.78,-0.023649,-0.033445,-0.060163,-0.096875,-0.157434,117709,75114048.0,Industrials,Major Chemicals,AMEX,Flexible Solutions International Inc. Common Stock (CDA)
@@ -2071,7 +2071,7 @@ FSLR,2026-12-07,147.14,-0.005609,0.004163,-0.26847,-0.465703,-0.428826,467666935
 FSLY,2026-12-07,18.91,0.067156,0.161548,0.19306,-0.024252,0.797528,85746312,3199820000.0,Technology,Computer Software: Prepackaged Software,NASDAQ,Fastly Inc. Class A Common Stock
 FSM,2026-12-07,8.79,0.053957,0.12837,-0.086279,0.00228,-0.050756,45048157,2555592037.0,Basic Materials,Precious Metals,NYSE,Fortuna Mining Corp. Common Shares
 FSP,2026-12-07,0.38,-0.025641,-0.025641,-0.116279,-0.396825,-0.586858,327375,46285210.0,Real Estate,Real Estate Investment Trusts,AMEX,Franklin Street Properties Corp. Common Stock
-FSS,2026-12-07,112.83,-0.027411,-0.019125,-0.004079,0.058338,0.023295,41041406,7105366651.0,Industrials,Auto Manufacturing,NYSE,Federal Signal Corporation Common Stock
+FSS,2026-12-07,112.83,-0.027411,-0.019125,-0.004079,0.058338,0.023296,41041406,7105366651.0,Industrials,Auto Manufacturing,NYSE,Federal Signal Corporation Common Stock
 FSSL,2026-12-07,11.63,-0.052932,-0.005133,-0.009175,0.107787,-0.017509,3159145,0.0,Finance,Finance/Investors Services,NYSE,FS Specialty Lending Fund Common Shares of Beneficial Interest
 FSTR,2026-12-07,38.75,-0.005135,-0.01849,-0.025157,-0.072079,0.434654,1809745,415551495.0,Industrials,Metal Fabrications,NASDAQ,L.B. Foster Company Common Stock
 FSUN,2026-12-07,35.01,-0.038979,-0.04292,-0.100231,-0.019877,-0.02152,11736346,1513366920.0,Finance,Major Banks,NASDAQ,FirstSun Capital Bancorp Common Stock
@@ -2081,7 +2081,7 @@ FTAI,2026-12-07,172.93,0.007046,0.057288,-0.038298,-0.246069,-0.015143,263678909
 FTCI,2026-12-07,1.02,0.455064,0.418637,-0.346154,-0.781116,-0.890558,577370,18204143.0,Technology,Semiconductors,NASDAQ,FTC Solar Inc. Common Stock
 FTDR,2026-12-07,94.22,0.00555,0.030515,-0.02956,0.483546,0.775391,67690974,6452673045.0,Consumer Discretionary,Diversified Commercial Services,NASDAQ,Frontdoor Inc. Common Stock
 FTEK,2026-12-07,1.23,-0.016,0.0,-0.088889,-0.088889,-0.272189,100773,40269658.0,Industrials,Pollution Control Equipment,NASDAQ,Fuel Tech Inc. Common Stock
-FTF,2026-12-07,5.27,-0.024074,-0.007533,-0.018022,-0.022025,-0.017659,1283509,213946455.0,Finance,Finance/Investors Services,AMEX,Franklin Limited Duration Income Trust Common Shares of Beneficial Interest
+FTF,2026-12-07,5.27,-0.024074,-0.007533,-0.018022,-0.022025,-0.017658,1283509,213946455.0,Finance,Finance/Investors Services,AMEX,Franklin Limited Duration Income Trust Common Shares of Beneficial Interest
 FTFT,2026-12-07,3.33,-0.002994,-0.034783,0.012158,-0.789773,-0.957351,210091,30345392.0,Consumer Discretionary,Business Services,NASDAQ,Future FinTech Group Inc. Common Stock
 FTH,2026-12-07,8.19,-0.121245,-0.002436,-0.628571,-0.37,-0.157407,9286959,240865567.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Faeth Therapeutics Inc. Common Stock
 FTHA,2026-12-07,10.06,-0.000993,-0.000993,0.002991,,,126781,0.0,Finance,Blank Checks,NASDAQ,Forefront Tech Holdings Acquisition Corp Class A Ordinary Shares
@@ -2142,7 +2142,7 @@ GBFH,2026-12-07,14.5,-0.003436,0.074074,-0.086902,-0.511126,-0.594292,1371568,20
 GBLI,2026-12-07,21.55,0.020843,0.075349,-0.009195,-0.162545,-0.18979,174350,321654290.0,Finance,Property-Casualty Insurers,NASDAQ,Global Indemnity Group LLC Class A Common Stock 
 GBR,2026-12-07,0.51,-0.037736,-0.019231,-0.15,-0.30137,-0.328947,11599,3804887.0,Energy,Oil & Gas Production,AMEX,New Concept Energy Inc Common Stock
 GBX,2026-12-07,36.09,-0.038881,0.000277,-0.123443,-0.224117,-0.196732,17580914,1149428051.0,Industrials,Railroads,NYSE,Greenbrier Companies Inc. (The) Common Stock
-GCBC,2026-12-07,33.08,-0.044207,-0.041437,-0.081581,0.179979,0.4631,829261,577334196.0,Finance,Banks,NASDAQ,Greene Bancorp Inc. Common Stock
+GCBC,2026-12-07,33.08,-0.044207,-0.041437,-0.081581,0.179979,0.463099,829261,577334196.0,Finance,Banks,NASDAQ,Greene Bancorp Inc. Common Stock
 GCGR,2026-12-07,10.03,0.0,0.003,0.001998,,,635716,0.0,,,NASDAQ,General Catalyst Global Resilience Merger Corp. Class A Ordinary Shares
 GCL,2026-12-07,1.54,0.013158,0.013158,0.387387,2.640662,0.33913,447986,206915337.0,Technology,Computer Software: Prepackaged Software,NASDAQ,GCL Global Holdings Ltd Ordinary Shares
 GCMG,2026-12-07,13.07,-0.007593,0.00834,0.041792,0.226255,0.26134,5318111,2713040012.0,Finance,Investment Managers,NASDAQ,GCM Grosvenor Inc. Class A Common Stock
@@ -2161,9 +2161,9 @@ GDOT,2026-12-07,10.38,-0.039778,-0.060633,-0.151961,-0.185882,-0.203377,4848913,
 GDRX,2026-12-07,2.1,-0.0625,-0.306931,-0.401709,-0.201521,-0.225092,6539314,750664858.0,Technology,EDP Services,NASDAQ,GoodRx Holdings Inc. Class A Common Stock
 GDS,2026-12-07,13.04,-0.036928,-0.137566,-0.416555,-0.624099,-0.629651,73281201,2530769252.0,Technology,Computer Software: Programming Data Processing,NASDAQ,GDS Holdings Limited ADS
 GDTC,2026-12-07,0.62,-0.150685,-0.233622,-0.278231,-0.46087,-0.649718,10735,7451914.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,CytoMed Therapeutics Limited Ordinary Shares
-GDV,2026-12-07,28.21,-0.011563,0.018779,-0.001909,0.016728,0.097474,2649227,2576685188.0,Finance,Investment Managers,NYSE,Gabelli Dividend & Income Trust Common Shares of Beneficial Interest
+GDV,2026-12-07,28.21,-0.011563,0.018779,-0.001909,0.016728,0.097473,2649227,2576685188.0,Finance,Investment Managers,NYSE,Gabelli Dividend & Income Trust Common Shares of Beneficial Interest
 GDYN,2026-12-07,14.88,0.028334,0.105498,0.135878,1.299846,0.567966,23252767,1189488595.0,Technology,Computer Software: Prepackaged Software,NASDAQ,Grid Dynamics Holdings Inc. Class A Common Stock
-GE,2026-12-07,332.61,0.002743,0.03533,0.028988,0.035682,0.177709,1274612647,347991592916.0,Technology,Consumer Electronics/Appliances,NYSE,GE Aerospace Common Stock
+GE,2026-12-07,332.61,0.002743,0.03533,0.028988,0.035682,0.17771,1274612647,347991592916.0,Technology,Consumer Electronics/Appliances,NYSE,GE Aerospace Common Stock
 GECC,2026-12-07,4.99,-0.023483,0.016293,-0.002,-0.109166,-0.235125,452369,68980223.0,Finance,Finance: Consumer Services,NASDAQ,Great Elm Capital Corp. Common Stock
 GEF,2026-12-07,66.94,-0.03808,0.01011,-0.076817,0.074217,0.05676,20932746,3032209212.0,,,NYSE,Greif Inc. Class A Common Stock
 GEG,2026-12-07,1.91,-0.068293,-0.081731,-0.123853,-0.147321,-0.276515,34713,57069697.0,Technology,Computer Software: Prepackaged Software,NASDAQ,Great Elm Group Inc. Common Stock
@@ -2182,7 +2182,7 @@ GEV,2026-12-07,731.42,-0.057764,-0.033421,-0.055147,-0.215911,0.161383,299738008
 GEVO,2026-12-07,1.6,-0.047619,-0.02439,0.151079,0.012658,-0.30131,8898106,414355202.0,Industrials,Major Chemicals,NASDAQ,Gevo Inc. Common Stock
 GF,2026-12-07,9.99,0.021472,0.035233,-0.018664,-0.152672,-0.084206,293814,0.0,Finance,Investment Managers,NYSE,New Germany Fund Inc. (The) Common Stock
 GFAI,2026-12-07,3.3,0.103679,-0.029412,-0.514706,-0.807243,-0.906036,138742,2881235.0,Consumer Discretionary,Diversified Commercial Services,NASDAQ,Guardforce AI Co. Limited Class A Ordinary Shares
-GFF,2026-12-07,103.62,-0.024569,-0.025333,0.028016,0.200182,0.415707,37405861,4808545808.0,Industrials,Building Products,NYSE,Griffon Corporation Common Stock
+GFF,2026-12-07,103.62,-0.024569,-0.025333,0.028016,0.200182,0.415708,37405861,4808545808.0,Industrials,Building Products,NYSE,Griffon Corporation Common Stock
 GFI,2026-12-07,37.56,0.055056,0.115865,-0.041103,0.070587,-0.063456,123970892,33066670805.0,Basic Materials,Precious Metals,NYSE,Gold Fields Limited American Depositary Shares
 GFL,2026-12-07,41.56,-0.023726,-0.015632,-0.102763,0.191814,-0.069527,198634563,19011748339.0,Utilities,Environmental Services,NYSE,GFL Environmental Inc. Subordinate voting shares no par value
 GFR,2026-12-07,7.71,0.003906,0.013141,0.376786,0.32931,0.508806,12609091,1859619299.0,Energy,Oil & Gas Production,NYSE,Greenfire Resources Ltd. Common Shares
@@ -2208,7 +2208,7 @@ GIC,2026-12-07,45.7,0.019862,0.046725,0.012713,0.54019,0.714591,7677889,17713257
 GIFT,2026-12-07,0.461,0.116223,-0.182624,-0.101365,-0.445913,-0.588393,44772,16088968.0,Consumer Discretionary,Catalog/Specialty Distribution,NASDAQ,Giftify Inc. Common Stock
 GIGM,2026-12-07,1.34,-0.014706,-0.042857,-0.021898,-0.075862,-0.124183,6516,14855309.0,Technology,Computer Software: Programming Data Processing,NASDAQ,GigaMedia Limited Ordinary Shares
 GIII,2026-12-07,28.97,-0.072069,-0.069685,-0.077682,-0.164996,-0.033519,10447372,1287152770.0,Consumer Discretionary,Apparel,NASDAQ,G-III Apparel Group LTD. Common Stock
-GIL,2026-12-07,33.62,-0.061942,-0.019661,-0.025586,-0.403344,-0.41638,67975120,6437660660.0,Consumer Discretionary,Apparel,NYSE,Gildan Activewear Inc. Class A Sub. Vot. Common Stock
+GIL,2026-12-07,33.62,-0.061942,-0.019661,-0.025586,-0.403344,-0.416379,67975120,6437660660.0,Consumer Discretionary,Apparel,NYSE,Gildan Activewear Inc. Class A Sub. Vot. Common Stock
 GILD,2026-12-07,173.35,-0.009768,0.016179,0.038708,0.369805,0.465386,1062092063,216960030361.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),NASDAQ,Gilead Sciences Inc. Common Stock
 GILT,2026-12-07,5.12,-0.035782,0.021956,-0.2879,-0.648352,-0.568297,7981184,397354541.0,Technology,Radio And Television Broadcasting And Communications Equipment,NASDAQ,Gilat Satellite Networks Ltd. Ordinary Shares
 GIPR,2026-12-07,0.198,0.020619,0.042105,-0.223529,-0.902941,-0.977828,2358385,1454936.0,Real Estate,Real Estate Investment Trusts,NASDAQ,Generation Income Properties Inc. Common Stock
@@ -2220,7 +2220,7 @@ GIXI,2026-12-07,3.57,0.20202,0.182119,-0.019231,,,3420611,8723229.0,Technology,C
 GJO,2026-12-07,24.55,0.003679,0.003269,0.002448,0.016293,0.035631,20861,0.0,Finance,Finance: Consumer Services,NYSE,Synthetic Fixed-Income Securities Inc. on behalf of STRATS(SM) Trust for Wal-Mart Stores Inc. Securities Series 2004-5
 GJP,2026-12-07,24.61,0.005721,0.016102,0.020865,0.053771,0.050072,9100,0.0,Finance,Finance: Consumer Services,NYSE,Synthetic Fixed-Income Securities Inc. on behalf of STRATS (SM) Trust for Dominion Resources Inc. Securities Series 2005-6 Floating Rate Structured Repackaged Asset-Backed Trust Securities (STRATS) Certificates
 GJR,2026-12-07,24.5,0.00616,-0.005682,0.000226,0.013948,0.029991,21575,0.0,Finance,Finance: Consumer Services,NYSE,Synthetic Fixed-Income Securities Inc. STRATS Trust for Procter&Gamble Securities Series 2006-1
-GJS,2026-12-07,23.26,-0.005983,-0.003854,0.011092,0.027783,0.0484,23360,7256467712.0,Finance,Finance: Consumer Services,NYSE,Goldman Sachs Group Securities STRATS Trust for Goldman Sachs Group Securities Series 2006-2
+GJS,2026-12-07,23.26,-0.005983,-0.003854,0.011092,0.027782,0.0484,23360,7256467712.0,Finance,Finance: Consumer Services,NYSE,Goldman Sachs Group Securities STRATS Trust for Goldman Sachs Group Securities Series 2006-2
 GJT,2026-12-07,22.9,0.000874,0.001389,-0.003815,-0.001254,0.038681,15459,0.0,Finance,Finance: Consumer Services,NYSE,Synthetic Fixed-Income Securities Inc. Floating Rate Structured Repackaged Asset-Backed Trust Securities Certificates Series 2006-3
 GKOS,2026-12-07,270.14,0.030243,0.082335,0.203779,1.214989,1.48954,212328900,15777149792.0,Health Care,Medical/Dental Instruments,NYSE,Glaukos Corporation Common Stock
 GL,2026-12-07,155.11,0.002845,0.000774,-0.01317,-0.009074,0.190348,86105226,11649404033.0,Finance,Life Insurance,NYSE,Globe Life Inc. Common Stock
@@ -2257,7 +2257,7 @@ GMHS,2026-12-07,0.65,-0.092179,-0.253731,-0.012158,-0.338759,-0.35,45929,5747041
 GMM,2026-12-07,0.981,-0.304255,-0.323448,-0.047573,-0.782,-0.985358,19800500,57167722.0,Technology,Computer Software: Programming Data Processing,NASDAQ,Global Mofy AI Limited Class A Ordinary Shares
 GMRS,2026-12-07,11.42,0.019643,0.107662,-0.081994,0.079395,,13711123,795045739.0,Consumer Discretionary,Transportation Services,NYSE,GMR Solutions Inc. Class A Common Stock
 GMTL,2026-12-07,4.35,0.048193,0.204986,-0.086135,-0.686373,,956488,165399112.0,Basic Materials,Metal Mining,AMEX,Guardian Metal Resources PLC ADS
-GNE,2026-12-07,18.84,0.025027,0.043189,0.067448,0.348401,0.356896,1921360,492363393.0,Utilities,Power Generation,NYSE,Genie Energy Ltd. Class B Common Stock Stock
+GNE,2026-12-07,18.84,0.025027,0.043189,0.067448,0.3484,0.356896,1921360,492363393.0,Utilities,Power Generation,NYSE,Genie Energy Ltd. Class B Common Stock Stock
 GNK,2026-12-07,24.32,0.02833,0.05054,-0.02547,0.087904,0.403714,17597245,1040630194.0,Consumer Discretionary,Marine Transportation,NYSE,Genco Shipping & Trading Limited Ordinary Shares New (Marshall Islands)
 GNL,2026-12-07,6.12,-0.052632,-0.027027,-0.106569,-0.32378,-0.17707,20928183,1406119895.0,Real Estate,Real Estate Investment Trusts,NYSE,Global Net Lease Inc. Common Stock
 GNLN,2026-12-07,0.495,-0.261194,0.071429,-0.571429,-0.837171,-0.980962,1565868,534048.0,Consumer Discretionary,Durable Goods,NASDAQ,Greenlane Holdings Inc. Class A Common Stock
@@ -2292,7 +2292,7 @@ GPCR,2026-12-07,18.76,-0.023425,0.13012,-0.078133,-0.50331,-0.457176,21742980,14
 GPGI,2026-12-07,15.66,0.033663,0.085992,0.102298,0.31769,-0.236575,24540580,4629733215.0,Finance,Finance: Consumer Services,NYSE,GPGI Inc. Class A Common Stock
 GPI,2026-12-07,242.15,-0.076891,-0.06447,-0.071522,-0.232105,-0.39638,38511541,2937245672.0,Consumer Discretionary,Retail-Auto Dealers and Gas Stations,NYSE,Group 1 Automotive Inc. Common Stock
 GPK,2026-12-07,11.47,-0.045757,0.056169,0.025022,0.114507,-0.253174,62087074,3347297947.0,Consumer Discretionary,Containers/Packaging,NYSE,Graphic Packaging Holding Company
-GPN,2026-12-07,93.75,-0.01191,0.024926,-0.037474,0.463193,0.204511,298874436,25016023119.0,Consumer Discretionary,Business Services,NYSE,Global Payments Inc. Common Stock
+GPN,2026-12-07,93.75,-0.01191,0.024926,-0.037474,0.463194,0.204511,298874436,25016023119.0,Consumer Discretionary,Business Services,NYSE,Global Payments Inc. Common Stock
 GPOR,2026-12-07,159.04,0.010291,0.061045,0.060267,-0.046408,-0.265642,42193509,2793412294.0,Energy,Oil & Gas Production,NYSE,Gulfport Energy Corporation Common Shares
 GPRE,2026-12-07,12.41,0.117012,0.115004,-0.06198,-0.167673,0.274127,16824772,878506431.0,Industrials,Major Chemicals,NASDAQ,Green Plains Inc. Common Stock
 GPRK,2026-12-07,8.8,-0.014558,-0.003397,-0.067797,-0.180144,0.075575,6338622,580816989.0,Energy,Oil & Gas Production,NYSE,Geopark Ltd Common Shares
@@ -2388,7 +2388,7 @@ HBAN,2026-12-07,14.06,-0.056376,-0.044837,-0.091144,-0.13115,-0.136059,267721920
 HBB,2026-12-07,29.4,-0.022444,-0.029195,-0.082021,0.560008,0.841285,2171947,421988682.0,Consumer Discretionary,Home Furnishings,NYSE,Hamilton Beach Brands Holding Company Class A Common Stock 
 HBCP,2026-12-07,57.12,-0.051005,-0.07378,-0.062685,-0.120703,0.024849,4610451,455973236.0,Finance,Banks,NASDAQ,Home Bancorp Inc. Common Stock
 HBIO,2026-12-07,8.19,-0.04878,-0.047675,-0.020335,0.362729,0.077632,259729,37270602.0,Industrials,Biotechnology: Laboratory Analytical Instruments,NASDAQ,Harvard Bioscience Inc. Common Stock
-HBM,2026-12-07,19.36,0.023635,0.083175,-0.073784,-0.257859,0.108887,106859844,8723122144.0,Basic Materials,Metal Mining,NYSE,Hudbay Minerals Inc. Ordinary Shares (Canada)
+HBM,2026-12-07,19.36,0.023635,0.083175,-0.073784,-0.257859,0.108886,106859844,8723122144.0,Basic Materials,Metal Mining,NYSE,Hudbay Minerals Inc. Ordinary Shares (Canada)
 HBNB,2026-12-07,4.68,0.04698,0.114286,0.028571,-0.138122,-0.338048,47974,1070510940.0,Consumer Discretionary,Hotels/Resorts,NASDAQ,Hotel101 Global Holdings Corp. Class A Ordinary Shares
 HBNC,2026-12-07,19.17,-0.045794,-0.0415,-0.078808,0.030917,0.148605,9970827,994350224.0,Finance,Major Banks,NASDAQ,Horizon Bancorp Inc. Common Stock
 HBT,2026-12-07,34.1,-0.044818,-0.039707,-0.072109,0.176334,0.431214,4074620,1260068456.0,Finance,Major Banks,NASDAQ,HBT Financial Inc. Common Stock
@@ -2417,12 +2417,12 @@ HELP,2026-12-07,8.43,-0.074643,0.338095,-0.059152,1.102244,0.407346,23237114,853
 HEPS,2026-12-07,2.64,-0.011236,0.03125,-0.036496,-0.032967,0.08642,203217,1110213083.0,Consumer Discretionary,Catalog/Specialty Distribution,NASDAQ,D-Market Electronic Services & Trading American Depositary Shares
 HEQ,2026-12-07,11.07,-0.009839,-0.006284,-0.020354,-0.011706,0.091191,229916,0.0,Finance,Investment Managers,NYSE,John Hancock Diversified Income Fund Common Shares of Beneficial Interest
 HERE,2026-12-07,1.59,-0.018519,-0.018519,0.046053,0.039216,-0.697143,76127,84560917.0,Consumer Discretionary,Recreational Games/Products/Toys,NASDAQ,Here Group Limited American Depositary Shares
-HERZ,2026-12-07,13.35,-0.01476,0.030093,0.022185,-0.174945,-0.251266,147441,0.0,Finance,Investment Managers,NASDAQ,Herzfeld Credit Income Fund Inc. Common Stock
+HERZ,2026-12-07,13.35,-0.01476,0.030093,0.022185,-0.174946,-0.251265,147441,0.0,Finance,Investment Managers,NASDAQ,Herzfeld Credit Income Fund Inc. Common Stock
 HESM,2026-12-07,30.02,0.000333,0.028434,0.002003,-0.193337,-0.042698,49166905,3864645027.0,Energy,Oil & Gas Production,NYSE,Hess Midstream LP Class A Representing Limited Partner Interests
 HFBL,2026-12-07,22.64,-0.022874,-0.057844,-0.015652,0.147895,0.456045,61086,66934577.0,Finance,Savings Institutions,NASDAQ,Home Federal Bancorp Inc. of Louisiana Common Stock
 HFFG,2026-12-07,1.4,-0.034483,-0.034483,-0.047619,-0.247312,-0.463602,100346,78399971.0,Consumer Discretionary,Food Distributors,NASDAQ,HF Foods Group Inc. Common Stock
 HFRO,2026-12-07,5.38,-0.085034,0.015094,-0.100766,-0.163883,-0.048436,1175003,0.0,Finance,Finance/Investors Services,NYSE,Highland Opportunities and Income Fund Common Shares of Beneficial Interest
-HFWA,2026-12-07,25.23,-0.066593,-0.06866,-0.111307,-0.08057,0.082367,6837185,1047492028.0,Finance,Banks,NASDAQ,Heritage Financial Corporation Common Stock
+HFWA,2026-12-07,25.23,-0.066593,-0.06866,-0.111307,-0.08057,0.082366,6837185,1047492028.0,Finance,Banks,NASDAQ,Heritage Financial Corporation Common Stock
 HG,2026-12-07,37.31,-0.023298,-0.032166,0.010016,0.222878,0.506588,16826118,2477330603.0,Finance,Property-Casualty Insurers,NYSE,Hamilton Insurance Group Ltd. Class B Common Shares
 HGBL,2026-12-07,1.02,-0.055556,-0.019231,-0.184,-0.19685,-0.203125,145772,36033312.0,Consumer Discretionary,Business Services,NASDAQ,Heritage Global Inc. Common Stock
 HGLB,2026-12-07,4.29,-0.061269,0.03125,-0.2094,-0.403656,-0.488579,1126315,0.0,Finance,Trusts Except Educational Religious and Charitable,NYSE,Highland Global Allocation Fund Common Stock
@@ -2437,7 +2437,7 @@ HII,2026-12-07,306.53,0.00703,0.074714,0.066637,0.058705,0.023457,111937582,1242
 HIMS,2026-12-07,14.49,-0.060311,-0.037849,-0.442692,-0.466691,-0.630357,287991749,3488056839.0,Health Care,Medical/Nursing Services,NYSE,Hims & Hers Health Inc. Class A Common Stock
 HIMX,2026-12-07,7.45,-0.098063,-0.052163,-0.122497,-0.627097,-0.164154,9784441,1369243425.0,Technology,Semiconductors,NASDAQ,Himax Technologies Inc. American Depositary Shares
 HIND,2026-12-07,1.07,0.173246,-0.130081,-0.322785,-0.511416,-0.786427,24903,6878157.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Vyome Holdings Inc. Common Stock
-HIO,2026-12-07,3.14,-0.033846,-0.009464,-0.046294,-0.062829,-0.061643,2387491,0.0,Finance,Finance/Investors Services,NYSE,Western Asset High Income Opportunity Fund Inc. Common Stock
+HIO,2026-12-07,3.14,-0.033846,-0.009464,-0.046294,-0.062829,-0.061642,2387491,0.0,Finance,Finance/Investors Services,NYSE,Western Asset High Income Opportunity Fund Inc. Common Stock
 HIPO,2026-12-07,36.78,0.018272,-0.008893,0.05417,0.498777,0.207882,7300578,961576165.0,Finance,Property-Casualty Insurers,NYSE,Hippo Holdings Inc. Common Stock
 HIT,2026-12-07,0.245,-0.152249,-0.402439,-0.560144,-0.755,-0.785088,116645,22057101.0,Finance,Specialty Insurers,NASDAQ,Health In Tech Inc. Class A Common Stock
 HITI,2026-12-07,2.195,-0.049784,-0.037281,-0.165399,-0.053879,-0.125498,927251,198788029.0,Consumer Discretionary,Other Specialty Stores,NASDAQ,High Tide Inc. Common Shares
@@ -2464,11 +2464,11 @@ HMN,2026-12-07,51.05,-0.029099,-0.027063,-0.041315,0.111947,0.206698,14015645,20
 HMR,2026-12-07,1.96,0.272727,1.107527,0.555556,0.315436,0.798165,584120,104415835.0,Consumer Discretionary,Marine Transportation,NASDAQ,Heidmar Maritime Holdings Corp. Common Stock
 HMY,2026-12-07,14.94,0.066381,0.08418,-0.129878,0.001336,-0.188388,51025670,9481936604.0,Basic Materials,Precious Metals,NYSE,Harmony Gold Mining Company Limited
 HNGE,2026-12-07,119.04,0.096739,0.075825,0.028334,0.893732,1.378897,152617681,9648528973.0,Technology,EDP Services,NYSE,Hinge Health Inc. Class A Common Stock
-HNI,2026-12-07,50.75,0.02816,0.031294,0.081764,0.641213,0.281897,22751254,3634625363.0,Consumer Discretionary,Office Equipment/Supplies/Services,NYSE,HNI Corporation Common Stock
+HNI,2026-12-07,50.75,0.02816,0.031294,0.081764,0.641213,0.281898,22751254,3634625363.0,Consumer Discretionary,Office Equipment/Supplies/Services,NYSE,HNI Corporation Common Stock
 HNNA,2026-12-07,9.74,-0.046033,-0.016162,-0.030118,0.008371,0.033626,51453,78174615.0,Finance,Investment Managers,NASDAQ,Hennessy Advisors Inc. Common Stock
 HNRG,2026-12-07,8.95,-0.079218,-0.05291,-0.113861,-0.47104,-0.551378,9119077,472159689.0,Utilities,Electric Utilities: Central,NASDAQ,Hallador Energy Company Common Stock
 HNST,2026-12-07,4.73,0.006383,0.075,0.012848,0.403561,0.745387,11589274,507243934.0,Consumer Discretionary,Catalog/Specialty Distribution,NASDAQ,The Honest Company Inc. Common Stock
-HNVR,2026-12-07,19.85,-0.074592,-0.080593,-0.086917,-0.157953,-0.125764,418024,141356342.0,Finance,Major Banks,NASDAQ,Hanover Bancorp Inc. Common Stock
+HNVR,2026-12-07,19.85,-0.074592,-0.080593,-0.086917,-0.157953,-0.125765,418024,141356342.0,Finance,Major Banks,NASDAQ,Hanover Bancorp Inc. Common Stock
 HOFT,2026-12-07,13.85,-0.010007,-0.019816,-0.0468,0.16391,0.343737,725983,150973822.0,Consumer Discretionary,Home Furnishings,NASDAQ,Hooker Furnishings Corporation Common Stock
 HOG,2026-12-07,32.06,-0.05567,-0.048947,-0.018371,0.295864,0.418579,64553403,3436769671.0,Consumer Discretionary,Motor Vehicles,NYSE,Harley-Davidson Inc. Common Stock
 HOLO,2026-12-07,1.02,0.048304,0.134594,-0.06422,-0.430168,-0.714286,432986,25203596.0,Technology,Computer Software: Programming Data Processing,NASDAQ,MicroCloud Hologram Inc. Ordinary Shares
@@ -2484,9 +2484,9 @@ HOV,2026-12-07,63.29,-0.295839,-0.305878,-0.376207,-0.414036,-0.389446,11553399,
 HOVNP,2026-12-07,6.52,-0.394615,-0.402383,-0.469919,-0.666468,-0.636204,407145,38143296.0,Consumer Discretionary,Homebuilding,NASDAQ,Hovnanian Enterprises Inc Dep Shr Srs A Pfd
 HOVR,2026-12-07,1.4,0.129032,0.25,0.102362,-0.380531,-0.20904,725585,92966658.0,Industrials,Aerospace,NASDAQ,New Horizon Aircraft Ltd. Class A Ordinary Share
 HOWL,2026-12-07,1.01,-0.019417,0.020202,0.0,1.643979,0.060924,429184,49571047.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Werewolf Therapeutics Inc. Common Stock
-HP,2026-12-07,35.26,-0.035294,0.056321,0.008144,-0.087725,0.211824,38309761,3562833930.0,Energy,Oil & Gas Production,NYSE,Helmerich & Payne Inc. Common Stock
+HP,2026-12-07,35.26,-0.035294,0.056321,0.008144,-0.087725,0.211823,38309761,3562833930.0,Energy,Oil & Gas Production,NYSE,Helmerich & Payne Inc. Common Stock
 HPAI,2026-12-07,0.22,-0.07173,0.0,-0.411765,-0.739645,-0.93956,47023,10293208.0,Technology,Computer Software: Prepackaged Software,NASDAQ,Helport AI Limited Ordinary Shares
-HPE,2026-12-07,43.97,-0.01523,-0.08434,-0.017869,-0.113491,0.918682,889840835,61368696733.0,Technology,Retail: Computer Software & Peripheral Equipment,NYSE,Hewlett Packard Enterprise Company Common Stock
+HPE,2026-12-07,43.97,-0.01523,-0.08434,-0.017869,-0.113491,0.918683,889840835,61368696733.0,Technology,Retail: Computer Software & Peripheral Equipment,NYSE,Hewlett Packard Enterprise Company Common Stock
 HPF,2026-12-07,12.64,-0.015576,0.020178,-0.018285,-0.162564,-0.147518,1188277,0.0,Finance,Finance Companies,NYSE,John Hancock Pfd Income Fund II Pfd Income Fund II
 HPK,2026-12-07,7.83,0.041223,0.19542,0.096639,-0.001276,0.357019,5145360,987641055.0,Energy,Oil & Gas Production,NASDAQ,HighPeak Energy Inc. Common Stock
 HPP,2026-12-07,7.09,-0.151914,-0.109296,-0.1649,-0.514384,-0.474036,6849140,399666952.0,Finance,Real Estate,NYSE,Hudson Pacific Properties Inc. Common Stock
@@ -2498,7 +2498,7 @@ HQL,2026-12-07,17.64,0.014376,0.117163,0.066599,0.190434,0.238289,2601849,463517
 HQY,2026-12-07,100.7,0.064145,0.070821,-0.028274,0.146403,0.065496,83857696,8266080522.0,Consumer Discretionary,Business Services,NASDAQ,HealthEquity Inc. Common Stock
 HR,2026-12-07,20.48,0.003922,0.036437,0.080056,0.073842,0.237114,84651524,7021317671.0,Real Estate,Real Estate Investment Trusts,NYSE,Healthcare Realty Trust Incorporated Common Stock
 HRB,2026-12-07,51.02,0.12021,0.121184,-0.021597,0.386135,0.26585,89126871,5967041335.0,Consumer Discretionary,Other Consumer Services,NYSE,H&R Block Inc. Common Stock
-HRI,2026-12-07,145.78,-0.010319,0.037875,-0.040542,0.009488,0.051891,56666751,5099821550.0,Industrials,Misc Corporate Leasing Services,NYSE,Herc Holdings Inc. Common Stock 
+HRI,2026-12-07,145.78,-0.010319,0.037875,-0.040542,0.009488,0.051892,56666751,5099821550.0,Industrials,Misc Corporate Leasing Services,NYSE,Herc Holdings Inc. Common Stock 
 HRL,2026-12-07,19.84,-0.109115,-0.140381,-0.096128,-0.137589,-0.139613,140881331,11172716274.0,Consumer Staples,Meat/Poultry/Fish,NYSE,Hormel Foods Corporation Common Stock
 HRMY,2026-12-07,34.74,-0.015864,0.020264,0.04923,0.072553,-0.127793,25774710,2134588284.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Harmony Biosciences Holdings Inc. Common Stock
 HROW,2026-12-07,36.91,0.104429,0.207393,0.372629,0.115106,-0.193224,22825786,1386099599.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Harrow Inc. Common Stock
@@ -2509,7 +2509,7 @@ HSAI,2026-12-07,12.27,-0.10044,-0.028504,-0.143754,-0.359603,-0.389552,19787028,
 HSBC,2026-12-07,82.13,-0.001702,-0.010601,-0.056628,-0.093217,0.208559,133549803,284864083480.0,Finance,Savings Institutions,NYSE,HSBC Holdings plc. Common Stock
 HSCS,2026-12-07,1.71,-0.055249,-0.123077,-0.39576,-0.070652,-0.359551,152514,10543445.0,Health Care,Industrial Specialties,NASDAQ,HeartSciences Inc. Common Stock
 HSDT,2026-12-07,1.34,-0.157233,-0.141026,-0.305699,-0.028985,-0.65285,1126022,91499965.0,Health Care,Biotechnology: Electromedical & Electrotherapeutic Apparatus,NASDAQ,Solana Company Class A Common Stock (DE)
-HSHP,2026-12-07,16.64,0.036115,0.088293,0.093131,0.268242,1.005254,5380805,769037500.0,Consumer Discretionary,Marine Transportation,NYSE,Himalaya Shipping Ltd. Common Shares
+HSHP,2026-12-07,16.64,0.036115,0.088293,0.093131,0.268242,1.005255,5380805,769037500.0,Consumer Discretionary,Marine Transportation,NYSE,Himalaya Shipping Ltd. Common Shares
 HSIC,2026-12-07,85.62,-0.003027,0.005284,-0.004997,0.096989,0.162999,138462001,9368417781.0,Health Care,Medical Specialities,NASDAQ,Henry Schein Inc. Common Stock
 HSLV,2026-12-07,3.93,0.045213,0.212963,-0.114865,-0.141921,,2728023,793593870.0,,,AMEX,Highlander Silver Corp. Common Shares
 HST,2026-12-07,25.85,0.036903,0.044867,0.049959,0.108113,0.616745,178556880,17670174865.0,Real Estate,Real Estate Investment Trusts,NASDAQ,Host Hotels & Resorts Inc. Common Stock
@@ -2550,7 +2550,7 @@ HVT,2026-12-07,23.04,-0.051852,-0.054187,-0.070706,0.050438,0.023434,3404030,361
 HVT/A,2026-12-07,23.09,-0.113628,-0.124052,-0.142577,-0.017044,0.05757,3193,0.0,,,NYSE,Haverty Furniture Companies Inc.
 HWBK,2026-12-07,40.28,0.013843,0.028601,0.030443,0.136859,0.202001,1077250,302414089.0,Finance,Major Banks,NASDAQ,Hawthorn Bancshares Inc. Common Stock
 HWC,2026-12-07,56.24,-0.052305,-0.054043,-0.206365,-0.172006,-0.084066,111908044,4550273458.0,Finance,Major Banks,NASDAQ,Hancock Whitney Corporation Common Stock
-HWKN,2026-12-07,155.45,-0.011132,0.028653,0.031144,-0.002338,0.137617,15262918,3323195269.0,Consumer Discretionary,Specialty Chemicals,NASDAQ,Hawkins Inc. Common Stock
+HWKN,2026-12-07,155.45,-0.011132,0.028653,0.031144,-0.002338,0.137618,15262918,3323195269.0,Consumer Discretionary,Specialty Chemicals,NASDAQ,Hawkins Inc. Common Stock
 HWM,2026-12-07,227.48,0.027972,0.046944,0.105291,-0.076258,0.193735,663631034,90793843077.0,Industrials,Metal Fabrications,NYSE,Howmet Aerospace Inc. Common Stock
 HXHX,2026-12-07,2.06,0.122004,0.031031,-0.231916,-0.711727,-0.775158,456668,2069660.0,Industrials,Trucking Freight/Courier Services,NASDAQ,Haoxin Holdings Limited Class A Ordinary Shares
 HXL,2026-12-07,77.03,0.010627,0.022703,-0.041915,-0.132827,0.013798,66560199,5927460179.0,Industrials,Major Chemicals,NYSE,Hexcel Corporation Common Stock
@@ -2579,7 +2579,7 @@ IBCP,2026-12-07,34.08,-0.030992,-0.034834,-0.061416,-0.00463,0.049269,4837806,76
 IBEX,2026-12-07,61.21,0.040279,0.079351,0.236066,1.009521,0.66422,8850269,820297775.0,Technology,EDP Services,NASDAQ,IBEX Limited Common Shares
 IBG,2026-12-07,0.91,0.391437,0.463023,0.181818,-0.241667,-0.92749,32583,3882036.0,Consumer Staples,Beverages (Production/Distribution),NASDAQ,Innovation Beverage Group Limited Ordinary Shares
 IBIO,2026-12-07,0.73,-0.16092,-0.0875,-0.013514,-0.578035,-0.391667,1075959,57033977.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,iBio Inc. Common Stock
-IBKR,2026-12-07,75.76,-0.039797,-0.007401,0.001108,-0.130249,0.180332,346751221,33996378039.0,Finance,Investment Bankers/Brokers/Service,NASDAQ,Interactive Brokers Group Inc. Class A Common Stock
+IBKR,2026-12-07,75.76,-0.039797,-0.007401,0.001108,-0.130249,0.180331,346751221,33996378039.0,Finance,Investment Bankers/Brokers/Service,NASDAQ,Interactive Brokers Group Inc. Class A Common Stock
 IBM,2026-12-07,268.08,0.093133,0.150558,0.10177,-0.031871,-0.105565,1274713463,255723320963.0,Technology,Computer Manufacturing,NYSE,International Business Machines Corporation Common Stock
 IBN,2026-12-07,37.33,0.023301,0.052439,0.101505,0.46469,0.226541,270293064,133965706185.0,Finance,Commercial Banks,NYSE,ICICI Bank Limited Common Stock
 IBP,2026-12-07,242.2,0.028494,0.055706,0.100609,0.214316,-0.084842,98693694,6768175186.0,Consumer Discretionary,Homebuilding,NYSE,Installed Building Products Inc. Common Stock
@@ -2612,7 +2612,7 @@ IE,2026-12-07,5.79,-0.030151,0.019366,-0.236148,-0.486702,-0.61167,16298912,9449
 IEAG,2026-12-07,10.1,-0.000989,-0.000989,0.005976,0.006979,,612011,0.0,Finance,Blank Checks,NASDAQ,Infinite Eagle Acquisition Corp. Class A Ordinary Shares
 IEP,2026-12-07,2.38,-0.15,-0.201342,-0.439861,-0.616545,-0.590123,11406054,1767504579.0,Energy,Integrated oil Companies,NASDAQ,Icahn Enterprises L.P. Common Stock
 IESC,2026-12-07,183.39,-0.041098,0.072958,0.1574,-0.500918,-0.144277,91210388,7725353364.0,Industrials,Engineering & Construction,NASDAQ,IES Holdings Inc. Common Stock
-IEX,2026-12-07,233.68,0.00872,0.025272,0.029473,0.075949,0.334296,160862524,17376729133.0,Industrials,Fluid Controls,NYSE,IDEX Corporation Common Stock
+IEX,2026-12-07,233.68,0.00872,0.025272,0.029473,0.075949,0.334295,160862524,17376729133.0,Industrials,Fluid Controls,NYSE,IDEX Corporation Common Stock
 IFBD,2026-12-07,1.45,0.054545,0.08209,-0.076433,0.394231,0.45,17094,12119090.0,Technology,Computer Software: Prepackaged Software,NASDAQ,Infobird Co. Ltd Ordinary Shares
 IFF,2026-12-07,84.95,0.003425,0.025471,0.028201,0.181865,0.292664,187263976,21468549462.0,Industrials,Major Chemicals,NYSE,International Flavors & Fragrances Inc. Common Stock
 IFN,2026-12-07,11.4,-0.019776,0.024259,0.044357,0.128048,-0.064623,2518361,0.0,Finance,Finance/Investors Services,NYSE,Aberdeen India Fund Inc. Common Stock
@@ -2653,7 +2653,7 @@ IMMR,2026-12-07,6.5,-0.046921,-0.048316,-0.04271,-0.003891,-0.002939,2511089,217
 IMMX,2026-12-07,7.53,-0.044416,0.028689,-0.065757,-0.043202,0.354317,9010316,637812790.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Immix Biopharma Inc. Common Stock
 IMNM,2026-12-07,18.97,-0.015568,0.164518,0.013896,0.019344,-0.03998,20679755,2328398436.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Immunome Inc. Common Stock
 IMNN,2026-12-07,0.29,-0.275,-0.508475,-0.654762,-0.855721,-0.925641,267524,2011707.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Imunon Inc. Common Stock
-IMO,2026-12-07,122.21,0.010019,0.070411,-0.016196,0.006923,0.349324,54209833,57920567610.0,Energy,Integrated oil Companies,AMEX,Imperial Oil Limited Common Stock
+IMO,2026-12-07,122.21,0.010019,0.070411,-0.016196,0.006923,0.349323,54209833,57920567610.0,Energy,Integrated oil Companies,AMEX,Imperial Oil Limited Common Stock
 IMOS,2026-12-07,41.67,-0.059156,-0.005014,-0.048196,-0.252549,0.509332,3908319,1546962695.0,Technology,Semiconductors,NASDAQ,ChipMOS TECHNOLOGIES INC. American Depositary Shares
 IMPP,2026-12-07,3.97,0.002525,-0.014888,-0.119734,-0.240918,-0.131291,868518,181306769.0,Consumer Discretionary,Marine Transportation,NASDAQ,Imperial Petroleum Inc. Common Shares
 IMRN,2026-12-07,1.05,0.235294,0.211073,0.263538,-0.125,-0.304636,17628,8474762.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Immuron Limited American Depositary Shares
@@ -2752,11 +2752,11 @@ IREN,2026-12-07,13.27,-0.108798,-0.093579,-0.386784,-0.775807,-0.703198,13628757
 IRHO,2026-12-07,10.15,0.001974,0.002964,0.007944,0.008946,,227857,0.0,Finance,Blank Checks,NASDAQ,Iron Horse Acquisitions II Corp. Common Stock
 IRIX,2026-12-07,0.45,0.0,0.022727,-0.318182,-0.594595,-0.521277,42481,8025827.0,Health Care,Biotechnology: Electromedical & Electrotherapeutic Apparatus,NASDAQ,IRIDEX Corporation Common Stock
 IRLA,2026-12-07,54.99,0.32124,0.31241,0.773871,1.7495,-0.931434,5935369,581211207.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),NASDAQ,IRulya Therapeutics Inc. Common Stock
-IRM,2026-12-07,105.11,-0.00019,-0.020319,-0.013237,-0.13643,0.288656,180678833,31430399437.0,Real Estate,Real Estate Investment Trusts,NYSE,Iron Mountain Incorporated (Delaware)Common Stock REIT
+IRM,2026-12-07,105.11,-0.00019,-0.020319,-0.013237,-0.13643,0.288657,180678833,31430399437.0,Real Estate,Real Estate Investment Trusts,NYSE,Iron Mountain Incorporated (Delaware)Common Stock REIT
 IRMD,2026-12-07,82.78,-0.015813,-0.008979,-0.038643,-0.118916,-0.112276,7217512,1045431508.0,Health Care,Medical/Dental Instruments,NASDAQ,iRadimed Corporation Common Stock
 IRON,2026-12-07,86.27,-0.034687,0.125946,0.093271,0.311094,-0.074952,58036542,3942015284.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Disc Medicine Inc. Common Stock
 IRS,2026-12-07,11.24,-0.008818,0.018116,-0.106518,-0.270604,-0.258086,3006446,955264874.0,Real Estate,Homebuilding,NYSE,IRSA Inversiones Y Representaciones S.A. Global Depositary Shares (Each representing ten shares of Common Stock)
-IRT,2026-12-07,14.95,0.011502,0.026786,-0.003333,-0.082304,-0.054882,44344072,3562812257.0,Real Estate,Real Estate Investment Trusts,NYSE,Independence Realty Trust Inc. Common Stock
+IRT,2026-12-07,14.95,0.011502,0.026786,-0.003333,-0.082305,-0.054882,44344072,3562812257.0,Real Estate,Real Estate Investment Trusts,NYSE,Independence Realty Trust Inc. Common Stock
 IRTC,2026-12-07,107.53,0.085833,0.100164,0.191864,0.002798,-0.397152,85797091,3395096565.0,Health Care,Medical/Dental Instruments,NASDAQ,iRhythm Holdings Inc. Common Stock
 IRWD,2026-12-07,5.95,0.105948,0.20202,0.355353,0.808511,0.70977,20837380,1003237606.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Ironwood Pharmaceuticals Inc. Class A Common Stock
 ISBA,2026-12-07,35.93,-0.017501,-0.018038,-0.115896,-0.130494,-0.201832,801980,281328925.0,Finance,Major Banks,NASDAQ,Isabella Bank Corporation Common stock
@@ -2783,7 +2783,7 @@ IVAI,2026-12-07,10.08,0.000993,0.0,-0.000991,,,433716,0.0,,,NYSE,Ives Ultra AI O
 IVDA,2026-12-07,0.19,-0.05,0.055556,-0.05,-0.344828,-0.840336,31611,2592155.0,Technology,Computer Software: Prepackaged Software,NASDAQ,Iveda Solutions Inc. Common Stock
 IVF,2026-12-07,1.31,-0.268156,-0.238372,-0.387851,-0.748077,-0.957468,57224,1826149.0,Health Care,Medical/Dental Instruments,NASDAQ,INVO Fertility Inc. Common Stock
 IVR,2026-12-07,5.39,0.005597,0.005597,0.018608,-0.227358,-0.195698,29772950,612617174.0,Real Estate,Real Estate Investment Trusts,NYSE,INVESCO MORTGAGE CAPITAL INC Common Stock
-IVT,2026-12-07,31.12,-0.012063,-0.011436,-0.012377,-0.07833,0.133413,14991656,2450862086.0,Real Estate,Real Estate Investment Trusts,NYSE,InvenTrust Properties Corp. Common Stock
+IVT,2026-12-07,31.12,-0.012063,-0.011436,-0.012377,-0.078331,0.133413,14991656,2450862086.0,Real Estate,Real Estate Investment Trusts,NYSE,InvenTrust Properties Corp. Common Stock
 IVVD,2026-12-07,0.63,0.043046,0.298969,0.119005,-0.382353,-0.717489,5427617,218028708.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),NASDAQ,Invivyd Inc. Common Stock
 IVZ,2026-12-07,28.61,-0.022549,0.009527,0.064538,0.053376,0.123602,156197041,12788094451.0,Finance,Investment Managers,NYSE,Invesco Ltd Common Stock
 IX,2026-12-07,33.62,-0.048131,0.020024,-0.035294,-0.127433,0.208483,11668988,37242554695.0,Finance,Diversified Financial Services,NYSE,ORIX Corporation American Depositary Shares
@@ -2852,7 +2852,7 @@ JOUT,2026-12-07,44.19,-0.050086,-0.03893,-0.065355,-0.015308,0.110049,1685269,47
 JOYY,2026-12-07,80.51,0.042336,0.043687,-0.004944,0.270474,0.366129,22552923,3859719750.0,Technology,EDP Services,NASDAQ,JOYY Inc. American Depositary Shares
 JPM,2026-12-07,314.78,-0.023363,-0.005937,-0.058926,0.021425,0.018419,2147289419,843687141009.0,Finance,Major Banks,NYSE,JP Morgan Chase & Co. Common Stock
 JQC,2026-12-07,4.5,-0.013158,-0.006623,-0.013015,0.001657,0.010031,3627445,0.0,Finance,Finance Companies,NYSE,Nuveen Credit Strategies Income Fund Shares of Beneficial Interest
-JRI,2026-12-07,11.3,0.017102,0.053122,-0.01698,-0.03,-0.062223,1603657,0.0,Finance,Finance Companies,NYSE,Nuveen Real Asset Income and Growth Fund Common Shares of Beneficial Interest
+JRI,2026-12-07,11.3,0.017102,0.053122,-0.01698,-0.03,-0.062224,1603657,0.0,Finance,Finance Companies,NYSE,Nuveen Real Asset Income and Growth Fund Common Shares of Beneficial Interest
 JRS,2026-12-07,7.51,0.0,0.018996,-0.02594,-0.035822,0.061171,412338,0.0,Finance,Finance/Investors Services,NYSE,Nuveen Real Estate Income Fund Common Shares of Beneficial Interest
 JRSH,2026-12-07,6.85,-0.087883,-0.059066,0.130695,0.995109,1.320491,1602414,94360554.0,Consumer Discretionary,Apparel,NASDAQ,Jerash Holdings (US) Inc. Common Stock
 JRVR,2026-12-07,2.72,-0.02509,0.068762,-0.300771,-0.313118,-0.539135,1442656,129728552.0,Finance,Property-Casualty Insurers,NASDAQ,James River Group Holdings Inc. Common Stock
@@ -2900,7 +2900,7 @@ KF,2026-12-07,53.01,0.000377,0.072426,0.077877,-0.228945,0.539873,634873,0.0,Fin
 KFFB,2026-12-07,5.32,-0.051693,-0.041021,-0.094387,0.137398,0.216633,22744,43668261.0,Finance,Savings Institutions,NASDAQ,Kentucky First Federal Bancorp Common Stock
 KFII,2026-12-07,10.65,0.001881,0.002825,0.007569,0.010436,0.035992,26994,0.0,Finance,Blank Checks,NASDAQ,K&F Growth Acquisition Corp. II Class A Ordinary shares
 KFRC,2026-12-07,54.19,0.009532,-0.006092,0.008041,0.158015,0.884328,7952876,994073080.0,Consumer Discretionary,Professional Services,NYSE,Kforce Inc. Common Stock
-KFY,2026-12-07,72.23,-0.004959,-0.016208,-0.041788,0.009221,0.127304,30707092,3976249061.0,Consumer Discretionary,Diversified Commercial Services,NYSE,Korn Ferry Common Stock
+KFY,2026-12-07,72.23,-0.004959,-0.016208,-0.041788,0.009221,0.127303,30707092,3976249061.0,Consumer Discretionary,Diversified Commercial Services,NYSE,Korn Ferry Common Stock
 KG,2026-12-07,2.35,-0.263323,-0.312866,-0.458525,-0.796713,-0.819785,87691,24158184.0,Finance,Property-Casualty Insurers,NASDAQ,Kestrel Group Ltd.
 KGC,2026-12-07,19.92,0.024164,0.090312,-0.102424,-0.227037,-0.26535,180440500,23876410000.0,Basic Materials,Precious Metals,NYSE,Kinross Gold Corporation Common Stock
 KGEI,2026-12-07,4.56,0.045872,0.070422,-0.170909,-0.166362,0.134328,687241,159265123.0,Energy,Oil & Gas Production,NASDAQ,Kolibri Global Energy Inc. Common stock
@@ -2923,7 +2923,7 @@ KLTR,2026-12-07,1.06,-0.152,-0.138211,-0.302632,-0.253521,-0.353659,425871,17411
 KLXE,2026-12-07,1.02,0.040816,0.085106,0.02,-0.656566,-0.385542,441131,109946085.0,Energy,Oilfield Services/Equipment,NASDAQ,KLX Energy Services Holdings Inc. Common Stock
 KMB,2026-12-07,109.4,0.026839,0.027602,0.020873,0.146,0.116578,677966540,67344728958.0,Consumer Discretionary,Containers/Packaging,NASDAQ,Kimberly-Clark Corporation Common Stock
 KMDA,2026-12-07,9.06,0.053488,0.141058,0.275235,0.299843,0.369497,1014010,535263079.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Kamada Ltd. Ordinary Shares
-KMI,2026-12-07,33.03,0.032833,0.080471,0.10247,0.074933,0.234246,407501379,74026977060.0,Utilities,Natural Gas Distribution,NYSE,Kinder Morgan Inc. Common Stock
+KMI,2026-12-07,33.03,0.032833,0.080471,0.10247,0.074933,0.234245,407501379,74026977060.0,Utilities,Natural Gas Distribution,NYSE,Kinder Morgan Inc. Common Stock
 KMPR,2026-12-07,30.34,-0.070466,-0.050688,-0.08275,0.271678,-0.198064,26991127,1839607093.0,Finance,Property-Casualty Insurers,NYSE,Kemper Corporation
 KMRK,2026-12-07,1.27,0.104348,0.058333,-0.180645,-0.261628,-0.003922,27651,23843000.0,Consumer Discretionary,Recreational Games/Products/Toys,NASDAQ,K-Tech Solutions Company Limited Class A Ordinary Shares
 KMT,2026-12-07,21.8,-0.057093,-0.059128,-0.04386,-0.334396,-0.197083,43501888,1752582036.0,Industrials,Industrial Machinery/Components,NYSE,Kennametal Inc. Common Stock
@@ -3007,7 +3007,7 @@ LATA,2026-12-07,10.29,0.002924,0.002924,0.006849,0.020833,0.035211,36337,0.0,Fin
 LAUR,2026-12-07,33.83,-0.004414,0.039963,0.007145,-0.00966,0.089884,35817254,4585496299.0,Real Estate,Other Consumer Services,NASDAQ,Laureate Education Inc. Common Stock
 LAW,2026-12-07,6.23,0.008091,0.026359,0.100707,0.688347,-0.164879,2516799,417776500.0,Technology,Computer Software: Prepackaged Software,NYSE,CS Disco Inc. Common Stock
 LAZ,2026-12-07,37.03,-0.021664,-0.007239,-0.033412,-0.169937,-0.293026,54272093,4598239993.0,Finance,Investment Managers,NYSE,Lazard Inc. Common Stock
-LB,2026-12-07,81.07,0.049994,0.147498,0.247442,0.167365,0.369231,39743050,6456737139.0,Energy,Oil & Gas Production,NYSE,LandBridge Corporation Class A Common Stock
+LB,2026-12-07,81.07,0.049994,0.147498,0.247442,0.167365,0.36923,39743050,6456737139.0,Energy,Oil & Gas Production,NYSE,LandBridge Corporation Class A Common Stock
 LBGJ,2026-12-07,2.1,0.354839,0.468531,0.206896,-0.991532,-0.999838,579072,21460041.0,Industrials,Industrial Machinery/Components,NASDAQ,Li Bang International Corporation Class A Ordinary Shares
 LBRT,2026-12-07,13.19,0.061735,0.138158,0.11056,-0.536119,-0.311621,49452491,2296919180.0,Energy,Oilfield Services/Equipment,NYSE,Liberty Energy Inc. Class A common stock
 LBRX,2026-12-07,43.0,0.051859,0.089159,0.023566,0.462585,1.205128,16123730,1416530261.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,LB Pharmaceuticals Inc Common Stock
@@ -3076,7 +3076,7 @@ LILA,2026-12-07,10.21,0.037602,0.153672,0.145904,0.96974,0.694377,4094491,182574
 LILAK,2026-12-07,10.2,0.036585,0.148649,0.139665,0.960105,0.680403,16319591,1818288000.0,Telecommunications,Cable & Other Pay Television Services,NASDAQ,Liberty Latin America Ltd. Class C Common Stock
 LIME,2026-12-07,17.75,-0.095772,-0.098527,0.006236,,,7559550,1291770772.0,Technology,Computer Software: Prepackaged Software,NASDAQ,Neutron Holdings Inc. Common Stock
 LIMN,2026-12-07,3.4,0.052632,0.393443,0.338583,-0.51773,-0.918951,86917,5037184.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),NASDAQ,Liminatus Pharma Inc. Class A Common Stock
-LIN,2026-12-07,522.16,-0.012404,0.013079,0.01652,0.046953,0.323721,1102737021,242802524456.0,Basic Materials,Major Chemicals,NASDAQ,Linde plc Ordinary Shares
+LIN,2026-12-07,522.16,-0.012404,0.013079,0.01652,0.046953,0.32372,1102737021,242802524456.0,Basic Materials,Major Chemicals,NASDAQ,Linde plc Ordinary Shares
 LINC,2026-12-07,23.16,0.03717,0.082749,0.311438,-0.501399,0.039497,17116385,732908586.0,Real Estate,Other Consumer Services,NASDAQ,Lincoln Educational Services Corporation Common Stock
 LIND,2026-12-07,40.43,-0.003205,0.241326,0.189818,0.890136,2.292345,87446971,2653235375.0,Consumer Discretionary,Transportation Services,NASDAQ,Lindblad Expeditions Holdings Inc. Common Stock
 LINE,2026-12-07,31.55,-0.030126,0.007022,-0.193713,-0.233387,-0.05266,49152060,7324453572.0,Real Estate,Real Estate Investment Trusts,NASDAQ,Lineage Inc. Common Stock
@@ -3151,7 +3151,7 @@ LSPD,2026-12-07,9.67,-0.01927,0.001035,-0.060253,0.013627,-0.16566,6525471,12471
 LSTA,2026-12-07,16.99,0.176593,0.347343,0.099676,-0.674521,-0.425042,212374,10544767.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Lisata Therapeutics Inc. Common Stock
 LSTR,2026-12-07,154.65,-0.002001,0.027165,0.082049,-0.310225,0.114738,58145645,5366126636.0,Industrials,Trucking Freight/Courier Services,NASDAQ,Landstar System Inc. Common Stock
 LTBR,2026-12-07,3.13,-0.090116,-0.065672,-0.254762,-0.670526,-0.817386,2510823,131023496.0,Basic Materials,Major Chemicals,NASDAQ,Lightbridge Corporation Common Stock
-LTC,2026-12-07,43.57,0.024935,0.027594,-0.022416,0.257409,0.312978,27199220,2432818309.0,Real Estate,Real Estate Investment Trusts,NYSE,LTC Properties Inc. Common Stock
+LTC,2026-12-07,43.57,0.024935,0.027594,-0.022416,0.257409,0.312977,27199220,2432818309.0,Real Estate,Real Estate Investment Trusts,NYSE,LTC Properties Inc. Common Stock
 LTGO,2026-12-07,14.33,0.070202,0.077444,0.137302,,,5069413,1004435107.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Latigo Biotherapeutics Inc. Common Stock
 LTGR,2026-12-07,10.01,0.0,0.002002,0.004012,,,138401,0.0,Finance,Blank Checks,NASDAQ,Long Table Growth Corp. Class A Ordinary Shares
 LTH,2026-12-07,49.44,0.018122,0.044801,0.049236,0.491403,0.850992,134630549,11131349510.0,Consumer Discretionary,Hotels/Resorts,NYSE,Life Time Group Holdings Inc. Common Stock
@@ -3296,7 +3296,7 @@ MFC,2026-12-07,42.01,-0.00756,0.006228,-0.020603,0.098047,0.233488,96013436,6963
 MFG,2026-12-07,9.65,-0.021298,0.039871,0.026596,0.006256,0.312925,52529223,124367937270.0,Finance,Major Banks,NYSE,Mizuho Financial Group Inc. Sponosred ADR (Japan)
 MFI,2026-12-07,8.22,0.00134,-0.032941,0.611765,-0.076404,-0.538979,31268,405927764.0,Technology,EDP Services,NASDAQ,mF International Limited Class A Ordinary Shares
 MFIC,2026-12-07,10.12,0.00198,0.008973,-0.013645,0.023187,-0.064724,6224125,841024532.0,Finance,Finance/Investors Services,NASDAQ,MidCap Financial Investment Corporation Common Stock
-MFIN,2026-12-07,8.74,-0.043764,-0.100823,-0.11269,-0.069123,-0.102078,862490,206478911.0,Finance,Finance: Consumer Services,NASDAQ,Medallion Financial Corp. Common Stock
+MFIN,2026-12-07,8.74,-0.043764,-0.100823,-0.11269,-0.069123,-0.102077,862490,206478911.0,Finance,Finance: Consumer Services,NASDAQ,Medallion Financial Corp. Common Stock
 MFM,2026-12-07,4.9,-0.029703,-0.018036,-0.046469,-0.057398,-0.041013,2584501,202849083.0,Finance,Finance Companies,NYSE,Aberdeen Municipal Income Fund Common Shares of Beneficial Interest
 MFP,2026-12-07,46.35,-0.011727,-0.006857,0.092387,,,17634889,2187192167.0,Industrials,Industrial Machinery/Components,NASDAQ,Midera Food Processing Inc. Common Stock
 MG,2026-12-07,20.29,0.004455,0.00247,0.006448,0.130992,0.759757,7963630,645467584.0,Consumer Discretionary,Military/Government/Technical,NYSE,Mistras Group Inc Common Stock
@@ -3352,7 +3352,7 @@ MLCI,2026-12-07,3.51,0.035398,0.063636,0.021543,0.305796,-0.495689,85133,4360790
 MLCO,2026-12-07,4.11,-0.065909,0.017327,-0.088692,-0.309244,-0.531891,9454648,1601403372.0,Consumer Discretionary,Hotels/Resorts,NASDAQ,Melco Resorts & Entertainment Limited American Depositary Shares
 MLGO,2026-12-07,2.09,0.154696,0.352751,-0.079295,-0.582,-0.678955,99640,28481786.0,Technology,EDP Services,NASDAQ,MicroAlgo Inc. Class A Ordinary Shares
 MLI,2026-12-07,52.22,-0.032671,0.005962,-0.010753,-0.211518,-0.068773,93845474,11600596557.0,Industrials,Metal Fabrications,NYSE,Mueller Industries Inc. Common Stock
-MLKN,2026-12-07,19.14,-0.05388,-0.046681,-0.101245,0.340913,0.261048,9209076,1316140078.0,Consumer Discretionary,Office Equipment/Supplies/Services,NASDAQ,MillerKnoll Inc. Common Stock
+MLKN,2026-12-07,19.14,-0.05388,-0.046681,-0.101245,0.340913,0.261047,9209076,1316140078.0,Consumer Discretionary,Office Equipment/Supplies/Services,NASDAQ,MillerKnoll Inc. Common Stock
 MLM,2026-12-07,538.68,-0.008431,0.034918,0.041229,-0.024535,-0.132205,410056803,39553256618.0,Industrials,Mining & Quarrying of Nonmetallic Minerals (No Fuels),NYSE,Martin Marietta Materials Inc. Common Stock
 MLP,2026-12-07,14.11,0.032187,0.015839,-0.07536,-0.182029,-0.14277,272724,282145127.0,Finance,Real Estate,NYSE,Maui Land & Pineapple Company Inc. Common Stock
 MLR,2026-12-07,45.01,-0.036118,-0.065019,-0.023841,-0.051896,0.199705,6178170,522685770.0,Consumer Discretionary,Construction/Ag Equipment/Trucks,NYSE,Miller Industries Inc. Common Stock
@@ -3412,7 +3412,7 @@ MPU,2026-12-07,6.56,0.023401,0.36952,4.085271,0.426087,-0.739683,2477398,2778089
 MPV,2026-12-07,14.51,-0.082226,-0.090282,-0.107626,-0.079346,-0.188343,213265,158442407.0,Finance,Finance Companies,NYSE,Barings Participation Investors Common Stock
 MPWR,2026-12-07,1307.28,-0.006513,-0.019942,0.098149,-0.15904,0.36622,1274011062,65274504960.0,Technology,Semiconductors,NASDAQ,Monolithic Power Systems Inc. Common Stock
 MQ,2026-12-07,16.5,-0.014925,-0.025974,-0.112426,0.079843,-0.114807,12188649,1696269175.0,Technology,Computer Software: Prepackaged Software,NASDAQ,Marqeta Inc. Class A Common Stock
-MQY,2026-12-07,10.03,-0.028101,-0.021463,-0.057375,-0.080967,-0.066761,11030364,1506220019.0,Finance,Investment Bankers/Brokers/Service,NYSE,Blackrock MuniYield Quality Fund Inc. Common Stock
+MQY,2026-12-07,10.03,-0.028101,-0.021463,-0.057375,-0.080968,-0.066761,11030364,1506220019.0,Finance,Investment Bankers/Brokers/Service,NYSE,Blackrock MuniYield Quality Fund Inc. Common Stock
 MRAM,2026-12-07,11.17,-0.014991,0.054769,-0.048552,-0.540329,0.288351,6579516,292447581.0,Technology,Semiconductors,NASDAQ,Everspin Technologies Inc. Common Stock
 MRBK,2026-12-07,14.06,-0.106167,-0.062667,-0.139008,-0.256144,-0.109588,1406919,175660171.0,Finance,Major Banks,NASDAQ,Meridian Corporation Common Stock
 MRCO,2026-12-07,9.91,0.00101,0.0,0.003036,,,168724,0.0,Finance,Blank Checks,NASDAQ,Mercator Acquisition Corp. Class A Ordinary Shares
@@ -3433,7 +3433,7 @@ MRVI,2026-12-07,7.54,0.054545,0.02168,0.00266,0.496032,1.037838,15076407,1988529
 MRVL,2026-12-07,146.71,0.012282,0.013611,0.039023,-0.491853,0.485769,4570500164,133344709570.0,Technology,Semiconductors,NASDAQ,Marvell Technology Inc. Common Stock
 MRX,2026-12-07,64.39,0.013058,0.043091,-0.024841,0.115327,0.738499,52544114,4627371686.0,Finance,Investment Bankers/Brokers/Service,NASDAQ,Marex Group Limited Ordinary Shares
 MS,2026-12-07,167.29,-0.028118,-0.030765,-0.077987,-0.202623,-0.030748,1131876135,265846550000.0,Finance,Investment Bankers/Brokers/Service,NYSE,Morgan Stanley Common Stock
-MSA,2026-12-07,183.77,0.023332,0.063976,0.083461,0.163119,0.145349,60032974,7188318316.0,Health Care,Industrial Specialties,NYSE,MSA Safety Incorporated Common Stock
+MSA,2026-12-07,183.77,0.023332,0.063976,0.083461,0.163119,0.14535,60032974,7188318316.0,Health Care,Industrial Specialties,NYSE,MSA Safety Incorporated Common Stock
 MSAI,2026-12-07,2.29,-0.087649,-0.117534,-0.256494,-0.519916,-0.895529,51935,5190771.0,Technology,Electronic Components,NASDAQ,MultiSensor AI Holdings Inc. Common Stock
 MSB,2026-12-07,13.95,-0.026518,-0.018987,-0.191304,-0.418668,-0.568109,1247664,180662538.0,Industrials,Precious Metals,NYSE,Mesabi Trust Common Stock
 MSBI,2026-12-07,27.71,-0.05265,-0.058764,-0.117235,-0.016732,0.474486,4471777,589330491.0,Finance,Major Banks,NASDAQ,Midland States Bancorp Inc. Common Stock
@@ -3460,7 +3460,7 @@ MTAK,2026-12-07,9.93,0.00303,0.006079,0.006079,,,86141,0.0,,,NASDAQ,Market Techn
 MTAL,2026-12-07,10.13,0.00297,0.00297,-0.000986,-0.006863,,29658,829568062.0,Basic Materials,Metal Mining,NYSE,Metals Acquisition Corp. II Class A Ordinary Shares
 MTB,2026-12-07,204.05,-0.038951,-0.027505,-0.054972,-0.069722,0.076353,174141731,29686624598.0,Finance,Major Banks,NYSE,M&T Bank Corporation Common Stock
 MTC,2026-12-07,5.21,-0.047532,-0.009506,0.005792,0.736667,1.092369,93089,539526925.0,Technology,Computer Software: Prepackaged Software,NASDAQ,MMTec Inc. Common Shares
-MTCH,2026-12-07,42.09,-0.000712,0.04364,0.078401,0.243802,0.246924,138863966,9547136309.0,Technology,Computer Software: Programming Data Processing,NASDAQ,Match Group Inc. Common Stock
+MTCH,2026-12-07,42.09,-0.000712,0.04364,0.078401,0.243802,0.246925,138863966,9547136309.0,Technology,Computer Software: Programming Data Processing,NASDAQ,Match Group Inc. Common Stock
 MTD,2026-12-07,1703.96,0.000317,-0.012495,-0.010562,0.496172,0.204331,251082116,34037057748.0,Industrials,Biotechnology: Laboratory Analytical Instruments,NYSE,Mettler-Toledo International Inc. Common Stock
 MTDR,2026-12-07,48.62,-0.011387,0.024442,-0.02698,-0.106351,0.108857,73322000,6127989768.0,Energy,Oil & Gas Production,NYSE,Matador Resources Company Common Stock
 MTEK,2026-12-07,0.265,-0.122517,-0.09864,-0.011194,-0.782787,-0.823333,194425,3753628.0,Telecommunications,Telecommunications Equipment,NASDAQ,Maris-Tech Ltd. Ordinary Shares
@@ -3484,7 +3484,7 @@ MTX,2026-12-07,57.46,-0.047098,-0.041854,-0.067662,-0.23668,-0.02224,10887587,18
 MTZ,2026-12-07,170.13,0.065777,0.067047,-0.022803,-0.529638,-0.224991,285226281,14538064310.0,Industrials,Water Sewer Pipeline Comm & Power Line Construction,NYSE,MasTec Inc. Common Stock
 MU,2026-12-07,678.12,-0.017872,-0.041797,-0.017217,-0.285426,1.861859,25155025700,823629130230.0,Technology,Semiconductors,NASDAQ,Micron Technology Inc. Common Stock
 MUA,2026-12-07,9.17,-0.052686,-0.036765,-0.058835,-0.108077,-0.099524,2871291,1383490980.0,Finance,Investment Bankers/Brokers/Service,NYSE,Blackrock MuniAssets Fund Inc Common Stock
-MUC,2026-12-07,9.54,-0.02454,-0.012422,-0.060508,-0.082648,-0.051106,8589456,1421812193.0,Finance,Investment Bankers/Brokers/Service,NYSE,Blackrock MuniHoldings California Quality Fund Inc.  Common Stock
+MUC,2026-12-07,9.54,-0.02454,-0.012422,-0.060508,-0.082648,-0.051105,8589456,1421812193.0,Finance,Investment Bankers/Brokers/Service,NYSE,Blackrock MuniHoldings California Quality Fund Inc.  Common Stock
 MUFG,2026-12-07,20.04,-0.002489,0.035659,-0.044349,0.006024,0.230958,79860384,230425608338.0,Finance,Commercial Banks,NYSE,Mitsubishi UFJ Financial Group Inc. Common Stock
 MUJ,2026-12-07,10.68,-0.028207,-0.017479,-0.088954,-0.106192,-0.07077,2634183,1615560435.0,Finance,Investment Bankers/Brokers/Service,NYSE,Blackrock MuniHoldings New Jersey Quality Fund Inc. Common Stock
 MUR,2026-12-07,32.25,-0.019161,0.008443,-0.094563,-0.177893,0.023734,47531924,4535861889.0,Energy,Oil & Gas Production,NYSE,Murphy Oil Corporation Common Stock
@@ -3508,7 +3508,7 @@ MXL,2026-12-07,42.6,-0.096884,-0.15325,-0.133794,-0.462596,1.263549,110645055,42
 MYE,2026-12-07,26.82,-0.03544,-0.004072,-8e-06,0.105367,0.48393,8990293,1034992860.0,Industrials,Plastic Products,NYSE,Myers Industries Inc. Common Stock
 MYFW,2026-12-07,29.07,-0.04249,-0.05124,-0.053403,-0.012568,0.178832,895853,285248154.0,Finance,Major Banks,NASDAQ,First Western Financial Inc. Common Stock
 MYGN,2026-12-07,5.69,-0.001754,0.008865,-0.038851,0.296128,-0.197461,6118104,537164298.0,Health Care,Biotechnology: In Vitro & In Vivo Diagnostic Substances,NASDAQ,Myriad Genetics Inc. Common Stock
-MYI,2026-12-07,9.66,-0.02719,-0.025227,-0.055969,-0.073602,-0.070748,6899753,1442995969.0,Finance,Investment Bankers/Brokers/Service,NYSE,Blackrock MuniYield Quality Fund III Inc Common Stock
+MYI,2026-12-07,9.66,-0.02719,-0.025227,-0.055969,-0.073602,-0.070749,6899753,1442995969.0,Finance,Investment Bankers/Brokers/Service,NYSE,Blackrock MuniYield Quality Fund III Inc Common Stock
 MYN,2026-12-07,8.69,-0.027964,-0.018079,-0.070327,-0.098836,-0.090823,4573049,0.0,Finance,Finance Companies,NYSE,Blackrock MuniYield New York Quality Fund Inc.Common Stock
 MYND,2026-12-07,1.0,-0.335,-0.292553,-0.47012,-0.672414,-0.77381,14551,8038155.0,Technology,Computer peripheral equipment,AMEX,Mynd.ai Inc. American Depositary Shares each representing seventy-five (75) Class A Ordinary Shares
 MYO,2026-12-07,0.923,-0.048454,0.114734,-0.23719,-0.278906,-0.1125,290601,38940308.0,Health Care,Industrial Specialties,AMEX,Myomo Inc. Common Stock
@@ -3650,7 +3650,7 @@ NMFC,2026-12-07,6.45,-0.054252,-0.007692,-0.06657,-0.113842,-0.236095,4704699,63
 NMG,2026-12-07,0.814,0.023899,0.15625,-0.026316,-0.460927,-0.735714,287816,275441224.0,Basic Materials,Other Metals and Minerals,NYSE,Nouveau Monde Graphite Inc. Common Shares
 NMI,2026-12-07,8.91,-0.039871,-0.038835,-0.070236,-0.16488,-0.069358,565422,0.0,Finance,Trusts Except Educational Religious and Charitable,NYSE,Nuveen Municipal High Income Fund Inc. Common Stock
 NMIH,2026-12-07,37.77,-0.011257,-0.024409,-0.032283,0.045971,0.005323,23709967,2826507124.0,Finance,Property-Casualty Insurers,NASDAQ,NMI Holdings Inc. Common Stock
-NML,2026-12-07,9.75,-0.003067,0.06674,0.019541,-0.007475,0.20784,1228232,0.0,Finance,Finance/Investors Services,AMEX,Neuberger Energy Infrastructure and Income Fund Inc. Common Stock
+NML,2026-12-07,9.75,-0.003067,0.06674,0.019541,-0.007475,0.207841,1228232,0.0,Finance,Finance/Investors Services,AMEX,Neuberger Energy Infrastructure and Income Fund Inc. Common Stock
 NMP,2026-12-07,10.47,-0.001907,0.0,0.001914,0.022461,0.047,411914,0.0,Finance,Blank Checks,NASDAQ,NMP Acquisition Corp. Class A Ordinary Shares
 NMR,2026-12-07,8.73,-0.052117,-0.012444,-0.073248,0.017482,0.116368,13960100,27549978401.0,Finance,Investment Bankers/Brokers/Service,NYSE,Nomura Holdings Inc ADR American Depositary Shares
 NMRA,2026-12-07,0.32,-0.155673,-0.101124,-0.363817,-0.802469,-0.855856,469783,72043640.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),NASDAQ,Neumora Therapeutics Inc. Common Stock
@@ -3677,7 +3677,7 @@ NOEM,2026-12-07,10.59,-0.001697,-0.001697,0.008571,0.014368,0.036204,3076,0.0,,,
 NOG,2026-12-07,22.34,-0.041613,0.004948,-0.021891,0.084581,-0.027296,34491571,2353565492.0,Energy,Oil & Gas Production,NYSE,Northern Oil and Gas Inc. Common Stock
 NOK,2026-12-07,7.75,-0.020228,0.02649,0.011749,-0.468814,0.276771,472688754,45449827194.0,Technology,Radio And Television Broadcasting And Communications Equipment,NYSE,Nokia Corporation Sponsored American Depositary Shares
 NOMA,2026-12-07,1.46,0.140625,0.073529,0.258621,-0.571848,-0.779456,1908387,22687010.0,Consumer Discretionary,Services-Misc. Amusement & Recreation,NASDAQ,NOMADAR Corp. Class A Common Stock
-NOMD,2026-12-07,12.37,0.050977,0.061803,0.067946,0.282395,0.092157,12231136,1706453965.0,Consumer Staples,Packaged Foods,NYSE,Nomad Foods Limited Ordinary Shares
+NOMD,2026-12-07,12.37,0.050977,0.061803,0.067946,0.282395,0.092158,12231136,1706453965.0,Consumer Staples,Packaged Foods,NYSE,Nomad Foods Limited Ordinary Shares
 NORD,2026-12-07,3.26,0.198529,0.234848,0.012422,-0.185,-0.232941,40077,44189665.0,Consumer Discretionary,Professional Services,NASDAQ,Nordicus Partners Corporation Common Stock
 NOV,2026-12-07,17.74,0.025874,0.097212,0.015359,-0.148584,0.122487,62667201,6369095652.0,Consumer Discretionary,Oil and Gas Field Machinery,NYSE,NOV Inc. Common Stock
 NOVT,2026-12-07,122.48,0.042738,0.130619,-0.093748,-0.254716,0.056408,73558788,4708821446.0,Miscellaneous,Industrial Machinery/Components,NASDAQ,Novanta Inc. Common Stock
@@ -3712,7 +3712,7 @@ NSAI,2026-12-07,9.97,0.001004,0.003018,-0.003,,,94438,0.0,Finance,Blank Checks,N
 NSC,2026-12-07,334.78,0.024043,0.057256,0.046384,0.088919,0.157233,385419448,76124841052.0,Industrials,Railroads,NYSE,Norfolk Southern Corporation Common Stock
 NSIT,2026-12-07,164.6,0.095362,0.037635,0.040126,0.494462,0.912619,106059043,4907862031.0,Consumer Discretionary,Catalog/Specialty Distribution,NASDAQ,Insight Enterprises Inc. Common Stock
 NSLR,2026-12-07,5.18,-0.015209,0.048583,-0.100695,-0.626263,-0.450689,1726546,140837541.0,Finance,Finance: Consumer Services,NASDAQ,Neostellar Capital Corp. Common Stock
-NSP,2026-12-07,51.42,0.066057,0.085166,0.045087,0.517316,0.596478,16514264,1964235225.0,Consumer Discretionary,Professional Services,NYSE,Insperity Inc. Common Stock
+NSP,2026-12-07,51.42,0.066057,0.085166,0.045087,0.517316,0.596477,16514264,1964235225.0,Consumer Discretionary,Professional Services,NYSE,Insperity Inc. Common Stock
 NSPR,2026-12-07,0.52,0.019608,0.061224,-0.257143,-0.365854,-0.723404,291705,33942385.0,Health Care,Medical/Dental Instruments,NASDAQ,InspireMD Inc. Common Stock
 NSRX,2026-12-07,2.5,0.06383,0.109632,-0.113475,-0.140893,-0.632353,34233,31150749.0,Health Care,Biotechnology: Pharmaceutical Preparations,AMEX,Nasus Pharma Ltd. Ordinary Shares
 NSSC,2026-12-07,31.85,0.034427,0.048387,0.053241,-0.082104,-0.216791,9623980,1134932506.0,Telecommunications,Telecommunications Equipment,NASDAQ,NAPCO Security Technologies Inc. Common Stock
@@ -3743,11 +3743,11 @@ NUAI,2026-12-07,5.73,0.167006,0.320276,1.768116,0.168196,0.326389,52410079,77032
 NUCL,2026-12-07,2.63,0.047809,0.069106,-0.36165,-0.734343,,785702,87419280.0,Basic Materials,Other Metals and Minerals,NASDAQ,Eagle Nuclear Energy Corp. Common stock
 NUE,2026-12-07,266.56,0.029706,0.074189,0.088133,0.057023,0.691311,350622229,61654949474.0,Industrials,Steel/Iron Ore,NYSE,Nucor Corporation Common Stock
 NUR,2026-12-07,0.25,0.041667,-0.305556,-0.390244,,,812787,4630405.0,,,NASDAQ,Nuran Wireless Inc. Common Shares
-NUS,2026-12-07,3.7,-0.101942,-0.027354,-0.08429,-0.285332,-0.612492,2773369,187410519.0,Health Care,Other Pharmaceuticals,NYSE,Nu Skin Enterprises Inc. Common Stock
+NUS,2026-12-07,3.7,-0.101942,-0.027354,-0.08429,-0.285331,-0.612492,2773369,187410519.0,Health Care,Other Pharmaceuticals,NYSE,Nu Skin Enterprises Inc. Common Stock
 NUTX,2026-12-07,165.9,-0.03316,-0.015372,-0.070231,0.249008,0.043051,20045340,1188906992.0,Consumer Discretionary,Business Services,NASDAQ,Nutex Health Inc. Common Stock
-NUV,2026-12-07,8.05,-0.021871,-0.025424,-0.04577,-0.090005,-0.078206,11918174,0.0,Finance,Trusts Except Educational Religious and Charitable,NYSE,Nuveen Municipal Value Fund Inc. Common Stock
+NUV,2026-12-07,8.05,-0.021871,-0.025424,-0.04577,-0.090004,-0.078206,11918174,0.0,Finance,Trusts Except Educational Religious and Charitable,NYSE,Nuveen Municipal Value Fund Inc. Common Stock
 NUVB,2026-12-07,5.24,0.174888,0.340153,0.259615,0.091667,-0.387135,26335826,1964543155.0,Health Care,Biotechnology: Pharmaceutical Preparations,NYSE,Nuvation Bio Inc. Class A Common Stock
-NUW,2026-12-07,13.27,-0.008962,-0.008221,-0.039119,-0.028902,-0.034382,1187223,0.0,Finance,Investment Managers,NYSE,Nuveen AMT-Free Municipal Value Fund
+NUW,2026-12-07,13.27,-0.008962,-0.008221,-0.039119,-0.028901,-0.034382,1187223,0.0,Finance,Investment Managers,NYSE,Nuveen AMT-Free Municipal Value Fund
 NUWE,2026-12-07,5.39,0.125261,0.653374,0.176856,-0.885926,-0.992958,104948,2807333.0,Health Care,Biotechnology: Electromedical & Electrotherapeutic Apparatus,NASDAQ,Nuwellis Inc. Common Stock
 NVA,2026-12-07,2.58,0.162162,0.121739,-0.402778,-0.632479,-0.71987,1772514,95103976.0,Basic Materials,Precious Metals,AMEX,Nova Minerals Corp Common Stock
 NVAX,2026-12-07,8.0,-0.031477,0.023018,-0.257885,-0.071926,0.157742,41793411,1349773694.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),NASDAQ,Novavax Inc. Common Stock
@@ -3802,7 +3802,7 @@ NYAX,2026-12-07,50.83,-0.000786,0.031662,0.066513,-0.225625,0.067185,1247623,191
 NYC,2026-12-07,4.84,-0.012245,-0.015259,-0.180356,-0.430588,-0.332414,25979,17165207.0,Real Estate,Real Estate Investment Trusts,NYSE,American Strategic Investment Co. Class A Common Stock
 NYT,2026-12-07,72.74,0.015213,0.064696,0.064073,-0.010666,0.137008,130810681,11664295464.0,Consumer Discretionary,Newspapers/Magazines,NYSE,New York Times Company (The) Common Stock
 NYXH,2026-12-07,0.747,0.082609,-0.089024,-0.117021,-0.46259,-0.847239,115683,78457087.0,Health Care,Medical/Dental Instruments,NASDAQ,Nyxoah SA Ordinary Shares
-NZF,2026-12-07,10.47,-0.037684,-0.030556,-0.080575,-0.128895,-0.110843,12420582,0.0,Finance,Finance Companies,NYSE,Nuveen Municipal Credit Income Fund 
+NZF,2026-12-07,10.47,-0.037684,-0.030556,-0.080575,-0.128894,-0.110843,12420582,0.0,Finance,Finance Companies,NYSE,Nuveen Municipal Credit Income Fund 
 O,2026-12-07,59.83,0.003522,0.025809,0.01799,0.024445,0.079365,375844122,57292817157.0,Real Estate,Real Estate Investment Trusts,NYSE,Realty Income Corporation Common Stock
 OABI,2026-12-07,4.92,-0.090573,0.022869,-0.021869,1.157895,1.523077,6810317,754097844.0,Health Care,Biotechnology: Commercial Physical & Biological Resarch,NASDAQ,OmniAb Inc. Common Stock
 OACC,2026-12-07,10.76,0.00093,0.003731,0.005608,0.010329,0.017975,36807,0.0,Finance,Blank Checks,NASDAQ,Oaktree Acquisition Corp. III Life Sciences Class A Ordinary Share
@@ -3933,7 +3933,7 @@ ORLY,2026-12-07,92.32,-0.024101,-0.013886,0.027033,0.03707,-0.066437,564885364,7
 ORMP,2026-12-07,3.85,0.015831,0.026667,-0.002591,0.057692,0.53524,655990,169595174.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Oramed Pharmaceuticals Inc. Common Stock
 ORN,2026-12-07,6.61,-0.023634,-0.087017,-0.084487,-0.524118,-0.356378,3279665,278515863.0,Industrials,Military/Government/Technical,NYSE,Orion Group Holdings Inc. Common
 ORRF,2026-12-07,39.48,-0.051645,-0.05505,-0.099042,0.057561,0.100707,3990963,782494837.0,Finance,Major Banks,NASDAQ,Orrstown Financial Services Inc. Common Stock
-OSBC,2026-12-07,22.99,-0.059714,-0.060098,-0.057787,0.065353,0.187014,12717389,1159138431.0,Finance,Major Banks,NASDAQ,Old Second Bancorp Inc. Common Stock
+OSBC,2026-12-07,22.99,-0.059714,-0.060098,-0.057787,0.065353,0.187015,12717389,1159138431.0,Finance,Major Banks,NASDAQ,Old Second Bancorp Inc. Common Stock
 OSCR,2026-12-07,24.54,-0.097794,-0.048468,-0.199347,-0.104053,0.463327,138092426,7975309620.0,Health Care,Medical Specialities,NYSE,Oscar Health Inc. Class A Common Stock
 OSG,2026-12-07,4.34,-0.052402,-0.041943,-0.13026,-0.20367,-0.478992,2273394,198494648.0,Finance,Property-Casualty Insurers,NYSE,Octave Specialty Group Inc. Common Stock
 OSIS,2026-12-07,198.68,-0.011346,0.029483,0.011815,-0.056107,-0.253083,36236646,3215306931.0,Technology,Semiconductors,NASDAQ,OSI Systems Inc. Common Stock (DE)
@@ -3943,7 +3943,7 @@ OSPR,2026-12-07,9.85,0.001016,0.002035,0.002035,,,322475,0.0,Finance,Blank Check
 OSS,2026-12-07,4.75,-0.036511,0.099537,0.102088,-0.711947,-0.319484,4581141,125187225.0,Technology,Computer Manufacturing,NASDAQ,One Stop Systems Inc. Common Stock
 OSTX,2026-12-07,0.84,-0.158317,-0.076923,-0.16,-0.530726,-0.5625,471918,44816478.0,Health Care,Biotechnology: Pharmaceutical Preparations,AMEX,OS Therapies Incorporated Common Stock
 OSUR,2026-12-07,3.61,-0.002762,0.046377,0.049419,-0.130121,0.449799,1726717,245117794.0,Health Care,Medical/Dental Instruments,NASDAQ,OraSure Technologies Inc. Common Stock
-OSW,2026-12-07,32.88,0.026858,0.068921,0.058355,0.35954,0.655476,24913428,3285443081.0,Consumer Discretionary,Hotels/Resorts,NASDAQ,OneSpaWorld Holdings Limited Common Shares
+OSW,2026-12-07,32.88,0.026858,0.068921,0.058355,0.35954,0.655477,24913428,3285443081.0,Consumer Discretionary,Hotels/Resorts,NASDAQ,OneSpaWorld Holdings Limited Common Shares
 OTAI,2026-12-07,10.12,0.000989,-0.000987,0.00198,,,99133,0.0,,,NYSE,Starlink AI Acquisition Corporation Ordinary Shares
 OTEX,2026-12-07,22.32,-0.052953,-0.017969,-0.090683,0.014833,-0.302747,30207382,5439478683.0,Technology,EDP Services,NASDAQ,Open Text Corporation Common Shares
 OTF,2026-12-07,8.76,-0.050921,-0.039474,-0.078864,-0.166873,-0.310216,31279100,4039562894.0,,,NYSE,Blue Owl Technology Finance Corp. Common Stock
@@ -4023,10 +4023,10 @@ PBYI,2026-12-07,7.69,-0.063337,0.06069,-0.067879,0.122628,0.450943,3638634,41100
 PCAP,2026-12-07,10.49,0.00191,0.002389,0.004789,0.020428,0.032989,1562473,0.0,Finance,Blank Checks,NASDAQ,ProCap Acquisition Corp Class A Ordinary Shares
 PCAR,2026-12-07,111.46,0.036355,0.057596,0.096589,-0.053307,0.035089,381019699,59868920961.0,Industrials,Auto Manufacturing,NASDAQ,PACCAR Inc. Common Stock
 PCB,2026-12-07,26.89,-0.048478,-0.053502,-0.098225,0.076189,0.290578,1293046,386566978.0,Finance,Major Banks,NASDAQ,PCB Bancorp Common Stock
-PCF,2026-12-07,5.19,-0.001923,0.079002,0.04821,-0.017131,-0.0503,759861,0.0,Finance,Trusts Except Educational Religious and Charitable,NYSE,High Income Securities Fund Common Stock
+PCF,2026-12-07,5.19,-0.001923,0.079002,0.04821,-0.01713,-0.0503,759861,0.0,Finance,Trusts Except Educational Religious and Charitable,NYSE,High Income Securities Fund Common Stock
 PCG,2026-12-07,14.36,0.002793,0.019886,0.10717,-0.122504,-0.040379,350216477,39050124879.0,Utilities,Power Generation,NYSE,Pacific Gas & Electric Co. Common Stock
 PCLA,2026-12-07,6.129,-0.007449,0.024916,0.004754,-0.160411,-0.332353,124013,61047662.0,Consumer Discretionary,Building Products,NASDAQ,PicoCELA Inc. American Depositary Shares
-PCM,2026-12-07,4.75,-0.02863,-0.022634,-0.039477,-0.095039,-0.12211,363247,0.0,Finance,Trusts Except Educational Religious and Charitable,NYSE,PCM Fund Inc. Common Stock
+PCM,2026-12-07,4.75,-0.02863,-0.022634,-0.039477,-0.095038,-0.12211,363247,0.0,Finance,Trusts Except Educational Religious and Charitable,NYSE,PCM Fund Inc. Common Stock
 PCN,2026-12-07,10.17,-0.026794,-0.015489,-0.071514,-0.075626,-0.093555,5305782,0.0,Finance,Investment Managers,NYSE,Pimco Corporate & Income Strategy Fund Common Stock
 PCOR,2026-12-07,79.25,0.050225,0.079259,0.052038,0.671588,0.021658,186017313,12110020755.0,Technology,Computer Software: Prepackaged Software,NYSE,Procore Technologies Inc. Common Stock
 PCQ,2026-12-07,7.85,-0.024845,-0.008838,-0.053411,-0.084771,-0.057931,1606797,0.0,Finance,Investment Managers,NYSE,PIMCO California Municipal Income Fund Common Stock
@@ -4048,7 +4048,7 @@ PDO,2026-12-07,11.79,0.027004,0.047069,-0.015637,-0.042271,-0.04872,16544757,168
 PDS,2026-12-07,96.85,0.022919,0.134872,0.055126,-0.003703,0.41884,8106071,1218953220.0,Energy,Oil & Gas Production,NYSE,Precision Drilling Corporation Common Stock
 PDSB,2026-12-07,0.671,0.233456,0.156897,-0.454472,-0.329,-0.228736,2753478,82673743.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,PDS Biotechnology Corporation Common Stock
 PDT,2026-12-07,11.92,-0.00251,0.013605,-0.010053,-0.02942,0.008326,1831389,0.0,Finance,Finance Companies,NYSE,John Hancock Premium Dividend Fund
-PDX,2026-12-07,20.21,-0.004434,0.020707,-0.008598,-0.010696,0.172874,3248060,914705220.0,Finance,Finance/Investors Services,NYSE,PIMCO Dynamic Income Strategy Fund Common Shares of Beneficial Interest
+PDX,2026-12-07,20.21,-0.004434,0.020707,-0.008598,-0.010696,0.172873,3248060,914705220.0,Finance,Finance/Investors Services,NYSE,PIMCO Dynamic Income Strategy Fund Common Shares of Beneficial Interest
 PDYN,2026-12-07,3.07,-0.075301,0.194553,0.016556,-0.571827,-0.460457,4107136,164933386.0,Technology,Computer Software: Prepackaged Software,NASDAQ,Palladyne AI Corp. Common Stock
 PEB,2026-12-07,22.07,0.045972,0.030827,0.044981,0.311949,1.052895,43417161,2465088324.0,Real Estate,Real Estate Investment Trusts,NYSE,Pebblebrook Hotel Trust Common Shares of Beneficial Interest
 PEBK,2026-12-07,37.67,-0.078372,-0.076348,-0.081946,-0.123028,0.147665,2820585,209448142.0,Finance,Major Banks,NASDAQ,Peoples Bancorp of North Carolina Inc. Common Stock
@@ -4081,7 +4081,7 @@ PFS,2026-12-07,20.55,-0.061215,-0.056474,-0.095502,-0.074648,0.070094,19626219,2
 PFSA,2026-12-07,1.83,-0.11165,-0.304711,-0.571629,-0.992246,-0.999828,275314,1366965.0,Health Care,Medical/Dental Instruments,NASDAQ,Profusa Inc. Common Stock
 PFSI,2026-12-07,60.44,0.006495,0.020774,-0.073934,-0.233596,-0.531047,28991379,3225043177.0,Finance,Finance: Consumer Services,NYSE,PennyMac Financial Services Inc. Common Stock
 PFX,2026-12-07,38.0,-0.073171,-0.05402,-0.095776,-0.140369,-0.085834,29500,73388374.0,Finance,Finance: Consumer Services,NASDAQ,PhenixFIN Corporation Common Stock
-PG,2026-12-07,176.77,0.022028,0.042276,0.068743,0.235483,0.268043,1558776003,407744410517.0,Consumer Discretionary,Package Goods/Cosmetics,NYSE,Procter & Gamble Company (The) Common Stock
+PG,2026-12-07,176.77,0.022028,0.042276,0.068743,0.235483,0.268044,1558776003,407744410517.0,Consumer Discretionary,Package Goods/Cosmetics,NYSE,Procter & Gamble Company (The) Common Stock
 PGAC,2026-12-07,10.97,0.007346,0.007346,0.012927,0.037843,0.059903,63208,0.0,,,NASDAQ,Pantages Capital Acquisition Corporation Class A Ordinary Shares
 PGC,2026-12-07,40.72,-0.066483,-0.070107,-0.111895,-0.087678,0.463343,4822301,736599503.0,Finance,Commercial Banks,NASDAQ,Peapack-Gladstone Financial Corporation Common Stock
 PGEN,2026-12-07,4.44,-0.061311,0.032558,-0.006711,0.243698,0.233333,22533749,1660086407.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Precigen Inc. Common Stock
@@ -4089,13 +4089,13 @@ PGNY,2026-12-07,37.4,0.019074,0.052632,0.073479,0.442901,0.557036,38944740,27941
 PGP,2026-12-07,7.58,-0.019405,-0.005249,-0.071192,-0.054513,-0.064367,488030,0.0,Finance,Finance Companies,NYSE,Pimco Global StocksPlus & Income Fund Common Shares of Beneficial Interest
 PGR,2026-12-07,229.26,-0.01036,-0.004775,0.006542,0.145873,0.095491,546762034,132789810510.0,Finance,Property-Casualty Insurers,NYSE,Progressive Corporation (The) Common Stock
 PGY,2026-12-07,14.81,-0.008038,0.013689,-0.153714,-0.030759,-0.403544,24756852,1255793693.0,Finance,Finance: Consumer Services,NASDAQ,Pagaya Technologies Ltd. Class A Ordinary Shares
-PGZ,2026-12-07,8.82,-0.008989,0.017301,-0.014947,-0.047749,-0.008739,178866,0.0,Finance,Investment Managers,NYSE,Principal Real Estate Income Fund Common Shares of Beneficial Interest
+PGZ,2026-12-07,8.82,-0.008989,0.017301,-0.014947,-0.04775,-0.008739,178866,0.0,Finance,Investment Managers,NYSE,Principal Real Estate Income Fund Common Shares of Beneficial Interest
 PH,2026-12-07,948.06,0.018456,0.032543,0.035142,0.077923,0.086235,578900954,119926878821.0,Industrials,Metal Fabrications,NYSE,Parker-Hannifin Corporation Common Stock
 PHAR,2026-12-07,11.87,0.028596,-0.029436,-0.034174,-0.072656,-0.291343,356311,865865320.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Pharming Group N.V. ADS each representing 10 ordinary shares
 PHAT,2026-12-07,5.22,-0.156704,0.101266,-0.005714,-0.478,-0.641975,7109668,461735834.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Phathom Pharmaceuticals Inc. Common Stock
 PHG,2026-12-07,30.49,0.032509,0.048848,0.004613,0.180868,0.171093,36171582,29643805176.0,Health Care,Medical Electronics,NYSE,Koninklijke Philips N.V. NY Registry Shares
 PHI,2026-12-07,14.48,-0.033378,-0.03531,-0.20701,-0.146467,-0.283264,3901883,3106882045.0,Telecommunications,Telecommunications Equipment,NYSE,PLDT Inc. Sponsored ADR
-PHIN,2026-12-07,69.66,0.01857,-0.014431,0.014886,-0.123542,0.302021,25913442,2558890971.0,Consumer Discretionary,Auto Parts:O.E.M.,NYSE,PHINIA Inc. Common Stock
+PHIN,2026-12-07,69.66,0.01857,-0.014431,0.014886,-0.123542,0.30202,25913442,2558890971.0,Consumer Discretionary,Auto Parts:O.E.M.,NYSE,PHINIA Inc. Common Stock
 PHIO,2026-12-07,0.652,-0.045388,-0.055072,-0.186017,-0.401835,-0.50229,46393,7888077.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Phio Pharmaceuticals Corp. Common Stock
 PHK,2026-12-07,3.94,-0.017456,0.007673,-0.034476,-0.06908,-0.086239,4331955,0.0,Finance,Finance/Investors Services,NYSE,Pimco High Income Fund
 PHM,2026-12-07,128.21,-0.016493,0.0144,-0.032304,0.093904,0.01822,223400629,23587035790.0,Consumer Discretionary,Homebuilding,NYSE,PulteGroup Inc. Common Stock
@@ -4108,10 +4108,10 @@ PI,2026-12-07,177.43,0.066478,0.11788,0.03742,0.371917,0.12113,60682307,56840262
 PICS,2026-12-07,5.18,-0.116041,-0.005758,-0.244898,-0.450106,,4761092,675151099.0,Finance,Finance: Consumer Services,NASDAQ,PicS N.V. Class A Common Shares
 PII,2026-12-07,62.3,-0.076764,-0.066076,-0.002255,-0.060315,-0.037158,50662668,3544210705.0,Consumer Discretionary,Industrial Specialties,NYSE,Polaris Inc. Common Stock
 PIII,2026-12-07,2.2,0.040189,0.294118,-0.45,-0.820408,-0.580153,197934,17108295.0,Health Care,Medical/Nursing Services,NASDAQ,P3 Health Partners Inc. Class A Common Stock
-PIM,2026-12-07,2.96,-0.019868,-0.006711,-0.031837,-0.037442,-0.021788,185204,148247512.0,Finance,Finance Companies,NYSE,Franklin Master Intermediate Income Trust Shares of Beneficial Interest
+PIM,2026-12-07,2.96,-0.019868,-0.006711,-0.031837,-0.037443,-0.021788,185204,148247512.0,Finance,Finance Companies,NYSE,Franklin Master Intermediate Income Trust Shares of Beneficial Interest
 PINE,2026-12-07,16.31,-0.031473,-0.012114,-0.018652,-0.134613,-0.006786,2169817,298173886.0,Real Estate,Real Estate Investment Trusts,NYSE,Alpine Income Property Trust Inc. Common Stock
 PINS,2026-12-07,20.26,0.009467,0.198817,0.068565,-0.078672,-0.242617,259541997,11966241082.0,Technology,Computer Software: Programming Data Processing,NYSE,Pinterest Inc. Class A Common Stock
-PIPR,2026-12-07,59.95,-0.031189,-0.030876,-0.087624,-0.215896,-0.29835,35955742,4352687996.0,Finance,Investment Bankers/Brokers/Service,NYSE,Piper Sandler Companies Common Stock
+PIPR,2026-12-07,59.95,-0.031189,-0.030876,-0.087624,-0.215896,-0.298349,35955742,4352687996.0,Finance,Investment Bankers/Brokers/Service,NYSE,Piper Sandler Companies Common Stock
 PJT,2026-12-07,138.99,-0.036651,-0.032097,-0.063099,-0.113569,-0.205373,41017747,3674513150.0,Finance,Investment Managers,NYSE,PJT Partners Inc. Class A Common Stock
 PK,2026-12-07,17.2,0.085859,0.063698,0.092757,0.259682,0.771024,47628034,3476823012.0,Consumer Discretionary,Hotels/Resorts,NYSE,Park Hotels & Resorts Inc. Common Stock 
 PKBK,2026-12-07,29.49,-0.056622,-0.061426,-0.095953,-0.048521,0.273357,1172320,354409378.0,Finance,Major Banks,NASDAQ,Parke Bancorp Inc. Common Stock
@@ -4168,7 +4168,7 @@ PNAQ,2026-12-07,9.86,-0.00404,0.001015,0.006122,,,323957,0.0,,,NYSE,Pinnacle Acq
 PNBK,2026-12-07,0.82,-0.035294,-0.02381,-0.02381,-0.18,-0.397059,79355,101888846.0,Finance,Major Banks,NASDAQ,Patriot National Bancorp Inc. Common Stock
 PNC,2026-12-07,210.85,-0.041722,-0.028923,-0.064469,-0.055712,0.100739,346037318,84426424755.0,Finance,Major Banks,NYSE,PNC Financial Services Group Inc. (The) Common Stock
 PNFP,2026-12-07,91.61,-0.055177,-0.032936,-0.089726,-0.041371,-0.026549,172012530,14133640906.0,Finance,Major Banks,NYSE,Pinnacle Financial Partners Inc. Common stock
-PNI,2026-12-07,6.28,-0.024845,-0.015674,-0.048371,-0.079579,-0.043372,515105,0.0,Finance,Trusts Except Educational Religious and Charitable,NYSE,Pimco New York Municipal Income Fund II Common Shares of Beneficial Interest
+PNI,2026-12-07,6.28,-0.024845,-0.015674,-0.048371,-0.079579,-0.043371,515105,0.0,Finance,Trusts Except Educational Religious and Charitable,NYSE,Pimco New York Municipal Income Fund II Common Shares of Beneficial Interest
 PNNT,2026-12-07,2.89,-0.049342,0.01049,-0.112894,-0.128085,-0.373604,2222141,188705712.0,Finance,Finance: Consumer Services,NYSE,PennantPark Investment Corporation Common Stock
 PNR,2026-12-07,70.13,-0.020804,0.002717,0.029507,-0.026662,-0.317268,152340664,11370606452.0,Industrials,Industrial Machinery/Components,NYSE,Pentair plc. Ordinary Share
 PNRG,2026-12-07,242.01,0.036801,0.105775,0.303652,0.274408,0.273737,15840991,381202195.0,Energy,Oil & Gas Production,NASDAQ,PrimeEnergy Resources Corporation Common Stock
@@ -4195,7 +4195,7 @@ POWW,2026-12-07,2.77,0.025926,0.061303,0.204348,0.39899,0.435233,2661035,3132493
 PPBT,2026-12-07,1.08,-0.312102,-0.28,-0.175572,-0.630137,-0.870036,2370865,1549740.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Purple Biotech Ltd. American Depositary Shares
 PPC,2026-12-07,29.82,0.030408,0.051481,0.045216,0.021933,-0.249623,25197608,7196935502.0,Consumer Staples,Meat/Poultry/Fish,NASDAQ,Pilgrim's Pride Corporation Common Stock
 PPCB,2026-12-07,1.88,0.032967,-0.030928,0.062147,-0.862774,-0.99104,18299,1908753.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Propanc Biopharma Inc. Common Stock
-PPG,2026-12-07,123.77,-0.003542,0.026115,0.017366,0.109848,0.255281,169454428,27709696000.0,Consumer Discretionary,Paints/Coatings,NYSE,PPG Industries Inc. Common Stock
+PPG,2026-12-07,123.77,-0.003542,0.026115,0.017366,0.109848,0.255282,169454428,27709696000.0,Consumer Discretionary,Paints/Coatings,NYSE,PPG Industries Inc. Common Stock
 PPHC,2026-12-07,9.91,0.011224,0.040966,-0.112802,-0.055434,,1258260,310313100.0,,,NASDAQ,Public Policy Holding Company Inc. Common Stock
 PPIH,2026-12-07,26.79,0.004123,-0.009978,-0.057354,-0.143268,-0.038751,2113391,223810338.0,Industrials,Pollution Control Equipment,NASDAQ,Perma-Pipe International Holdings Inc. Common Stock
 PPL,2026-12-07,35.62,0.013948,0.011932,-0.005028,0.024184,0.086039,262435318,26955899613.0,Utilities,Electric Utilities: Central,NYSE,PPL Corporation Common Stock
@@ -4221,7 +4221,7 @@ PRK,2026-12-07,164.94,-0.01722,-0.034479,-0.054565,-0.030545,0.08671,12914729,30
 PRLB,2026-12-07,67.07,0.050595,0.090924,0.021008,-0.119123,0.287826,17352924,1631642656.0,Industrials,Metal Fabrications,NYSE,Proto Labs Inc. Common stock
 PRLD,2026-12-07,4.11,-0.10846,0.174286,0.141667,0.070313,1.815069,1887057,365122237.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Prelude Therapeutics Incorporated Common Stock
 PRM,2026-12-07,28.59,-0.048902,0.010962,-0.030847,-0.080116,-0.002094,31996608,5078479613.0,Industrials,Major Chemicals,NYSE,Perimeter Group Inc. Common Stock
-PRMB,2026-12-07,23.64,0.030514,-0.003373,0.06117,0.029908,0.520798,142777772,8655460580.0,Consumer Staples,Beverages (Production/Distribution),NYSE,Primo Brands Corporation Class A Common Stock
+PRMB,2026-12-07,23.64,0.030514,-0.003373,0.06117,0.029908,0.520797,142777772,8655460580.0,Consumer Staples,Beverages (Production/Distribution),NYSE,Primo Brands Corporation Class A Common Stock
 PRME,2026-12-07,4.58,0.050459,0.18961,-0.015054,0.547297,0.224599,21752421,878680386.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),NASDAQ,Prime Medicine Inc. Common Stock
 PROF,2026-12-07,6.37,-0.159631,-0.027481,-0.116505,-0.030441,-0.034848,1305903,248330002.0,Health Care,Medical/Dental Instruments,NASDAQ,Profound Medical Corp. Common Stock
 PROK,2026-12-07,1.17,-0.016807,0.054054,0.026316,-0.31579,-0.5,1575891,361346146.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),NASDAQ,ProKidney Corp. Class A Ordinary Shares
@@ -4250,7 +4250,7 @@ PSMT,2026-12-07,172.61,-0.009469,-0.012811,0.062477,-0.021166,0.359995,32268818,
 PSN,2026-12-07,56.87,0.049068,0.100426,0.162986,-0.0166,-0.146737,49789753,6183523155.0,Technology,EDP Services,NYSE,Parsons Corporation Common Stock
 PSNY,2026-12-07,2.34,0.141463,-0.085938,-0.450704,-0.880916,-0.87,1717587,463269964.0,Industrials,Auto Manufacturing,NASDAQ,Polestar Automotive Holding UK PLC Class A ADS
 PSNYW,2026-12-07,2.91,0.010417,0.046763,-0.020202,0.031915,-0.559091,491451,489554784.0,Industrials,Auto Manufacturing,NASDAQ,Polestar Automotive Holding UK PLC Class C-1 ADS (ADW)
-PSO,2026-12-07,16.99,0.012515,0.010107,-0.016213,0.107171,0.320455,12148809,10079444557.0,Consumer Discretionary,Books,NYSE,Pearson Plc Common Stock
+PSO,2026-12-07,16.99,0.012515,0.010107,-0.016213,0.107171,0.320456,12148809,10079444557.0,Consumer Discretionary,Books,NYSE,Pearson Plc Common Stock
 PSQL,2026-12-07,4.53,0.113022,0.217742,0.041379,-0.566092,,3669168,963813357.0,Technology,EDP Services,NASDAQ,Pasqal Holding SA Ordinary Share
 PSTL,2026-12-07,22.47,-0.014906,-0.022193,0.024148,0.007834,0.555973,6120413,765442711.0,Real Estate,Real Estate Investment Trusts,NYSE,Postal Realty Trust Inc. Class A Common Stock
 PSUS,2026-12-07,37.1,0.013384,0.066092,0.008975,-0.019556,,20476299,972518500.0,,,NYSE,Pershing Square USA Ltd. Common Shares
@@ -4304,7 +4304,7 @@ QLEP,2026-12-07,10.11,-0.0059,0.0,0.002976,,,344811,0.0,,,NYSE,Quantum Leap Acqu
 QLYS,2026-12-07,232.26,0.103321,0.17487,0.219789,1.105521,0.589951,178363678,8513010186.0,Technology,Computer Software: Prepackaged Software,NASDAQ,Qualys Inc. Common Stock
 QMCO,2026-12-07,13.79,-0.01005,0.009517,-0.046994,0.099681,0.581422,21331709,545892023.0,Technology,Electronic Components,NASDAQ,Quantum Corporation Common Stock
 QMLS,2026-12-07,1.92,-0.123288,-0.076923,-0.386582,,,633562,70738994.0,Technology,EDP Services,NASDAQ,QumulusAI Inc. Common Stock
-QNBC,2026-12-07,43.05,-0.064944,-0.065552,-0.09292,0.007245,0.268064,5739594,274815603.0,Finance,Major Banks,NASDAQ,QNB Corp. Common Stock
+QNBC,2026-12-07,43.05,-0.064944,-0.065552,-0.09292,0.007245,0.268065,5739594,274815603.0,Finance,Major Banks,NASDAQ,QNB Corp. Common Stock
 QNC,2026-12-07,1.64,0.53271,1.05,0.906977,-0.465798,,2562280,359313458.0,,,AMEX,Quantum eMotion Corp. Common Shares
 QNME,2026-12-07,0.104,-0.306667,-0.614815,-0.72118,-0.829508,-0.870162,1294660,3619335.0,Industrials,Integrated Freight & Logistics,NASDAQ,Quanome Technologies Inc. Common Stock
 QNRX,2026-12-07,4.37,-0.05819,0.328267,0.19726,-0.043764,-0.638544,148634,23581229.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Quoin Pharmaceuticals Ltd. American Depositary Shares
@@ -4418,7 +4418,7 @@ REX,2026-12-07,33.72,-0.018341,-0.01691,-0.143728,-0.247153,0.001188,7796249,113
 REXR,2026-12-07,36.77,0.009056,0.011276,-0.027249,0.109599,-0.052071,74140304,7805554128.0,Real Estate,Real Estate Investment Trusts,NYSE,Rexford Industrial Realty Inc. Common Stock
 REYN,2026-12-07,26.09,0.041933,0.068824,0.092253,0.183386,0.129526,29608994,5479691283.0,Consumer Discretionary,Containers/Packaging,NASDAQ,Reynolds Consumer Products Inc. Common Stock
 REZI,2026-12-07,21.38,-0.039533,-0.017915,0.102062,0.022058,-0.091303,37972895,3288344602.0,Industrials,Wholesale Distributors,NYSE,Resideo Technologies Inc. Common Stock 
-RF,2026-12-07,26.2,-0.045189,-0.02802,-0.064414,-0.063198,0.037685,303117398,22435035196.0,Finance,Major Banks,NYSE,Regions Financial Corporation Common Stock
+RF,2026-12-07,26.2,-0.045189,-0.02802,-0.064414,-0.063198,0.037686,303117398,22435035196.0,Finance,Major Banks,NYSE,Regions Financial Corporation Common Stock
 RFAI,2026-12-07,31.12,-0.136275,-0.090058,-0.09771,1.826521,1.90028,190488,0.0,,,NASDAQ,RF Acquisition Corp II Ordinary Shares
 RFAM,2026-12-07,10.06,0.001992,0.002991,0.006,0.017189,,120065,0.0,,,NASDAQ,RF Acquisition Corp III Ordinary Shares
 RFI,2026-12-07,10.52,-0.003788,0.016425,-0.019645,-0.024553,0.025654,1226982,519395298.0,Finance,Investment Managers,NYSE,Cohen & Steers Total Return Realty Fund Inc. Common Stock
@@ -4465,7 +4465,7 @@ RLGT,2026-12-07,9.74,-0.001026,0.020964,0.095613,0.082222,0.529042,1773388,47637
 RLI,2026-12-07,66.6,-0.009813,-0.016858,0.019678,0.341212,0.171245,55711251,6114857253.0,Finance,Property-Casualty Insurers,NYSE,RLI Corp. Common Stock (DE)
 RLJ,2026-12-07,13.16,0.046937,0.038674,0.049442,0.285644,0.920908,24613389,2022269201.0,Real Estate,Real Estate Investment Trusts,NYSE,RLJ Lodging Trust Common Shares of Beneficial Interest $0.01 par value
 RLMD,2026-12-07,3.78,0.235294,0.369565,-0.030769,-0.339161,-0.108491,5952472,402773044.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Relmada Therapeutics Inc. Common Stock
-RLTY,2026-12-07,14.58,0.007602,0.035511,0.002619,-0.02578,0.058656,839387,0.0,Finance,Investment Managers,NYSE,Cohen & Steers Real Estate Opportunities and Income Fund Common Shares of Beneficial Interest
+RLTY,2026-12-07,14.58,0.007602,0.035511,0.002619,-0.02578,0.058655,839387,0.0,Finance,Investment Managers,NYSE,Cohen & Steers Real Estate Opportunities and Income Fund Common Shares of Beneficial Interest
 RM,2026-12-07,30.45,-0.068807,-0.077832,-0.152629,-0.128983,-0.140453,2256831,275938556.0,Finance,Finance: Consumer Services,NYSE,Regional Management Corp. Common Stock
 RMBI,2026-12-07,14.61,-0.033021,-0.055912,-0.058922,0.007891,0.116108,798365,246860748.0,Finance,Major Banks,NASDAQ,Richmond Mutual Bancorporation Inc. Common Stock
 RMBS,2026-12-07,78.47,0.030466,0.036866,0.052865,-0.483852,-0.227657,108676611,8311719396.0,Technology,Semiconductors,NASDAQ,Rambus Inc. Common Stock
@@ -4475,7 +4475,7 @@ RMD,2026-12-07,238.91,-0.001212,-0.001963,0.018159,0.24397,-0.058534,261149611,3
 RMI,2026-12-07,13.24,-0.017075,0.015337,-0.044602,-0.094133,-0.029991,573640,85656722.0,Finance,Finance/Investors Services,NYSE,RiverNorth Opportunistic Municipal Income Fund Inc. Common Stock
 RMIX,2026-12-07,6.89,0.056748,-0.026836,-0.216155,-0.603339,,7510662,525396188.0,Industrials,Building Materials,NASDAQ,Suncrete Inc. Class A Common Stock
 RML,2026-12-07,4.03,0.38488,0.338871,0.054974,,,37791,41433540.0,,,NASDAQ,Resolution Minerals Ltd American Depositary Shares
-RMM,2026-12-07,12.37,-0.023678,-0.003223,-0.068643,-0.108997,-0.052251,1230103,245758369.0,Finance,Trusts Except Educational Religious and Charitable,NYSE,RiverNorth Managed Duration Municipal Income Fund Inc. Common Stock
+RMM,2026-12-07,12.37,-0.023678,-0.003223,-0.068643,-0.108996,-0.052251,1230103,245758369.0,Finance,Trusts Except Educational Religious and Charitable,NYSE,RiverNorth Managed Duration Municipal Income Fund Inc. Common Stock
 RMMZ,2026-12-07,12.65,-0.039484,-0.054559,-0.087702,-0.112644,-0.075059,595287,252864635.0,Finance,Investment Managers,NYSE,RiverNorth Managed Duration Municipal Income Fund II Inc. Common Stock
 RMNI,2026-12-07,5.36,0.003745,0.089431,0.02682,0.300971,0.288462,3928131,520488040.0,Consumer Discretionary,Business Services,NASDAQ,Rimini Street Inc. (DE) Common Stock
 RMR,2026-12-07,15.83,-0.023442,-0.023442,0.014744,-0.192684,0.124524,2738572,514312652.0,Consumer Discretionary,Professional Services,NASDAQ,The RMR Group Inc. Class A Common Stock
@@ -4518,7 +4518,7 @@ RPRX,2026-12-07,71.68,0.031367,0.030181,0.068723,0.316348,0.835236,264012138,417
 RPT,2026-12-07,10.74,-0.020966,0.023832,-0.023636,-0.211674,-0.248715,258177,85348328.0,Real Estate,Real Estate Investment Trusts,NYSE,Rithm Property Trust Inc. Common stock
 RQI,2026-12-07,11.71,0.00515,0.042743,0.011036,-0.076132,0.101998,6273512,1584073312.0,Finance,Trusts Except Educational Religious and Charitable,NYSE,Cohen & Steers Quality Income Realty Fund Inc Common Shares
 RR,2026-12-07,0.637,-0.109091,0.063439,-0.28427,-0.738398,-0.857175,3880307,157616380.0,Industrials,Industrial Machinery/Components,NASDAQ,Richtech Robotics Inc. Class B Common Stock
-RRBI,2026-12-07,96.7,-0.053092,-0.058883,-0.063791,0.069787,0.388377,6476169,651694812.0,Finance,Major Banks,NASDAQ,Red River Bancshares Inc. Common Stock
+RRBI,2026-12-07,96.7,-0.053092,-0.058883,-0.063791,0.069788,0.388377,6476169,651694812.0,Finance,Major Banks,NASDAQ,Red River Bancshares Inc. Common Stock
 RRC,2026-12-07,49.51,-0.030167,0.038599,0.016215,0.272295,0.262619,185375222,11488240170.0,Energy,Oil & Gas Production,NYSE,Range Resources Corporation Common Stock
 RREV,2026-12-07,9.94,0.001007,0.002016,0.00404,0.006073,,838866,0.0,Finance,Blank Checks,NASDAQ,RRE Ventures Acquisition Corp. Class A Ordinary Shares
 RRGB,2026-12-07,6.11,-0.093472,-0.040816,-0.291183,0.394977,0.535176,2542911,119452434.0,Consumer Discretionary,Restaurants,NASDAQ,Red Robin Gourmet Burgers Inc. Common Stock
@@ -4526,7 +4526,7 @@ RRR,2026-12-07,44.78,0.006745,-0.062592,-0.07134,-0.222245,-0.176978,40875315,48
 RRX,2026-12-07,160.89,-0.031716,-0.018305,-0.048382,-0.231933,0.113958,175009803,10962568713.0,Industrials,Industrial Machinery/Components,NYSE,Regal Rexnord Corporation Common Stock
 RS,2026-12-07,417.33,-0.009611,0.010435,0.003816,0.05947,0.479846,129235989,21894832918.0,Industrials,Metal Fabrications,NYSE,Reliance Inc. Common Stock
 RSF,2026-12-07,13.8,-0.012875,-0.008621,-0.02284,-0.001296,0.057946,163241,46114097.0,Finance,Investment Managers,NYSE,RiverNorth Capital and Income Fund Common Stock
-RSG,2026-12-07,251.01,-0.00286,0.013404,0.016852,0.232422,0.173172,353694838,76583362368.0,Utilities,Environmental Services,NYSE,Republic Services Inc. Common Stock
+RSG,2026-12-07,251.01,-0.00286,0.013404,0.016852,0.232423,0.173172,353694838,76583362368.0,Utilities,Environmental Services,NYSE,Republic Services Inc. Common Stock
 RSI,2026-12-07,13.14,0.123077,0.149606,0.070033,-0.497322,-0.285092,34304911,2970177910.0,Consumer Discretionary,Services-Misc. Amusement & Recreation,NYSE,Rush Street Interactive Inc. Class A Common Stock
 RSKD,2026-12-07,10.41,-0.008571,0.030693,0.21897,1.150826,1.120163,27344130,1404530929.0,Consumer Discretionary,Business Services,NYSE,Riskified Ltd. Class A Ordinary Shares
 RSSS,2026-12-07,3.15,0.003185,0.00639,0.730769,0.4,0.075085,2962432,109872648.0,Technology,EDP Services,NASDAQ,Research Solutions Inc Common Stock
@@ -4607,7 +4607,7 @@ SBCF,2026-12-07,29.75,-0.058842,-0.068858,-0.112999,-0.00253,-0.057775,21160357,
 SBET,2026-12-07,4.27,-0.077754,-0.112266,-0.315705,-0.226449,-0.601679,45932725,940689551.0,Technology,Computer Software: Prepackaged Software,NASDAQ,Sharplink Inc. Common Stock
 SBFG,2026-12-07,26.4,-0.044517,-0.042785,-0.066128,0.200821,0.276603,608858,169457398.0,Finance,Major Banks,NASDAQ,SB Financial Group Inc. Common Stock
 SBFM,2026-12-07,2.48,0.012245,0.112108,-0.084871,-0.948971,-0.991329,107253,1993528.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Sunshine Biopharma Inc. Common Stock
-SBGI,2026-12-07,16.73,0.060875,0.172084,0.242341,0.242568,0.25025,12229197,1160264102.0,Industrials,Broadcasting,NASDAQ,Sinclair Inc. Class A Common Stock
+SBGI,2026-12-07,16.73,0.060875,0.172084,0.242341,0.242568,0.250251,12229197,1160264102.0,Industrials,Broadcasting,NASDAQ,Sinclair Inc. Class A Common Stock
 SBH,2026-12-07,17.77,-0.032135,-0.003365,-0.029492,0.400315,0.136916,26952366,1646748320.0,Consumer Discretionary,Other Specialty Stores,NYSE,Sally Beauty Holdings Inc. (Name to be changed from Sally Holdings Inc.) Common Stock
 SBI,2026-12-07,6.92,-0.026723,-0.01983,-0.047654,-0.069074,-0.055632,633651,0.0,Finance,Finance/Investors Services,NYSE,Western Asset Intermediate Muni Fund Inc Common Stock
 SBLK,2026-12-07,28.24,0.053731,0.085355,0.095912,0.151363,0.528272,45195137,3275534513.0,Consumer Discretionary,Marine Transportation,NASDAQ,Star Bulk Carriers Corp. Common Shares
@@ -4658,7 +4658,7 @@ SEED,2026-12-07,0.56,0.056604,-0.050847,-0.188406,-0.416667,-0.6,16189,7608373.0
 SEER,2026-12-07,1.825,0.008287,0.303571,0.119632,0.019553,-0.029255,1776789,102420097.0,Industrials,Biotechnology: Laboratory Analytical Instruments,NASDAQ,Seer Inc. Class A Common Stock
 SEG,2026-12-07,19.05,-0.017028,-0.032995,-0.083694,-0.198907,-0.128944,2565309,251731727.0,Consumer Discretionary,Services-Misc. Amusement & Recreation,NYSE,Seaport Entertainment Group Inc. Common Stock
 SEGG,2026-12-07,0.517,-0.332903,-0.399535,-0.546491,-0.955774,-0.948352,1575877,2194128.0,Technology,Computer Software: Prepackaged Software,NASDAQ,Sports Entertainment Gaming Global Corporation Common Stock
-SEI,2026-12-07,65.47,0.011745,0.069247,0.133287,-0.091555,0.192495,149213785,5829030695.0,Consumer Discretionary,Oil and Gas Field Machinery,NYSE,Solaris Energy Infrastructure Inc. Class A Common Stock
+SEI,2026-12-07,65.47,0.011745,0.069247,0.133287,-0.091555,0.192496,149213785,5829030695.0,Consumer Discretionary,Oil and Gas Field Machinery,NYSE,Solaris Energy Infrastructure Inc. Class A Common Stock
 SEIC,2026-12-07,106.93,0.019449,0.02946,0.01548,0.211809,0.334386,63897339,12844251225.0,Finance,Investment Bankers/Brokers/Service,NASDAQ,SEI Investments Company Common Stock
 SELF,2026-12-07,4.76,0.002105,-0.004184,-0.016529,-0.022186,0.010745,105251,54938618.0,Real Estate,Real Estate Investment Trusts,NASDAQ,Global Self Storage Inc. Common Stock
 SENEA,2026-12-07,36.64,0.039433,0.034444,0.212924,0.273283,0.627432,14576366,1239873669.0,Consumer Staples,Packaged Foods,NASDAQ,Seneca Foods Corp. Class A Common Stock
@@ -4781,7 +4781,7 @@ SLSR,2026-12-07,5.36,0.0,-0.003717,-0.244006,-0.3916,-0.303896,1018333,889192184
 SLVM,2026-12-07,35.45,-0.073687,0.003681,-0.099797,-0.060086,-0.238686,12526099,1438074377.0,Basic Materials,Paper,NYSE,Sylvamo Corporation Common Stock
 SLXN,2026-12-07,1.66,0.0375,0.185714,-0.522989,-0.986153,-0.99771,286270,1143169.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),NASDAQ,Silexion Therapeutics Corp Ordinary Shares
 SM,2026-12-07,31.74,0.073022,0.129136,0.060829,-0.013691,0.628598,100503874,6957746495.0,Energy,Oil & Gas Production,NYSE,SM Energy Company Common Stock
-SMA,2026-12-07,40.98,0.041953,0.052848,0.056364,0.324558,0.307575,46343039,2272849011.0,Real Estate,Real Estate Investment Trusts,NYSE,SmartStop Self Storage REIT Inc. Common Stock
+SMA,2026-12-07,40.98,0.041953,0.052848,0.056364,0.324558,0.307576,46343039,2272849011.0,Real Estate,Real Estate Investment Trusts,NYSE,SmartStop Self Storage REIT Inc. Common Stock
 SMBC,2026-12-07,62.79,-0.062556,-0.06632,-0.105451,-0.093566,0.099964,4571463,703737826.0,Finance,Banks,NASDAQ,Southern Missouri Bancorp Inc. Common Stock
 SMBK,2026-12-07,42.48,-0.075316,-0.08032,-0.108324,0.004064,0.152329,5109390,746082052.0,Finance,Major Banks,NYSE,SmartFinancial Inc. Common Stock
 SMC,2026-12-07,34.07,0.051868,0.13491,0.255805,0.153742,0.292979,5089124,692093523.0,Utilities,Natural Gas Distribution,NYSE,Summit Midstream Corporation Common Stock
@@ -4859,12 +4859,12 @@ SPE,2026-12-07,11.65,-0.030782,0.00431,-0.021068,-0.114059,-0.116267,657123,0.0,
 SPEG,2026-12-07,10.501,0.001049,0.001526,0.004784,0.023489,0.039703,477524,0.0,Finance,Blank Checks,NASDAQ,Silver Pegasus Acquisition Corp Class A Ordinary Shares
 SPFI,2026-12-07,38.23,-0.062531,-0.063449,-0.099411,-0.065424,-0.001745,3647591,738824862.0,Finance,Major Banks,NASDAQ,South Plains Financial Inc. Common Stock
 SPG,2026-12-07,230.74,-0.010719,0.016162,0.010157,0.137143,0.322469,302180156,74977548760.0,Real Estate,Real Estate Investment Trusts,NYSE,Simon Property Group Inc. Common Stock
-SPGI,2026-12-07,475.33,0.028741,0.053954,0.018267,0.209876,0.016965,603692667,136029777000.0,Finance,Finance: Consumer Services,NYSE,S&P Global Inc. Common Stock
+SPGI,2026-12-07,475.33,0.028741,0.053954,0.018267,0.209876,0.016966,603692667,136029777000.0,Finance,Finance: Consumer Services,NYSE,S&P Global Inc. Common Stock
 SPH,2026-12-07,17.08,0.030157,0.031401,-0.005821,-0.072765,-0.05097,4334810,1162204884.0,Consumer Discretionary,Other Specialty Stores,NYSE,Suburban Propane Partners L.P. Common Stock
 SPHL,2026-12-07,2.82,0.184874,0.148676,0.242291,-0.393548,-0.377483,44068,34088304.0,Consumer Discretionary,Homebuilding,NASDAQ,Springview Holdings Ltd Class A Ordinary Shares
 SPHR,2026-12-07,140.12,0.014921,0.099929,0.167472,0.019055,0.661962,91699776,5085858756.0,Consumer Discretionary,Services-Misc. Amusement & Recreation,NYSE,Sphere Entertainment Co. Class A Common Stock
 SPIR,2026-12-07,7.17,-0.162383,-0.03629,-0.171098,-0.578731,-0.200669,5140340,323043442.0,Consumer Discretionary,Telecommunications Equipment,NYSE,Spire Global Inc. Class A Common Stock
-SPMC,2026-12-07,6.25,-0.117232,0.008065,0.092939,-0.399407,-0.433475,276031,0.0,,,NYSE,Sound Point Meridian Capital Inc. Common Stock
+SPMC,2026-12-07,6.25,-0.117232,0.008065,0.092939,-0.399406,-0.433475,276031,0.0,,,NYSE,Sound Point Meridian Capital Inc. Common Stock
 SPNT,2026-12-07,26.71,0.004135,0.002628,0.014432,0.222426,0.242904,29032143,3097813376.0,Finance,Property-Casualty Insurers,NYSE,SiriusPoint Ltd. Common Shares
 SPOK,2026-12-07,10.29,-0.031073,-0.059415,-0.100692,0.021245,-0.115791,1776291,217253940.0,Telecommunications,Telecommunications Equipment,NASDAQ,Spok Holdings Inc. Common Stock
 SPOT,2026-12-07,639.6,0.027387,0.091952,0.060679,0.271242,0.132176,757513753,132856563879.0,Consumer Discretionary,Broadcasting,NYSE,Spotify Technology S.A. Ordinary Shares
@@ -4904,7 +4904,7 @@ SRZN,2026-12-07,33.78,0.050047,0.088624,0.089677,0.632673,0.651026,7605806,70989
 SSAC,2026-12-07,10.22,0.001961,0.000979,0.003929,0.022,,319104,0.0,Finance,Blank Checks,NASDAQ,SPACSphere Acquisition Corp. Class A Ordinary Shares
 SSB,2026-12-07,94.35,-0.064823,-0.06054,-0.093747,0.008224,0.04912,69537105,9263948890.0,Finance,Major Banks,NYSE,SouthState Bank Corporation Common Stock
 SSBI,2026-12-07,11.58,-0.010256,0.006957,0.016681,-0.136465,0.040431,66859,76807726.0,Finance,Major Banks,NASDAQ,Summit State Bank Common Stock
-SSD,2026-12-07,197.1,-0.000659,0.012691,0.001067,0.064311,0.170889,62912016,8068561568.0,Consumer Discretionary,Industrial Machinery/Components,NYSE,Simpson Manufacturing Company Inc. Common Stock
+SSD,2026-12-07,197.1,-0.000659,0.012691,0.001067,0.064311,0.170888,62912016,8068561568.0,Consumer Discretionary,Industrial Machinery/Components,NYSE,Simpson Manufacturing Company Inc. Common Stock
 SSEA,2026-12-07,10.54,0.00095,0.00095,0.012488,0.029297,0.056112,11207,0.0,Finance,Blank Checks,NASDAQ,Starry Sea Acquisition Corp	Ordinary Shares
 SSII,2026-12-07,1.3,-0.057971,0.048387,-0.383886,-0.631728,-0.79066,261535,300866990.0,Health Care,Medical/Dental Instruments,NASDAQ,SS Innovations International Inc. Common Stock
 SSL,2026-12-07,12.31,0.038819,0.070435,-0.169926,-0.084758,1.051667,19999161,8019289475.0,Energy,Oil & Gas Production,NYSE,Sasol Ltd. American Depositary Shares
@@ -4919,7 +4919,7 @@ ST,2026-12-07,38.19,-0.015722,0.015152,-0.025614,-0.234546,0.151545,66477083,571
 STAA,2026-12-07,25.73,0.051492,0.05624,0.020627,-0.141188,0.01379,14734637,1312275549.0,Health Care,Ophthalmic Goods,NASDAQ,STAAR Surgical Company Common Stock
 STAG,2026-12-07,36.75,-0.014481,-0.003525,0.004098,0.010025,-0.019161,41712649,7183583424.0,Real Estate,Real Estate Investment Trusts,NYSE,Stag Industrial Inc. Common Stock
 STAK,2026-12-07,2.03,-0.184739,-0.117391,-0.377301,-0.604289,3.309979,12390117,50427166.0,Consumer Discretionary,Oil and Gas Field Machinery,NASDAQ,STAK Inc. Class A Ordinary Shares
-STBA,2026-12-07,47.69,-0.039089,-0.041985,-0.053794,0.053308,0.226725,10900418,1709017691.0,Finance,Major Banks,NASDAQ,S&T Bancorp Inc. Common Stock
+STBA,2026-12-07,47.69,-0.039089,-0.041985,-0.053794,0.053308,0.226724,10900418,1709017691.0,Finance,Major Banks,NASDAQ,S&T Bancorp Inc. Common Stock
 STC,2026-12-07,45.25,-0.04877,-0.012871,-0.037234,-0.293042,-0.387709,23214545,1390490456.0,Finance,Specialty Insurers,NYSE,Stewart Information Services Corporation Common Stock
 STDN,2026-12-07,7.17,-0.128797,-0.160422,-0.410362,,,4097380,1223184089.0,Basic Materials,Major Chemicals,NYSE,Standard Nuclear Inc. Class A Common Stock
 STE,2026-12-07,261.08,0.012016,0.016231,0.037533,0.250147,0.002808,202182433,25290552289.0,Health Care,Industrial Specialties,NYSE,STERIS plc (Ireland) Ordinary Shares
@@ -4956,7 +4956,7 @@ STTK,2026-12-07,5.18,0.029821,0.131004,0.121212,0.328205,0.670968,6155736,536710
 STUB,2026-12-07,5.05,0.072187,0.0587,-0.177524,-0.495504,-0.593398,36146134,1887455863.0,Consumer Discretionary,Services-Misc. Amusement & Recreation,NYSE,StubHub Holdings Inc. Class A Common Stock
 STVN,2026-12-07,13.96,-0.066845,-0.126408,0.02874,-0.221647,-0.366334,10156894,3822051716.0,Health Care,Medical/Dental Instruments,NYSE,Stevanato Group S.p.A. Ordinary Shares
 STWD,2026-12-07,10.78,-0.053556,-0.02,-0.105394,-0.31843,-0.335718,80407687,4044095306.0,Real Estate,Real Estate Investment Trusts,NYSE,STARWOOD PROPERTY TRUST INC. Starwood Property Trust Inc.
-STX,2026-12-07,509.63,-0.095743,-0.020131,0.105512,-0.417861,0.838781,2371679985,124601178743.0,Technology,Electronic Components,NASDAQ,Seagate Technology Holdings PLC Ordinary Shares (Ireland)
+STX,2026-12-07,509.63,-0.095743,-0.020131,0.105512,-0.417861,0.838782,2371679985,124601178743.0,Technology,Electronic Components,NASDAQ,Seagate Technology Holdings PLC Ordinary Shares (Ireland)
 STXS,2026-12-07,0.88,-0.083333,-0.011236,-0.192661,-0.513812,-0.634855,919063,102368568.0,Health Care,Biotechnology: Electromedical & Electrotherapeutic Apparatus,AMEX,Stereotaxis Inc. Common Stock
 STZ,2026-12-07,146.41,0.050588,0.062328,0.031274,0.056009,0.058551,282545220,24922937135.0,Consumer Staples,Beverages (Production/Distribution),NYSE,Constellation Brands Inc. Common Stock
 SU,2026-12-07,67.93,0.040404,0.08617,-0.005002,0.088299,0.578037,284990735,78133588626.0,Energy,Integrated oil Companies,NYSE,Suncor Energy  Inc. Common Stock
@@ -5082,10 +5082,10 @@ TEO,2026-12-07,10.26,-0.034807,0.048008,0.029087,-0.23261,-0.180511,3976354,4384
 TER,2026-12-07,221.81,-0.062511,-0.050105,0.017097,-0.407414,0.106803,829899344,36776746346.0,Industrials,Electrical Products,NASDAQ,Teradyne Inc. Common Stock
 TEVA,2026-12-07,39.07,-0.026171,-0.022761,-0.083079,0.174684,0.372804,298997827,47104797270.0,Health Care,Biotechnology: Pharmaceutical Preparations,NYSE,Teva Pharmaceutical Industries Limited Ordinary Shares
 TEX,2026-12-07,58.9,-0.03125,0.080139,0.075014,-0.05527,0.195181,84642010,6908666000.0,Industrials,Construction/Ag Equipment/Trucks,NYSE,Terex Corporation Common Stock
-TFC,2026-12-07,45.73,-0.044305,-0.024739,-0.064162,-0.044243,0.002282,333487448,55214361141.0,Finance,Major Banks,NYSE,Truist Financial Corporation Common Stock
+TFC,2026-12-07,45.73,-0.044305,-0.024739,-0.064162,-0.044242,0.002281,333487448,55214361141.0,Finance,Major Banks,NYSE,Truist Financial Corporation Common Stock
 TFII,2026-12-07,94.21,0.005228,0.043762,-0.007689,-0.419183,-0.020061,38627395,7841032746.0,Industrials,Trucking Freight/Courier Services,NYSE,TFI International Inc. Common Shares
 TFIN,2026-12-07,52.14,-0.054064,-0.083011,-0.148457,-0.268313,-0.149568,11510176,1291761540.0,Finance,Major Banks,NYSE,Triumph Financial Inc. Common Stock
-TFPM,2026-12-07,31.96,0.060033,0.130752,0.015632,0.126783,-0.017298,20628400,6498632109.0,Industrials,Precious Metals,NYSE,Triple Flag Precious Metals Corp. Common Shares
+TFPM,2026-12-07,31.96,0.060033,0.130752,0.015632,0.126783,-0.017299,20628400,6498632109.0,Industrials,Precious Metals,NYSE,Triple Flag Precious Metals Corp. Common Shares
 TFSL,2026-12-07,14.8,-0.0363,-0.030114,-0.080291,-0.050468,0.132945,13649422,4233790020.0,Finance,Savings Institutions,NASDAQ,TFS Financial Corporation Common Stock
 TFX,2026-12-07,169.22,0.016275,0.033215,0.124092,0.290516,0.418641,132369747,6702753109.0,Health Care,Medical/Dental Instruments,NYSE,Teleflex Incorporated Common Stock
 TG,2026-12-07,5.35,-0.05477,-0.03777,-0.007421,-0.327044,-0.291391,1408083,195334371.0,Industrials,Metal Fabrications,NYSE,Tredegar Corporation Common Stock
@@ -5206,7 +5206,7 @@ TRIP,2026-12-07,7.84,-0.028501,0.121602,0.12,-0.336156,-0.488251,41713918,898426
 TRLV,2026-12-07,9.43,0.027233,0.029476,-0.184256,-0.274615,0.556106,16031216,1785457223.0,Health Care, Medicinal Chemicals and Botanical Products ,NYSE,Trulieve Cannabis Corp. Subordinate Voting Shares
 TRMB,2026-12-07,54.82,-0.000911,0.022189,0.013121,0.022189,-0.34363,143162482,12468526824.0,Industrials,Industrial Machinery/Components,NASDAQ,Trimble Inc. Common Stock
 TRMD,2026-12-07,36.75,0.047904,0.120427,0.109458,0.427966,1.023699,32147574,3685162894.0,Consumer Discretionary,Marine Transportation,NASDAQ,TORM plc Class A Common Stock
-TRMK,2026-12-07,41.67,-0.052955,-0.054237,-0.061228,-0.049703,0.086299,37479239,2446233730.0,Finance,Major Banks,NASDAQ,Trustmark Corporation Common Stock
+TRMK,2026-12-07,41.67,-0.052955,-0.054237,-0.061228,-0.049703,0.0863,37479239,2446233730.0,Finance,Major Banks,NASDAQ,Trustmark Corporation Common Stock
 TRN,2026-12-07,30.37,-0.011715,0.045439,0.03194,-0.07656,0.144068,18873442,2411258769.0,Industrials,Railroads,NYSE,Trinity Industries Inc. Common Stock
 TRNO,2026-12-07,64.32,-0.022789,-0.032927,-0.031471,0.024895,0.068041,57301934,7255748428.0,Finance,Real Estate,NYSE,Terreno Realty Corporation Common Stock
 TRNR,2026-12-07,0.312,-0.48,-0.522936,-0.744262,-0.938095,-0.997857,54350,523054.0,Technology,Consumer Electronics/Appliances,NASDAQ,Interactive Strength Inc. Common Stock
@@ -5243,7 +5243,7 @@ TSN,2026-12-07,64.0,0.027617,0.025169,0.08134,0.142952,0.16333,279101789,2188111
 TSQ,2026-12-07,1.03,-0.072072,-0.119658,-0.443243,-0.828914,-0.753907,331520,20699474.0,Consumer Discretionary,Broadcasting,NYSE,Townsquare Media Inc. Class A Common Stock
 TSSI,2026-12-07,4.59,-0.072727,-0.105263,-0.314925,-0.655664,-0.468134,4647969,135174854.0,Consumer Discretionary,Professional Services,NASDAQ,TSS Inc. Common Stock
 TT,2026-12-07,405.71,-0.014956,-0.004126,0.012283,-0.111705,0.02027,586699889,92448256629.0,Industrials,Auto Parts:O.E.M.,NYSE,Trane Technologies plc
-TTAM,2026-12-07,10.57,-0.057932,-0.032051,-0.061279,-0.308701,-0.314308,4318562,2022456241.0,Industrials,Mining & Quarrying of Nonmetallic Minerals (No Fuels),NYSE,Titan America SA Common Shares
+TTAM,2026-12-07,10.57,-0.057932,-0.032051,-0.061279,-0.3087,-0.314308,4318562,2022456241.0,Industrials,Mining & Quarrying of Nonmetallic Minerals (No Fuels),NYSE,Titan America SA Common Shares
 TTAN,2026-12-07,77.92,0.066813,-0.001666,-0.047083,0.068129,-0.262121,108611296,7434781284.0,Technology,Computer Software: Prepackaged Software,NASDAQ,ServiceTitan Inc. Class A Common Stock
 TTC,2026-12-07,106.68,0.005846,0.024784,0.017551,0.196069,0.525159,64330309,10263403443.0,Consumer Discretionary,Tools/Hardware,NYSE,Toro Company (The) Common Stock
 TTD,2026-12-07,14.19,-0.028082,0.009246,0.097448,-0.269686,-0.645693,373873391,7079130516.0,Technology,Computer Software: Programming Data Processing,NASDAQ,The Trade Desk Inc. Class A Common Stock
@@ -5387,7 +5387,7 @@ VCEL,2026-12-07,62.14,0.017854,0.05322,0.137679,0.73721,0.715153,46086145,321538
 VCIG,2026-12-07,2.3,-0.258065,-0.220339,-0.609508,-0.998099,-0.999873,206060,1231726.0,Consumer Discretionary,Diversified Commercial Services,NASDAQ,VCI Global Limited Ordinary Share
 VCRE,2026-12-07,11.38,-0.006981,0.135729,0.094231,,,82771,3268512135.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Vicore Pharma Holding AB American Depositary Shares
 VCTR,2026-12-07,122.36,0.006167,0.064463,0.026166,0.41422,0.971201,75010459,7967970479.0,Finance,Investment Managers,NASDAQ,Victory Capital Holdings Inc. Class A Common Stock
-VCV,2026-12-07,9.18,-0.035714,-0.022364,-0.038143,-0.102165,-0.079848,1986351,446339693.0,Finance,Trusts Except Educational Religious and Charitable,NYSE,Invesco California Value Municipal Income Trust Common Stock
+VCV,2026-12-07,9.18,-0.035714,-0.022364,-0.038143,-0.102164,-0.079848,1986351,446339693.0,Finance,Trusts Except Educational Religious and Charitable,NYSE,Invesco California Value Municipal Income Trust Common Stock
 VCX,2026-12-07,14.33,-0.107721,0.024303,-0.285287,-0.903169,,15413872,0.0,,,NYSE,Fundrise Innovation Fund LLC Common Shares of Limited Liability Company Interests
 VCYT,2026-12-07,29.51,0.077401,0.137625,0.22144,-0.375714,-0.338489,68422577,2432161767.0,Health Care,Medical Specialities,NASDAQ,Veracyte Inc. Common Stock
 VECA,2026-12-07,10.1,0.0,0.0,0.005976,0.021234,,829196,0.0,Finance,Blank Checks,NYSE,Vernal Capital Acquisition Corp. Ordinary Shares
@@ -5440,8 +5440,8 @@ VIVK,2026-12-07,1.08,-0.279279,-0.618644,-0.854897,-0.999619,-0.999988,3200203,1
 VIVO,2026-12-07,1.87,0.106509,-0.010582,-0.060302,-0.607966,-0.252,827465,59604723.0,Utilities,Power Generation,NASDAQ,VivoPower PLC Class A Ordinary Shares
 VIVS,2026-12-07,3.8,-0.344828,-0.457143,0.357143,-0.840336,-0.918103,15575686,209812.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),NASDAQ,VivoSim Labs Inc. Common Stock
 VJET,2026-12-07,0.39,0.054054,0.083333,-0.25,-0.961765,-0.983613,73530,1305028.0,Health Care,Medical/Dental Instruments,AMEX,Flyte Aviation Inc. Common Stock
-VKI,2026-12-07,8.04,-0.017115,-0.015912,-0.0556,-0.061136,-0.013618,1460161,358578612.0,Finance,Finance Companies,AMEX,Invesco Advantage Municipal Income Trust II Common Shares of Beneficial Interest (DE)
-VKQ,2026-12-07,8.38,-0.045558,-0.031214,-0.077675,-0.103512,-0.058381,2901986,469798522.0,Finance,Trusts Except Educational Religious and Charitable,NYSE,Invesco Municipal Trust Common Stock
+VKI,2026-12-07,8.04,-0.017115,-0.015912,-0.0556,-0.061135,-0.013618,1460161,358578612.0,Finance,Finance Companies,AMEX,Invesco Advantage Municipal Income Trust II Common Shares of Beneficial Interest (DE)
+VKQ,2026-12-07,8.38,-0.045558,-0.031214,-0.077675,-0.103512,-0.05838,2901986,469798522.0,Finance,Trusts Except Educational Religious and Charitable,NYSE,Invesco Municipal Trust Common Stock
 VKTX,2026-12-07,32.03,-0.017183,0.156735,0.193368,0.095417,-0.169131,110351359,4389313745.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Viking Therapeutics Inc. Common Stock
 VLGEA,2026-12-07,34.44,-0.105455,-0.152976,-0.164483,-0.113844,0.021617,3681469,523087713.0,Consumer Staples,Food Chains,NASDAQ,Village Super Market Inc. Class A Common Stock
 VLN,2026-12-07,1.44,0.006993,0.107692,0.014085,-0.36,-0.142857,1100445,158991977.0,Technology,Semiconductors,NYSE,Valens Semiconductor Ltd. Ordinary Shares
@@ -5471,7 +5471,7 @@ VOD,2026-12-07,14.04,0.033873,0.049327,-0.082386,-0.034678,0.16789,61243990,3180
 VOGX,2026-12-07,12.62,-0.104965,0.016103,-0.276791,,,1713717,198166861.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Vogenx Inc Common Stock
 VOR,2026-12-07,22.77,0.06701,0.14021,0.145372,0.713318,1.783619,26594634,1402238902.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),NASDAQ,Vor Biopharma Inc. Common Stock
 VOXR,2026-12-07,4.39,0.047733,0.117048,-0.107724,-0.133958,-0.181829,2906163,307625044.0,Basic Materials,Precious Metals,NASDAQ,Vox Royalty Corp. Common Stock
-VOYA,2026-12-07,96.9,-0.035533,-0.015044,-0.015641,0.10668,0.400017,117346729,8828377730.0,Finance,Life Insurance,NYSE,Voya Financial Inc. Common Stock
+VOYA,2026-12-07,96.9,-0.035533,-0.015044,-0.015641,0.10668,0.400016,117346729,8828377730.0,Finance,Life Insurance,NYSE,Voya Financial Inc. Common Stock
 VOYG,2026-12-07,21.33,0.098352,0.082741,-0.110509,-0.497171,-0.101895,32577711,1329526423.0,Industrials,Military/Government/Technical,NYSE,Voyager Technologies Inc. Class A Common Stock
 VPG,2026-12-07,48.26,-0.038837,0.040984,0.091608,-0.597699,0.237119,15118643,684736704.0,Technology,Electrical Products,NYSE,Vishay Precision Group Inc. Common Stock
 VPV,2026-12-07,11.18,0.005396,0.037106,0.016289,0.033312,0.15492,371178,269750438.0,Finance,Trusts Except Educational Religious and Charitable,NYSE,Invesco Pennsylvania Value Municipal Income Trust Common Stock (DE)
@@ -5507,7 +5507,7 @@ VTMX,2026-12-07,35.24,0.034645,0.019381,-0.063264,0.040775,0.155168,5773012,3135
 VTN,2026-12-07,9.65,0.003118,-0.010256,-0.056675,-0.08908,-0.108179,599256,187649978.0,Finance,Finance Companies,NYSE,Invesco Trust for Investment Grade New York Municipals Common Stock
 VTOL,2026-12-07,40.74,0.023361,0.080923,0.092369,-0.047076,0.124894,11327591,1190358270.0,Consumer Discretionary,Transportation Services,NYSE,Bristow Group Inc. Common Stock
 VTR,2026-12-07,89.85,0.026154,0.03264,0.012394,0.141927,0.142087,289669065,47982482700.0,Real Estate,Real Estate Investment Trusts,NYSE,Ventas Inc. Common Stock
-VTRS,2026-12-07,20.5,0.012846,0.043257,0.035966,0.304506,0.931594,197741277,23438120480.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Viatris Inc. Common Stock
+VTRS,2026-12-07,20.5,0.012846,0.043257,0.035966,0.304506,0.931593,197741277,23438120480.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,Viatris Inc. Common Stock
 VTS,2026-12-07,13.82,-0.037604,-0.011445,-0.064953,-0.18531,-0.291678,8196907,574676593.0,Energy,Oil & Gas Production,NYSE,Vitesse Energy Inc. Common Stock
 VTSI,2026-12-07,4.03,-0.088235,-0.071429,0.509363,0.202985,-0.194,3468901,46481971.0,Consumer Discretionary,Miscellaneous manufacturing industries,NASDAQ,VirTra Inc. Common Stock
 VTVT,2026-12-07,24.08,0.223577,0.470086,0.145031,-0.248908,-0.119561,631170,99165689.0,Health Care,Biotechnology: Pharmaceutical Preparations,NASDAQ,vTv Therapeutics Inc. Class A Common Stock
@@ -5529,7 +5529,7 @@ WAFD,2026-12-07,24.85,-0.074832,-0.086733,-0.147279,-0.293409,-0.200747,17758739
 WAFDP,2026-12-07,14.07,0.027007,0.018827,-0.020195,-0.10256,-0.105148,1781518,1033874828.0,Finance,Major Banks,NASDAQ,WaFd Inc. Depositary Shares
 WAFU,2026-12-07,1.35,0.0,0.007463,-0.035714,-0.220104,-0.171779,13838,6020413.0,Real Estate,Other Consumer Services,NASDAQ,Wah Fu Education & Technology Group Ltd. Ordinary Shares
 WAL,2026-12-07,64.52,-0.081304,-0.073388,-0.140771,-0.184521,-0.227768,63079765,7106909022.0,Finance,Major Banks,NYSE,Western Alliance Bancorporation Common Stock (DE)
-WASH,2026-12-07,34.95,-0.054639,-0.058966,-0.095028,0.061772,0.28384,5167190,682777230.0,Finance,Major Banks,NASDAQ,Washington Trust Bancorp Inc. Common Stock
+WASH,2026-12-07,34.95,-0.054639,-0.058966,-0.095028,0.061772,0.283839,5167190,682777230.0,Finance,Major Banks,NASDAQ,Washington Trust Bancorp Inc. Common Stock
 WAT,2026-12-07,481.65,0.022807,0.06348,0.052557,0.325618,0.219954,425275635,47805640949.0,Industrials,Biotechnology: Laboratory Analytical Instruments,NYSE,Waters Corporation Common Stock
 WATR,2026-12-07,0.84,-0.338583,-0.395683,-0.468354,-0.918644,-0.916914,57476,32272243.0,Consumer Staples,Beverages (Production/Distribution),NASDAQ,Air Water Ventures Limited Ordinary Shares
 WATT,2026-12-07,7.58,-0.11345,0.069111,0.005972,-0.706315,0.210863,1295475,47535330.0,Technology,Radio And Television Broadcasting And Communications Equipment,NASDAQ,Energous Corporation Common Stock
@@ -5636,14 +5636,14 @@ WSO/B,2026-12-07,313.45,0.057524,0.057524,0.00067,-0.086197,-0.075095,19663,0.0,
 WST,2026-12-07,373.77,0.008091,-0.063937,-0.064542,0.170445,0.337739,281219199,25532859525.0,Health Care,Medical/Dental Instruments,NYSE,West Pharmaceutical Services Inc. Common Stock
 WSTN,2026-12-07,10.28,-0.000972,0.002927,0.004888,0.019841,,98097,82805400.0,Technology,EDP Services,NASDAQ,Westin Acquisition Corp Class A Ordinary Share
 WT,2026-12-07,20.89,-0.006185,0.042936,0.075477,0.19266,0.832155,47445796,3195721510.0,Finance,Investment Bankers/Brokers/Service,NYSE,WisdomTree Inc. Common Stock
-WTBA,2026-12-07,26.93,-0.060691,-0.058721,-0.110473,0.130624,0.26073,1867248,471259494.0,Finance,Major Banks,NASDAQ,West Bancorporation Common Stock
+WTBA,2026-12-07,26.93,-0.060691,-0.058721,-0.110473,0.130624,0.260729,1867248,471259494.0,Finance,Major Banks,NASDAQ,West Bancorporation Common Stock
 WTF,2026-12-07,0.956,-0.427545,-0.491489,-0.515949,-0.67483,-0.690615,42444,40799254.0,Finance,Investment Bankers/Brokers/Service,NASDAQ,Waton Financial Limited Ordinary Shares
 WTFC,2026-12-07,141.48,-0.043149,-0.044571,-0.064719,-0.060192,0.043499,63519607,9668479673.0,Finance,Major Banks,NASDAQ,Wintrust Financial Corporation Common Stock
 WTG,2026-12-07,11.5,0.007005,0.075772,0.076779,0.1079,0.136364,4307,0.0,Finance,Blank Checks,NASDAQ,Wintergreen Acquisition Corp. Ordinary Shares
 WTI,2026-12-07,2.9,-0.016949,0.058394,-0.058509,-0.261564,0.585473,10531829,450745335.0,Energy,Oil & Gas Production,NYSE,W&T Offshore Inc. Common Stock
 WTM,2026-12-07,2078.21,-0.030577,-0.058948,-0.072691,0.026936,0.021804,41547777,5023236081.0,Finance,Property-Casualty Insurers,NYSE,White Mountains Insurance Group Ltd. Common Stock
 WTRG,2026-12-07,48.03,0.043223,0.078841,0.065293,0.333178,0.309667,96694924,13617180607.0,Utilities,Water Supply,NYSE,Essential Utilities Inc. Common Stock
-WTS,2026-12-07,364.26,0.01871,0.013419,0.054203,0.158615,0.345472,83257430,12478043226.0,Industrials,Metal Fabrications,NYSE,Watts Water Technologies Inc. Class A Common Stock
+WTS,2026-12-07,364.26,0.01871,0.013419,0.054203,0.158615,0.345471,83257430,12478043226.0,Industrials,Metal Fabrications,NYSE,Watts Water Technologies Inc. Class A Common Stock
 WTTR,2026-12-07,16.1,-0.009231,0.052976,-0.000661,-0.123018,0.463048,25761506,2408571264.0,Energy,Oilfield Services/Equipment,NYSE,Select Water Solutions Inc. Class A common stock
 WTW,2026-12-07,356.67,0.001432,0.062245,0.084565,0.391458,0.126766,181763798,32785636963.0,Finance,Specialty Insurers,NASDAQ,Willis Towers Watson Public Limited Company Ordinary Shares
 WU,2026-12-07,6.38,0.0208,0.022436,-0.072674,-0.073281,-0.206848,63415526,2054886811.0,Consumer Discretionary,Business Services,NYSE,Western Union Company (The) Common Stock
@@ -5739,7 +5739,7 @@ YJ,2026-12-07,1.19,0.0625,-0.008333,0.0625,-0.314121,-0.234727,31020,5959903.0,C
 YMAT,2026-12-07,4.16,-0.405714,-0.544858,-0.60381,-0.891808,-0.896517,4345548,222470.0,Consumer Discretionary,Recreational Games/Products/Toys,NASDAQ,J-Star Holding Co. Ltd. Class A Ordinary Shares
 YMM,2026-12-07,9.16,-0.003264,0.030371,0.0,0.118463,-0.180907,85547503,9420902507.0,Technology,Computer Software: Prepackaged Software,NYSE,Full Truck Alliance Co. Ltd. American Depositary Shares (each representing 20 Class A Ordinary Shares)
 YMT,2026-12-07,1.2,0.121495,-0.0625,3.511278,-0.913991,-0.996154,1658847,32496730.0,Technology,EDP Services,NASDAQ,Yimutian Inc. American Depositary Shares
-YORW,2026-12-07,31.62,-0.005348,0.021978,-0.030656,0.080963,-0.017896,2816007,517447022.0,Utilities,Water Supply,NASDAQ,York Water Company (The) Common Stock
+YORW,2026-12-07,31.62,-0.005348,0.021978,-0.030656,0.080963,-0.017895,2816007,517447022.0,Utilities,Water Supply,NASDAQ,York Water Company (The) Common Stock
 YOU,2026-12-07,56.68,-0.001761,0.059439,0.015589,0.037441,0.721736,84198295,7415704658.0,Technology,Computer Software: Prepackaged Software,NYSE,Clear Secure Inc. Class A Common Stock
 YOUL,2026-12-07,0.169,0.097403,-0.005882,0.310078,-0.498516,-0.910106,397932,15506522.0,Real Estate,Other Consumer Services,NASDAQ,Youlife Group Inc. American Depositary Shares
 YPF,2026-12-07,32.55,-0.016913,-0.018987,-0.158045,-0.392043,-0.090528,78908119,13077650367.0,Energy,Integrated oil Companies,NYSE,YPF Sociedad Anonima American Depositary Shares
