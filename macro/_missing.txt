@@ -1,1 +1,1 @@
-CC=F rows=2
+CC=F rows=1
